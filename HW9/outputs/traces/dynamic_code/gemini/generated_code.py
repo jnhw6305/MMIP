@@ -1,0 +1,1 @@
+img = Image.open(INPUT_PATH).convert('RGB'); gray = ImageOps.grayscale(img); sepia = ImageOps.colorize(gray, '#704214', '#fff1c1').convert('RGBA'); mask = Image.new('L', sepia.size, 0); draw = ImageDraw.Draw(mask); draw.rounded_rectangle((0, 0, sepia.size[0]-1, sepia.size[1]-1), radius=40, fill=255); sepia.putalpha(mask); sepia.save(OUTPUT_PATH)

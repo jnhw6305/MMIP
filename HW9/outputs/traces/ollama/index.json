@@ -1,0 +1,32 @@
+[
+  {
+    "style": "zero_shot",
+    "file": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\ollama\\zero_shot.json",
+    "elapsed_ms": 44452.88,
+    "score": {
+      "valid_required_keys": true,
+      "required_function_coverage": 3,
+      "mentions_all_keywords": false
+    }
+  },
+  {
+    "style": "role_prompting",
+    "file": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\ollama\\role_prompting.json",
+    "elapsed_ms": 1724.07,
+    "score": {
+      "valid_required_keys": true,
+      "required_function_coverage": 2,
+      "mentions_all_keywords": false
+    }
+  },
+  {
+    "style": "structured_prompting",
+    "file": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\ollama\\structured_prompting.json",
+    "elapsed_ms": 2000.78,
+    "score": {
+      "valid_required_keys": true,
+      "required_function_coverage": 4,
+      "mentions_all_keywords": true
+    }
+  }
+]

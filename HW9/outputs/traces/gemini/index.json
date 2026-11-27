@@ -1,0 +1,32 @@
+[
+  {
+    "style": "zero_shot",
+    "file": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\gemini\\zero_shot.json",
+    "elapsed_ms": 4095.78,
+    "score": {
+      "valid_required_keys": true,
+      "required_function_coverage": 3,
+      "mentions_all_keywords": false
+    }
+  },
+  {
+    "style": "role_prompting",
+    "file": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\gemini\\role_prompting.json",
+    "elapsed_ms": 3381.81,
+    "score": {
+      "valid_required_keys": true,
+      "required_function_coverage": 4,
+      "mentions_all_keywords": false
+    }
+  },
+  {
+    "style": "structured_prompting",
+    "file": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\gemini\\structured_prompting.json",
+    "elapsed_ms": 7068.53,
+    "score": {
+      "valid_required_keys": true,
+      "required_function_coverage": 4,
+      "mentions_all_keywords": true
+    }
+  }
+]

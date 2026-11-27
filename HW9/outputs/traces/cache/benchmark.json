@@ -1,0 +1,52 @@
+{
+  "task": "stitch three 520x300 images with 200 px overlap",
+  "without_cache": {
+    "elapsed_ms": 26.4006,
+    "cache_hit": false,
+    "function_executed": true,
+    "result": {
+      "saved": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\cache_full\\panorama.png",
+      "size": [
+        1160,
+        300
+      ],
+      "images": 3,
+      "overlap_px": 200
+    },
+    "sha256": "7da9c756aaafd9aa21bdf082e3b6661eaf96abe330d4ec8eba565031fbb43c04"
+  },
+  "cache_miss": {
+    "elapsed_ms": 21.646,
+    "cache_hit": false,
+    "function_executed": true,
+    "result": {
+      "saved": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\cache_full\\panorama.png",
+      "size": [
+        1160,
+        300
+      ],
+      "images": 3,
+      "overlap_px": 200
+    },
+    "sha256": "7da9c756aaafd9aa21bdf082e3b6661eaf96abe330d4ec8eba565031fbb43c04"
+  },
+  "cache_hit": {
+    "elapsed_ms": 0.1277,
+    "cache_hit": true,
+    "function_executed": false,
+    "result": {
+      "saved": "D:\\NYCU\\MMIP作業\\HW9\\outputs\\cache_full\\panorama.png",
+      "size": [
+        1160,
+        300
+      ],
+      "images": 3,
+      "overlap_px": 200
+    },
+    "sha256": "7da9c756aaafd9aa21bdf082e3b6661eaf96abe330d4ec8eba565031fbb43c04"
+  },
+  "all_results_equal": true,
+  "all_images_identical": true,
+  "hit_speedup_vs_no_cache": 206.74,
+  "hit_speedup_vs_miss": 169.51
+}

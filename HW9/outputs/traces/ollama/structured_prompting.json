@@ -1,0 +1,56 @@
+{
+  "provider": "Ollama local open model",
+  "model": "qwen2.5:7b",
+  "prompt_style": "structured_prompting",
+  "prompt": "Follow this observable process:\n1. Observe the document and available functions.\n2. Select the smallest sufficient function sequence.\n3. State concise decision summaries for each selection.\n4. Produce the requested JSON result.\nEvaluation requires keyword counts for agent, tool, risk; a two-sentence summary; sentiment; and a save_report action.\nAnalyze this document: The AI agent is useful and fast. Clear tool feedback improves success. A slow or unclear process creates risk.\nAvailable functions: read_text, keyword_count, summarize_text, sentiment_score, save_report.\nReturn valid JSON with keys: decision_summary, selected_functions, function_arguments, summary, keyword_counts, sentiment, final_answer.\nDo not claim a function result unless it can be derived from the supplied document.",
+  "elapsed_ms": 2000.78,
+  "response": {
+    "decision_summary": "Select the smallest sufficient function sequence to analyze the document and produce the required JSON result.",
+    "selected_functions": [
+      "read_text",
+      "keyword_count",
+      "summarize_text",
+      "sentiment_score",
+      "save_report"
+    ],
+    "function_arguments": {
+      "read_text": {
+        "document": "The AI agent is useful and fast. Clear tool feedback improves success. A slow or unclear process creates risk."
+      },
+      "keyword_count": {
+        "text": "The AI agent is useful and fast. Clear tool feedback improves success. A slow or unclear process creates risk.",
+        "keywords": [
+          "agent",
+          "tool",
+          "risk"
+        ]
+      },
+      "summarize_text": {
+        "text": "The AI agent is useful and fast. Clear tool feedback improves success. A slow or unclear process creates risk."
+      },
+      "sentiment_score": {
+        "text": "The AI agent is useful and fast. Clear tool feedback improves success. A slow or unclear process creates risk."
+      },
+      "save_report": {}
+    },
+    "summary": "The document highlights the benefits of a useful and fast AI agent with clear tool feedback, while emphasizing the risk associated with slow or unclear processes.",
+    "keyword_counts": {
+      "agent": 1,
+      "tool": 1,
+      "risk": 1
+    },
+    "sentiment": "Positive",
+    "final_answer": "The document suggests that a useful and fast AI agent with clear tool feedback is beneficial, while a slow or unclear process poses a risk."
+  },
+  "score": {
+    "valid_required_keys": true,
+    "required_function_coverage": 4,
+    "mentions_all_keywords": true
+  },
+  "usage_metadata": {
+    "prompt_eval_count": 182,
+    "eval_count": 311,
+    "total_duration_ns": 1973878300,
+    "load_duration_ns": 2986500
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_style": "zero_shot",
+  "prompt": "Analyze this document: The AI agent is useful and fast. Clear tool feedback improves success. A slow or unclear process creates risk.\nAvailable functions: read_text, keyword_count, summarize_text, sentiment_score, save_report.\nReturn valid JSON with keys: decision_summary, selected_functions, function_arguments, summary, keyword_counts, sentiment, final_answer.\nDo not claim a function result unless it can be derived from the supplied document.",
+  "elapsed_ms": 4095.78,
+  "response": {
+    "decision_summary": "The document evaluates AI agent performance, highlighting the benefits of speed and clear tool feedback, and the risks of slow or unclear processes.",
+    "selected_functions": [
+      "summarize_text",
+      "keyword_count",
+      "sentiment_score"
+    ],
+    "function_arguments": {
+      "read_text": {
+        "source": "document"
+      },
+      "keyword_count": {
+        "keywords": [
+          "AI",
+          "agent",
+          "tool",
+          "process"
+        ]
+      },
+      "summarize_text": {
+        "max_length": 20
+      },
+      "sentiment_score": {
+        "text": "The AI agent is useful and fast. Clear tool feedback improves success. A slow or unclear process creates risk."
+      },
+      "save_report": {
+        "filename": "ai_agent_analysis.json"
+      }
+    },
+    "summary": "AI agents need speed, clear feedback, and efficient processes to succeed and avoid risks.",
+    "keyword_counts": {
+      "AI": 1,
+      "agent": 1,
+      "tool": 1,
+      "process": 1
+    },
+    "sentiment": "neutral to positive",
+    "final_answer": "The provided document emphasizes that AI agents are beneficial when they are fast and provide clear tool feedback, whereas slow or opaque processes introduce risks."
+  },
+  "score": {
+    "valid_required_keys": true,
+    "required_function_coverage": 3,
+    "mentions_all_keywords": false
+  },
+  "usage_metadata": {
+    "total_tokens": 435,
+    "total_input_tokens": 99,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 99
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 336,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 99
+  }
+}
