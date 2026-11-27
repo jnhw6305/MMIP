@@ -97,3 +97,15 @@ HW7 的大型 adapter、tokenizer 與中間 checkpoint 未納入 Git；固定 se
 - GraphRAG：將 Transformer 論文知識 Graph 化，以 22 題 Benchmark 評估回答與關係事實召回率。
 - 支援 Windows、Linux／macOS 與 Docker 跨主機重現；10 項自動化測試皆通過。
 - [完整報告](HW8/REPORT.md)｜[評分要求稽核](HW8/AUDIT.md)｜[重現性說明](HW8/REPRODUCIBILITY.md)｜[繳交清單](HW8/SUBMISSION_MANIFEST.md)
+
+## HW9導覽
+
+[HW9：Function Calling、Agent Skills 與 Dynamic Code Generation](HW9/README.md) 完成 LLM AI Agent、多模態 AI Agent與更全能 AI Agent的基礎及進階實作：
+
+- LLM Agent：設計 5 個 Function，以 ReAct 流程完成多工具任務，並比較兩個模型與三種 Prompting 技巧。
+- 多模態 Agent：提供 8 個影像處理 Function，完成影像取得、Image Stitching、快取效能比較，以及 Speech-to-Text／Text-to-Speech 語音互動。
+- Agent Skills：設計 panorama planner 與 image quality auditor 兩個 Skill，展示漸進式揭露與按需載入。
+- Dynamic Code Generation：當既有 Skill 與 Function 無法完成任務時，由 Agent 自行產生、驗證並執行影像處理程式碼。
+- 保存 Function 回傳截圖、ReAct trace、模型測試、輸出影像與音訊，便於逐項核對與重現。
+- [完整報告](HW9/outputs/REPORT.md)｜[評分要求核對表](HW9/outputs/REQUIREMENTS_CHECK.md)｜[執行證據與截圖](HW9/outputs/evidence)
+
