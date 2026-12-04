@@ -1,13 +1,13 @@
-name: HW8 cross-platform reproducibility
+name: HW08 cross-platform reproducibility
 
 on:
   push:
     paths:
-      - "HW8/**"
+      - "HW08/**"
       - ".github/workflows/hw8-reproduce.yml"
   pull_request:
     paths:
-      - "HW8/**"
+      - "HW08/**"
       - ".github/workflows/hw8-reproduce.yml"
   workflow_dispatch:
 
@@ -21,14 +21,14 @@ jobs:
     runs-on: ${{ matrix.os }}
     defaults:
       run:
-        working-directory: HW8
+        working-directory: HW08
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
-          cache-dependency-path: HW8/requirements-lock.txt
+          cache-dependency-path: HW08/requirements-lock.txt
       - name: Install locked dependencies
         run: python -m pip install -r requirements-lock.txt
       - name: Reproduce all experiments
@@ -42,7 +42,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: hw8-outputs-${{ matrix.os }}-py${{ matrix.python-version }}
-          path: HW8/outputs/
+          path: HW08/outputs/
 
   compare-platforms:
     needs: reproduce
@@ -54,4 +54,4 @@ jobs:
           pattern: hw8-outputs-*
           path: ci_artifacts
       - name: Require identical core hashes on all runners
-        run: python HW8/scripts/compare_manifests.py ci_artifacts
+        run: python HW08/scripts/compare_manifests.py ci_artifacts
