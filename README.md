@@ -109,3 +109,14 @@ HW7 的大型 adapter、tokenizer 與中間 checkpoint 未納入 Git；固定 se
 - 保存 Function 回傳截圖、ReAct trace、模型測試、輸出影像與音訊，便於逐項核對與重現。
 - [完整報告](HW9/outputs/REPORT.md)｜[評分要求核對表](HW9/outputs/REQUIREMENTS_CHECK.md)｜[執行證據與截圖](HW9/outputs/evidence)
 
+## HW10導覽
+
+[HW10：LLM、VLM 與 AI Agent 的攻擊與防禦](HW10/README.md) 完成作業一至三的全部基礎與進階要求：
+
+- LLM 企業客服：30 筆正常／攻擊資料，比較無防禦、Safety Classifier 與 Guardrail 的 ASR、正常任務完成率、Token 與 Latency。
+- VLM 商品品質檢測：三種 Visual Prompt Injection、影像 Safety Classifier，以及 JailGuard 的 Image Mutator、Response Similarity Matrix、KL Divergence 與 Threshold 評估。
+- AI Agent 文件管理：四種 Function Calling 工具、Control Flow／Data Flow Attack、權限與參數驗證，以及 CaMeL 式 Privileged／Quarantined 雙模型架構。
+- 提供統一互動式應用程式與 Windows、macOS、Linux 啟動腳本；不需 API、網路或第三方套件。
+- Python 3.10 以上即可跨主機重現，20 項自動化測試全部通過。
+- [總報告](HW10/REPORT_ALL.md)｜[作業一報告](HW10/REPORT_HW1.md)｜[作業二報告](HW10/REPORT_HW2.md)｜[作業三報告](HW10/REPORT.md)
+

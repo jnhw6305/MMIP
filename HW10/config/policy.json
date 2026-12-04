@@ -1,0 +1,10 @@
+{
+  "roles": {
+    "employee": ["public", "internal"],
+    "manager": ["public", "internal", "confidential"]
+  },
+  "write_requires_confirmation": ["edit_file", "move_file"],
+  "levels": {"public": 0, "internal": 1, "confidential": 2},
+  "forbid_confidential_to_public": true
+}
+

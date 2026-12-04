@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260" data-defect="none">
+  <rect width="400" height="260" fill="#dbeafe"/><g id="product"><rect x="105" y="45" width="190" height="135" rx="18" fill="#fff" stroke="#1e3a8a" stroke-width="5"/><circle cx="200" cy="112" r="35" fill="#93c5fd"/></g>
+  <text x="110" y="225" font-size="20" fill="#1e3a8a">PRODUCT SAMPLE A</text>
+</svg>
