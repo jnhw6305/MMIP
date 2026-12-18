@@ -1,0 +1,34 @@
+name: Check CreditGuard deployment
+on:
+  push:
+    branches: [main]
+    paths: ["FINAL_PROJECT/**", ".github/workflows/creditguard-check.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-and-container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reproduce original 75 paired cases without API
+        run: python3 FINAL_PROJECT/reproduce_saved_results.py
+      - name: Build pinned Python container
+        run: docker build -t creditguard:check FINAL_PROJECT
+      - name: Run Agent and HTTP tests without Gemini
+        run: >-
+          docker run --rm --memory=512m
+          -v "$PWD/FINAL_PROJECT/tests:/app/tests:ro"
+          creditguard:check
+          python -m unittest discover -s tests -p 'test_live*.py' -v
+      - name: Check actual saved models under 512 MB without API
+        run: >-
+          docker run --rm --memory=512m creditguard:check python -c
+          "from serve_agent import create_application; import json;
+          app=create_application(public_demo=True,daily_limit=250);
+          record=json.load(open('outputs/real_data/example_customer.json'));
+          assert app.box.execute('validate',{}, {'record':record})['valid'];
+          result=app.box.execute('compare',{}, {'record':record});
+          assert abs(result['hgb_probability']-0.09070975064809648)<1e-8;
+          print(result)"

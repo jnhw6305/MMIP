@@ -1,0 +1,20 @@
+{
+  "code_sha256": {
+    "react_credit.py": "57723e81ef531ebfec155555aab3546a833da323a061564bd06f01cb9e6452b2",
+    "autonomous_agent.py": "b0f4c91eac713b93d13f5464472df57a36ba00322cf33f2337bed0b7e36cc2e7",
+    "benchmark_autonomous.py": "b99e77a2593f4abaab39ee43ec28c86452fe27f911a0841af8c43e0907312003",
+    "train_improved.py": "5fe2cb2cc31c02cd37020f6b2db91e3c2aabcc0d69ca773804162fa884898cbf",
+    "benchmark_expanded.py": "15bdb535b5455125e396b46ee13c8d55d91d2ad423637b1ec6de656a52f11181"
+  },
+  "artifact_sha256": {
+    "preregistration.json": "3f0042e975cc099846d4262e84f8e0538383e2e10b117c7686eb9c93e085d748",
+    "cases_public.json": "39d9ecddcf4c3da8b39491dba031e13c25ec71909736bb90d0545d9529c6d5b8",
+    "gold_private.json": "cc8ce1064db97b7e6ebb9396f59a2cdc7766b4e55f07d196d6e3c6434fab471e",
+    "training_examples.txt": "6da5bd433001e63934d59949315680a903ee564a170bcc5122d905717e1a6992",
+    "schedule.json": "983ed256e792fc70e5f0dd5be15a1f55c0df6bf71af4d8471783347bacbdedc3"
+  },
+  "model_sha256": {
+    "creditguard_selected.joblib": "56a4f3749a6ddde10cf56e1e6a5ce8279f7cbb702b85616f3bd1c4007d78d1fa",
+    "RF_midterm.joblib": "3d4a516428eea9b5fb614ccca7acd23ed98e9b90de36defd397194bfa5867187"
+  }
+}

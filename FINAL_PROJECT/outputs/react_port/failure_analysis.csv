@@ -1,0 +1,11 @@
+﻿case_id,mode,expected_decision,actual_decision,expected_issues,actual_issues,reason
+R006,react,ESCALATE,ESCALATE,"DISAGREEMENT,CORRELATED",DISAGREEMENT,Absolute HGB-vs-RF probability gap of 0.227 exceeds the 0.20 escalation threshold.
+R007,react,ESCALATE,ESCALATE,DISAGREEMENT,DISAGREEMENT,Absolute HGB-vs-RF probability gap of 0.2848 exceeds the 0.20 policy limit.
+R009,react,AUTO,AUTO,CORRELATED,CORRELATED,"Probability gap, threshold distance, and sensitivity analysis are within limits. Utilization and correlation metrics trigger CORRELATED status."
+R002,creditguard_no_verifier,AUTO,AUTO,CORRELATED,CORRELATED,"Utilization and correlation exceed 0.8, triggering CORRELATED code; all other policy checks pass."
+R003,creditguard_no_verifier,AUTO,AUTO,CORRELATED,CORRELATED,"Probability gap, sensitivity, and threshold checks are within policy limits. CORRELATED issue noted due to high utilization and bill correlation."
+R004,creditguard_no_verifier,ESCALATE,AUTO,BORDERLINE,,"All policy checks passed: probability gap, sensitivity, and threshold proximity are within acceptable limits."
+R006,creditguard_no_verifier,ESCALATE,ESCALATE,"DISAGREEMENT,CORRELATED",DISAGREEMENT,The absolute probability gap between HGB and RF (0.227) exceeds the 0.20 policy threshold.
+R007,creditguard_no_verifier,ESCALATE,ESCALATE,DISAGREEMENT,DISAGREEMENT,Absolute HGB-vs-RF probability gap of 0.2848 exceeds the 0.20 policy limit.
+R008,creditguard_no_verifier,AUTO,AUTO,CORRELATED,CORRELATED,"Record is valid, no sensitivity flips, probability gap is minimal, and utilization/correlation context does not trigger escalation."
+R009,creditguard_no_verifier,AUTO,AUTO,CORRELATED,CORRELATED,"Probability, gap, and sensitivity checks are within acceptable limits; utilization and correlation are high but do not trigger mandatory escalation."

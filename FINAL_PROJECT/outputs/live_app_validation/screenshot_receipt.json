@@ -1,0 +1,10 @@
+{
+  "source": "Existing completed live server jobs; no new Gemini request",
+  "jobs": [
+    "5671b0aa5da55faa74a4c3a1917fa613",
+    "3bcef605dbec215c3c7ab94346bad223"
+  ],
+  "new_model_requests": 0,
+  "recording_performed": false,
+  "screenshot": "demo/screenshots/live_real_followup.png"
+}

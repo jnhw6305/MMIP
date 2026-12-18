@@ -1,0 +1,11 @@
+{
+  "pages": 20,
+  "every_page_visually_reviewed": true,
+  "render_dpi": 140,
+  "renderer": "Microsoft Word PDF export and bundled Poppler; bundled LibreOffice unavailable on Windows",
+  "visual_findings": "No clipping, overlap, missing chart glyphs or orphaned headings in final render; table headers repeat across pages.",
+  "source_report_unchanged": true,
+  "reviewed_at": "2026-12-16T16:49:51.348881+08:00",
+  "docx_sha256": "f0e775574cca9e0f7ae0dcd41e3bc97f76dd1b443e2a21187fac3642b2d08e48",
+  "pdf_sha256": "d011aeae457e9f70f92c596abfc06409c8d29a3d138477a4dc5c4982069c78ce"
+}

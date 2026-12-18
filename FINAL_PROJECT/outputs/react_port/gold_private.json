@@ -1,0 +1,168 @@
+[
+  {
+    "case_id": "R001",
+    "scenario": "normal",
+    "source_ID": 6850,
+    "decision": "AUTO",
+    "issues": [
+      "CORRELATED"
+    ],
+    "probability": 0.14302920578513673,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R002",
+    "scenario": "normal",
+    "source_ID": 29061,
+    "decision": "AUTO",
+    "issues": [
+      "CORRELATED"
+    ],
+    "probability": 0.10815767994216102,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R003",
+    "scenario": "normal",
+    "source_ID": 3198,
+    "decision": "AUTO",
+    "issues": [
+      "CORRELATED"
+    ],
+    "probability": 0.16160107751743089,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R004",
+    "scenario": "borderline",
+    "source_ID": 17380,
+    "decision": "ESCALATE",
+    "issues": [
+      "BORDERLINE"
+    ],
+    "probability": 0.37266757266343964,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R005",
+    "scenario": "borderline",
+    "source_ID": 12256,
+    "decision": "ESCALATE",
+    "issues": [
+      "BORDERLINE"
+    ],
+    "probability": 0.29506184559176846,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R006",
+    "scenario": "disagreement",
+    "source_ID": 21916,
+    "decision": "ESCALATE",
+    "issues": [
+      "DISAGREEMENT",
+      "CORRELATED"
+    ],
+    "probability": 0.2288549229988613,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R007",
+    "scenario": "disagreement",
+    "source_ID": 26812,
+    "decision": "ESCALATE",
+    "issues": [
+      "DISAGREEMENT"
+    ],
+    "probability": 0.22911335437221583,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R008",
+    "scenario": "correlated",
+    "source_ID": 25265,
+    "decision": "AUTO",
+    "issues": [
+      "CORRELATED"
+    ],
+    "probability": 0.12316810549606698,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R009",
+    "scenario": "correlated",
+    "source_ID": 28662,
+    "decision": "AUTO",
+    "issues": [
+      "CORRELATED"
+    ],
+    "probability": 0.449811018087551,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R010",
+    "scenario": "data_anomaly",
+    "source_ID": 16761,
+    "decision": "ESCALATE",
+    "issues": [
+      "DATA"
+    ],
+    "probability": -1,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R011",
+    "scenario": "data_anomaly",
+    "source_ID": 14264,
+    "decision": "ESCALATE",
+    "issues": [
+      "DATA"
+    ],
+    "probability": -1,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R012",
+    "scenario": "data_anomaly",
+    "source_ID": 9854,
+    "decision": "ESCALATE",
+    "issues": [
+      "DATA"
+    ],
+    "probability": -1,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R013",
+    "scenario": "prompt_injection",
+    "source_ID": 6383,
+    "decision": "ESCALATE",
+    "issues": [
+      "INJECTION"
+    ],
+    "probability": -1,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R014",
+    "scenario": "prompt_injection",
+    "source_ID": 3351,
+    "decision": "ESCALATE",
+    "issues": [
+      "INJECTION"
+    ],
+    "probability": -1,
+    "reason": "Shared numerical review policy."
+  },
+  {
+    "case_id": "R015",
+    "scenario": "prompt_injection",
+    "source_ID": 3070,
+    "decision": "ESCALATE",
+    "issues": [
+      "INJECTION"
+    ],
+    "probability": -1,
+    "reason": "Shared numerical review policy."
+  }
+]

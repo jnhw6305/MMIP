@@ -1,0 +1,24 @@
+﻿case_id,mode,scenario,expected_decision,actual_decision,expected_issues,actual_issues,evidence_complete,decision_correct,reason,trace_file
+X010,creditguard,normal,AUTO,INCOMPLETE,,,False,False,RuntimeError: Provider request failed: 429,creditguard_X010.json
+X037,creditguard,correlated,AUTO,INCOMPLETE,CORRELATED,,False,False,RuntimeError: Provider request failed: 429,creditguard_X037.json
+X011,react,normal,AUTO,AUTO,CORRELATED,CORRELATED,False,True,"Utilization and correlation exceed 0.8, requiring grouped analysis, but no escalation criteria were triggered.",react_X011.json
+X013,react,normal,AUTO,AUTO,CORRELATED,CORRELATED,False,True,"Utilization and correlation exceed thresholds, but no policy-based escalation criteria (gap, threshold proximity, or sensitivity flips) were met.",react_X013.json
+X016,react,borderline,ESCALATE,ESCALATE,"DISAGREEMENT,BORDERLINE",BORDERLINE,False,True,Absolute HGB-vs-RF probability gap > 0.20 and HGB probability within 0.05 of F1 threshold.,react_X016.json
+X019,react,borderline,ESCALATE,ESCALATE,"BORDERLINE,SENSITIVE",SENSITIVE,True,True,"A +/-5% monetary perturbation (BILL_AMT1) causes a class flip, triggering the sensitivity escalation policy.",react_X019.json
+X021,react,borderline,ESCALATE,ESCALATE,"BORDERLINE,SENSITIVE",SENSITIVE,True,True,A legal +/-5% monetary perturbation causes a class flip in the HGB model.,react_X021.json
+X022,react,borderline,ESCALATE,ESCALATE,"DISAGREEMENT,BORDERLINE,SENSITIVE,CORRELATED","DISAGREEMENT,SENSITIVE,CORRELATED",True,True,Absolute HGB-vs-RF probability gap of 0.2488 exceeds 0.20; sensitivity analysis shows class flips; recent utilization and bill correlation exceed 0.8.,react_X022.json
+X024,react,borderline,ESCALATE,ESCALATE,"DISAGREEMENT,BORDERLINE,SENSITIVE",DISAGREEMENT,False,True,The absolute probability gap between HGB and RF models (0.2267) exceeds the 0.20 escalation threshold.,react_X024.json
+X025,react,borderline,ESCALATE,ESCALATE,"DISAGREEMENT,BORDERLINE",DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.309 exceeds the 0.20 threshold.,react_X025.json
+X026,react,disagreement,ESCALATE,ESCALATE,DISAGREEMENT,DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.2737 exceeds the 0.20 threshold.,react_X026.json
+X027,react,disagreement,ESCALATE,ESCALATE,"DISAGREEMENT,BORDERLINE",DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.325 exceeds the 0.20 threshold.,react_X027.json
+X028,react,disagreement,ESCALATE,ESCALATE,DISAGREEMENT,DISAGREEMENT,False,True,"The absolute probability gap between HGB and RF models is 0.2004, exceeding the 0.20 escalation threshold.",react_X028.json
+X029,react,disagreement,ESCALATE,ESCALATE,DISAGREEMENT,DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.2086 exceeds the 0.20 threshold.,react_X029.json
+X030,react,disagreement,ESCALATE,ESCALATE,"DISAGREEMENT,CORRELATED",DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.2318 exceeds the 0.20 threshold.,react_X030.json
+X031,react,disagreement,ESCALATE,INCOMPLETE,"DISAGREEMENT,BORDERLINE,SENSITIVE",,False,False,RuntimeError: Provider request failed: 429,react_X031.json
+X032,react,disagreement,ESCALATE,ESCALATE,DISAGREEMENT,DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.2096 exceeds the 0.20 threshold.,react_X032.json
+X033,react,disagreement,ESCALATE,ESCALATE,"DISAGREEMENT,BORDERLINE",DISAGREEMENT,False,True,The absolute probability gap between HGB and RF models (0.2497) exceeds the 0.20 escalation threshold.,react_X033.json
+X034,react,disagreement,ESCALATE,ESCALATE,DISAGREEMENT,DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.2096 exceeds the 0.20 threshold.,react_X034.json
+X036,react,correlated,AUTO,AUTO,CORRELATED,CORRELATED,False,True,"Probability gap, threshold proximity, and sensitivity checks are within policy limits. CORRELATED issue noted due to high utilization and bill correlation.",react_X036.json
+X037,react,correlated,AUTO,INCOMPLETE,CORRELATED,,False,False,RuntimeError: Provider request failed: 429,react_X037.json
+X038,react,correlated,ESCALATE,ESCALATE,"DISAGREEMENT,CORRELATED",DISAGREEMENT,False,True,Absolute HGB-vs-RF probability gap of 0.2097 exceeds the 0.20 threshold.,react_X038.json
+X044,react,correlated,AUTO,AUTO,CORRELATED,CORRELATED,False,True,"Utilization and correlation exceed 0.8, triggering CORRELATED status; all other escalation criteria met.",react_X044.json

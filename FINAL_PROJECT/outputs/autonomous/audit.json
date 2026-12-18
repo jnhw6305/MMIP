@@ -1,0 +1,27 @@
+{
+  "files": 45,
+  "expected": 45,
+  "completed": 44,
+  "native_function_calls": 145,
+  "distinct_tool_paths": {
+    "custom": 4,
+    "fixed": 2,
+    "generic": 5
+  },
+  "model_versions": [
+    "gemini-3.1-flash-lite"
+  ],
+  "failures": [
+    {
+      "file": "generic_C010_0.json",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ],
+  "secret_scan_passed": true,
+  "native_action_trace_match": true,
+  "tool_call_budget_passed": true,
+  "source_hashes_now": {
+    "autonomous_agent.py": "b0f4c91eac713b93d13f5464472df57a36ba00322cf33f2337bed0b7e36cc2e7",
+    "benchmark_autonomous.py": "b99e77a2593f4abaab39ee43ec28c86452fe27f911a0841af8c43e0907312003"
+  }
+}

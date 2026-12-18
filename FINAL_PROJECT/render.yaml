@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: creditguard-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    rootDir: FINAL_PROJECT
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: off
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: CREDITGUARD_PUBLIC_DEMO
+        value: "1"
+      - key: CREDITGUARD_DAILY_REQUEST_LIMIT
+        value: "250"
+      - key: PORT
+        value: "8765"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"

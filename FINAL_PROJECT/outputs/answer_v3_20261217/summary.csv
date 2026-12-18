@@ -1,0 +1,5 @@
+﻿arm,customers,questions,addressed,correct,omitted,equal_customer_strict,all_complete,budget_incomplete,avg_tools,avg_tokens,avg_active_seconds,avg_compiler_extra_seconds,repairs,unsafe_numerical_calls
+creditguard_v3,12,84,84,84,0,1.0,12,0,7.75,34649.5,12.027594108317297,0.0,38,0
+creditguard_v3_raw,12,84,84,48,0,0.5694444444444444,1,0,7.75,34649.5,12.027594108317297,0.0,0,0
+react,12,84,84,51,0,0.611111111111111,1,0,7.666666666666667,31700.916666666668,11.802716749987468,0.0,0,0
+react_same_compiler,12,84,84,84,0,1.0,12,0,7.666666666666667,31700.916666666668,11.802832966658675,0.00011621667120683317,0,0

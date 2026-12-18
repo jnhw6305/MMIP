@@ -1,0 +1,4 @@
+﻿mode,completed_runs,all_runs,completed_only_analysis_accuracy,completed_only_decision_accuracy,infrastructure_failures
+custom,15,15,0.8,0.8666666666666667,0
+fixed,15,15,1.0,1.0,0
+generic,14,15,0.7857142857142857,0.9285714285714286,1

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "repeats": 1,
+  "cases": 15,
+  "modes": [
+    "fixed",
+    "generic",
+    "custom"
+  ],
+  "transport": "4.6 seconds minimum request interval; max 3 attempts on HTTP429/503",
+  "pilot": "Unthrottled failures retained in pilot_runs/, excluded from formal table",
+  "code_sha256": {
+    "autonomous_agent.py": "b0f4c91eac713b93d13f5464472df57a36ba00322cf33f2337bed0b7e36cc2e7",
+    "benchmark_autonomous.py": "b99e77a2593f4abaab39ee43ec28c86452fe27f911a0841af8c43e0907312003"
+  }
+}

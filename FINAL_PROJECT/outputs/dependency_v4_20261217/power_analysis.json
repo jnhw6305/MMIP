@@ -1,0 +1,44 @@
+{
+  "method": "Unconditional exact two-sided McNemar power: D~Bin(N,p10+p01); W|D~Bin(D,p10/(p10+p01)); sum rejection probabilities.",
+  "alpha": 0.05,
+  "target_power": 0.8,
+  "planning_cg_only": 0.2,
+  "planning_react_only": 0.05,
+  "minimum_meaningful_difference": 0.15,
+  "assumptions_are_not_pilot_estimates": true,
+  "rationale": "15pp target under a dynamic-update challenge; no estimate of new paired discordance from static six-case compiler tie.",
+  "chosen_pairs": 96,
+  "chosen_power": 0.8197389793082923,
+  "scenarios": [
+    {
+      "cg_only": 0.15,
+      "react_only": 0.05,
+      "difference": 0.09999999999999999,
+      "first_multiple_of_six_for_80pct": 168
+    },
+    {
+      "cg_only": 0.2,
+      "react_only": 0.05,
+      "difference": 0.15000000000000002,
+      "first_multiple_of_six_for_80pct": 96
+    },
+    {
+      "cg_only": 0.25,
+      "react_only": 0.05,
+      "difference": 0.2,
+      "first_multiple_of_six_for_80pct": 66
+    },
+    {
+      "cg_only": 0.1,
+      "react_only": 0.1,
+      "difference": 0.0,
+      "first_multiple_of_six_for_80pct": null
+    }
+  ],
+  "stopping": "Fixed selected N; no p-value peeking or enlargement based on interim significance; quota interruption preserves resumable partial results.",
+  "sources": [
+    "https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html",
+    "https://www.stata.com/manuals/pss-2powerpairedproportions.pdf"
+  ],
+  "scope": "Power depends on assumed paired discordance. Smaller or absent effects may be underpowered; no guaranteed significance."
+}

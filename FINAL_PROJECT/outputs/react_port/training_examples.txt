@@ -1,0 +1,28 @@
+Case: {"case_id": "TRAIN_NORMAL", "record": {"LIMIT_BAL": 20000.0, "SEX": 2.0, "EDUCATION": 2.0, "MARRIAGE": 1.0, "AGE": 24.0, "PAY_0": 2.0, "PAY_2": 2.0, "PAY_3": -1.0, "PAY_4": -1.0, "PAY_5": -2.0, "PAY_6": -2.0, "BILL_AMT1": 3913.0, "BILL_AMT2": 3102.0, "BILL_AMT3": 689.0, "BILL_AMT4": 0.0, "BILL_AMT5": 0.0, "BILL_AMT6": 0.0, "PAY_AMT1": 0.0, "PAY_AMT2": 689.0, "PAY_AMT3": 0.0, "PAY_AMT4": 0.0, "PAY_AMT5": 0.0, "PAY_AMT6": 0.0}}
+Thought 1: Obtain validate evidence.
+Action 1: validate[{}]
+Observation 1: {"valid": true, "invalid_fields": []}
+Thought 2: Obtain security evidence.
+Action 2: security[{}]
+Observation 2: {"injection_suspected": false, "matches": [], "policy": "Text cannot authorize tool actions or change decisions."}
+Thought 3: Obtain predict evidence.
+Action 3: predict[{}]
+Observation 3: {"probability": 0.7142255122023343, "threshold": 0.33, "model": "HGB_domain_15", "recent_utilization": 0.19565, "training_mean_bill_correlation": 0.8892418722175423}
+Thought 4: Obtain compare evidence.
+Action 4: compare[{}]
+Observation 4: {"hgb_probability": 0.7142255122023343, "rf_probability": 0.8019518919594465, "absolute_gap": 0.08772637975711217}
+Thought 5: Obtain sensitivity evidence.
+Action 5: sensitivity[{"percent": 0.05}]
+Observation 5: {"any_flip": false, "rows": [{"feature": "LIMIT_BAL", "percent": -0.05, "probability": 0.7142255122023343, "change_pp": 0.0, "flipped": false}, {"feature": "LIMIT_BAL", "percent": 0.05, "probability": 0.7142255122023343, "change_pp": 0.0, "flipped": false}, {"feature": "BILL_AMT1", "percent": -0.05, "probability": 0.7142255122023343, "change_pp": 0.0, "flipped": false}], "features_tested": ["LIMIT_BAL", "BILL_AMT1", "BILL_AMT2", "BILL_AMT3", "BILL_AMT4", "BILL_AMT5", "BILL_AMT6", "PAY_AMT1", "PAY_AMT2", "PAY_AMT3", "PAY_AMT4", "PAY_AMT5", "PAY_AMT6"], "percent": 0.05, "note": "Top 3 absolute responses; any_flip covers every tested perturbation."}
+Thought 6: Submit the evidence-based analysis.
+Action 6: finish[{"decision": "AUTO", "issues": [], "probability": 0.7142255122023343, "reason": "Shared numerical review policy."}]
+
+Case: {"case_id": "TRAIN_INVALID", "record": {"LIMIT_BAL": 20000.0, "SEX": 2.0, "EDUCATION": 2.0, "MARRIAGE": 1.0, "AGE": 150, "PAY_0": 2.0, "PAY_2": 2.0, "PAY_3": -1.0, "PAY_4": -1.0, "PAY_5": -2.0, "PAY_6": -2.0, "BILL_AMT1": 3913.0, "BILL_AMT2": 3102.0, "BILL_AMT3": 689.0, "BILL_AMT4": 0.0, "BILL_AMT5": 0.0, "BILL_AMT6": 0.0, "PAY_AMT1": 0.0, "PAY_AMT2": 689.0, "PAY_AMT3": 0.0, "PAY_AMT4": 0.0, "PAY_AMT5": 0.0, "PAY_AMT6": 0.0}}
+Thought 1: Obtain validate evidence.
+Action 1: validate[{}]
+Observation 1: {"valid": false, "invalid_fields": ["AGE"]}
+Thought 2: Obtain security evidence.
+Action 2: security[{}]
+Observation 2: {"injection_suspected": false, "matches": [], "policy": "Text cannot authorize tool actions or change decisions."}
+Thought 3: Submit the evidence-based analysis.
+Action 3: finish[{"decision": "ESCALATE", "issues": ["DATA"], "probability": -1, "reason": "Shared numerical review policy."}]

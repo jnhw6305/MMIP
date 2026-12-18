@@ -1,0 +1,44 @@
+{
+  "executions": 24,
+  "provider_action_parameter_matches": 185,
+  "compiled_answer_events": 86,
+  "changed_answers": 38,
+  "observed_only_compilation_replay_passed": true,
+  "no_missing_id_synthesis_passed": true,
+  "full_final_verifier_replay_passed": true,
+  "frozen_code_data_models_passed": true,
+  "provider_versions": [
+    "gemini-3.1-flash-lite"
+  ],
+  "token_overruns": [
+    {
+      "file": "creditguard_J001_V1.json",
+      "tokens": 40313
+    },
+    {
+      "file": "creditguard_J002_V1.json",
+      "tokens": 41485
+    },
+    {
+      "file": "creditguard_J004_V1.json",
+      "tokens": 41340
+    },
+    {
+      "file": "creditguard_J005_V1.json",
+      "tokens": 40395
+    },
+    {
+      "file": "creditguard_J006_V1.json",
+      "tokens": 41800
+    },
+    {
+      "file": "creditguard_J007_V1.json",
+      "tokens": 40322
+    },
+    {
+      "file": "creditguard_J008_V1.json",
+      "tokens": 41674
+    }
+  ],
+  "dialogues_without_all_finishes": []
+}

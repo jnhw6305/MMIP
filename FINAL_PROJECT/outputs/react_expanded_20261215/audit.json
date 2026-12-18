@@ -1,0 +1,42 @@
+{
+  "source_model_prompt_case_hashes_passed": true,
+  "runs": 150,
+  "independent_customers": 75,
+  "overlap_with_prior_customers": 0,
+  "provider_action_parameter_matches": 775,
+  "tool_request_token_budgets_passed": true,
+  "secret_scan_passed": true,
+  "provider_versions": [
+    "gemini-3.1-flash-lite"
+  ],
+  "verification_rejections": 21,
+  "verified_corrected_fields": 8,
+  "verifier_replay_from_observations_passed": true,
+  "errors": [
+    {
+      "file": "creditguard_X010.json",
+      "error": "RuntimeError: Provider request failed: 429"
+    },
+    {
+      "file": "creditguard_X037.json",
+      "error": "RuntimeError: Provider request failed: 429"
+    },
+    {
+      "file": "react_X031.json",
+      "error": "RuntimeError: Provider request failed: 429"
+    },
+    {
+      "file": "react_X037.json",
+      "error": "RuntimeError: Provider request failed: 429"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  }
+}

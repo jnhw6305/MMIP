@@ -1,0 +1,61 @@
+{
+  "renderer": "Microsoft Word PDF export and Poppler scale-to 1400",
+  "pages": 35,
+  "original_pages_pixel_identical": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "added_pages_visually_reviewed": [
+    34,
+    35
+  ],
+  "offline_agent_tests_passed": 10,
+  "offline_http_tests_passed": 4,
+  "real_model_requests_total": 11,
+  "real_test_initial_incomplete_requests": 5,
+  "real_test_completed_turns_requests": [
+    4,
+    2
+  ],
+  "benchmark_cases_added": 0,
+  "public_deployment": false,
+  "git_push_performed": false,
+  "bulk_cleanup_performed": false,
+  "docker_build_verified": false,
+  "recording_performed": false,
+  "files": {
+    "CreditGuard_期末報告_75案主結果_含互動展示_20261218.docx": "2b602447297bd9694743f7113fc5aa341cd40308cbffce9538c519b2bb84f6a4",
+    "CreditGuard_期末報告_75案主結果_含互動展示_20261218.pdf": "d35332768d2c1327c3c1b77dad0dd181464d49a1b11428f109b3d2d22be2dee0"
+  }
+}

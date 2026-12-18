@@ -1,0 +1,6 @@
+{
+  "custom_only_correct": 3,
+  "react_only_correct": 0,
+  "exact_paired_mcnemar_p": 0.25,
+  "note": "Exploratory purposive sample; p-value not population validation."
+}

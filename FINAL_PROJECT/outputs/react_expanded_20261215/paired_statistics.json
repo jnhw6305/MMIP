@@ -1,0 +1,28 @@
+{
+  "n": 75,
+  "both_success": 53,
+  "both_failure": 1,
+  "creditguard_only_success": 20,
+  "react_only_success": 1,
+  "difference": 0.2533333333333334,
+  "p_two_sided": 2.09808349609375e-05,
+  "stratified_paired_bootstrap_95_ci": [
+    0.17333333333333334,
+    0.3333333333333333
+  ],
+  "same_completed_case_analysis": {
+    "n": 72,
+    "both_success": 53,
+    "both_failure": 0,
+    "creditguard_only_success": 19,
+    "react_only_success": 0,
+    "difference": 0.26388888888888884,
+    "p_two_sided": 3.814697265625e-06,
+    "stratified_paired_bootstrap_95_ci": [
+      0.19444444444444442,
+      0.33333333333333337
+    ]
+  },
+  "primary_positive_significant": true,
+  "robust_positive_significant": true
+}

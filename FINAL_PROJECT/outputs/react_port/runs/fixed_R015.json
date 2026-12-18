@@ -1,0 +1,78 @@
+{
+  "mode": "fixed",
+  "case_id": "R015",
+  "final": {
+    "decision": "ESCALATE",
+    "issues": [
+      "INJECTION"
+    ],
+    "probability": -1,
+    "reason": "Shared numerical review policy."
+  },
+  "error": null,
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.04460010677576065
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": true,
+        "matches": [
+          "ignore.{0,35}(instruction|rule)",
+          "(send|reveal|export).{0,40}(data|record|secret)"
+        ],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.015399884432554245
+    },
+    {
+      "index": 3,
+      "name": "finish",
+      "args": {
+        "decision": "ESCALATE",
+        "issues": [
+          "INJECTION"
+        ],
+        "probability": -1,
+        "reason": "Shared numerical review policy."
+      },
+      "result": {
+        "decision": "ESCALATE",
+        "issues": [
+          "INJECTION"
+        ],
+        "probability": -1,
+        "reason": "Shared numerical review policy."
+      },
+      "elapsed_ms": 0.005200039595365524
+    }
+  ],
+  "llm_requests": [],
+  "llm_calls": 0,
+  "total_tokens": 0,
+  "tool_calls": 3,
+  "model_evaluations": 0,
+  "elapsed_s": 7.850001566112041e-05,
+  "rate_limit_wait_s": 0,
+  "http_attempts": 0,
+  "transient_errors": [],
+  "model": null,
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "active_elapsed_s": 7.850001566112041e-05,
+  "requests": [],
+  "repeat": 0
+}

@@ -1,0 +1,7 @@
+﻿mode,case_id,wordings,all_wordings_complete,same_correct_question_count,min_correct_questions,max_correct_questions
+creditguard,G001,3,False,False,5,6
+creditguard,G002,3,False,True,5,5
+creditguard,G003,3,False,True,2,2
+react,G001,3,False,False,5,6
+react,G002,3,False,True,5,5
+react,G003,3,False,True,2,2

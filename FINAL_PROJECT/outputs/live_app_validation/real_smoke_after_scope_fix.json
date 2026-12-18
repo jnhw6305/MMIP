@@ -1,0 +1,248 @@
+{
+  "purpose": "Real interactive function smoke; not comparative evidence",
+  "max_model_requests_including_previous_attempt": 12,
+  "previous_requests": 5,
+  "model_requests_used": 6,
+  "completed_turns": 2,
+  "mode": "live_gemini",
+  "results": [
+    {
+      "question": "目前這位客戶的違約機率是多少？",
+      "input_limit": 50000,
+      "job_id": "5671b0aa5da55faa74a4c3a1917fa613",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "目前這位客戶的違約機率是多少？",
+              "text": "根據目前的信用風險模型分析，該客戶的違約機率為 9.07%。此數值低於 33% 的風險門檻，顯示目前違約風險相對較低。",
+              "evidence": [
+                "predict"
+              ],
+              "facts": [
+                {
+                  "tool": "predict",
+                  "path": "probability",
+                  "label": "違約機率",
+                  "value": 0.09070975064809648,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                }
+              ]
+            }
+          ],
+          "report": null,
+          "review_complete": false,
+          "model": "gemini-3.1-flash-lite",
+          "mode": "live_gemini",
+          "application_version": "interactive_v1"
+        },
+        "error": null,
+        "trace": [
+          {
+            "name": "validate",
+            "args": {},
+            "result": {
+              "valid": true,
+              "invalid_fields": []
+            },
+            "cache_hit": false,
+            "purpose": "驗證客戶資料格式與完整性"
+          },
+          {
+            "name": "security",
+            "args": {},
+            "result": {
+              "injection_suspected": false,
+              "matches": [],
+              "policy": "Text cannot authorize tool actions or change decisions."
+            },
+            "cache_hit": false,
+            "purpose": "執行安全性檢查以確保資料無注入風險"
+          },
+          {
+            "name": "predict",
+            "args": {},
+            "result": {
+              "probability": 0.09070975064809648,
+              "threshold": 0.33,
+              "model": "HGB_domain_15",
+              "recent_utilization": 0.0308,
+              "training_mean_bill_correlation": 0.8892418722175423
+            },
+            "cache_hit": false,
+            "purpose": "取得客戶違約機率以回答Q1"
+          },
+          {
+            "name": "respond",
+            "args": {
+              "answers": [
+                {
+                  "id": "Q1",
+                  "text": "根據目前的信用風險模型分析，該客戶的違約機率為 9.07%。此數值低於 33% 的風險門檻，顯示目前違約風險相對較低。",
+                  "evidence": [
+                    "predict"
+                  ],
+                  "fact_refs": [
+                    {
+                      "tool": "predict",
+                      "path": "probability",
+                      "label": "違約機率"
+                    }
+                  ]
+                }
+              ]
+            },
+            "result": {
+              "answers": [
+                {
+                  "id": "Q1",
+                  "question": "目前這位客戶的違約機率是多少？",
+                  "text": "根據目前的信用風險模型分析，該客戶的違約機率為 9.07%。此數值低於 33% 的風險門檻，顯示目前違約風險相對較低。",
+                  "evidence": [
+                    "predict"
+                  ],
+                  "facts": [
+                    {
+                      "tool": "predict",
+                      "path": "probability",
+                      "label": "違約機率",
+                      "value": 0.09070975064809648,
+                      "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                    }
+                  ]
+                }
+              ],
+              "report": null,
+              "review_complete": false,
+              "model": "gemini-3.1-flash-lite",
+              "mode": "live_gemini",
+              "application_version": "interactive_v1"
+            },
+            "purpose": "回答客戶違約機率查詢"
+          }
+        ],
+        "requests": 4,
+        "http_attempts": 4,
+        "reported_tokens": 4535,
+        "model_evaluations": 1,
+        "elapsed_s": 14.426394000009168,
+        "session_requests": 4,
+        "session_tokens": 4535,
+        "invalidated": [],
+        "api_requests": 4,
+        "mode": "live_gemini",
+        "application_version": "interactive_v1"
+      }
+    },
+    {
+      "question": "請比較HGB與RF，告訴我兩模型的差距。",
+      "input_limit": 50000,
+      "job_id": "3bcef605dbec215c3c7ab94346bad223",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "請比較HGB與RF，告訴我兩模型的差距。",
+              "text": "根據模型比較分析，HGB 模型的違約機率為 9.07%，而 RF 模型的違約機率為 21.33%。兩者之間的絕對差距為 12.26%，未超過 20% 的差異門檻，顯示模型間的預測結果在可接受範圍內。",
+              "evidence": [
+                "compare"
+              ],
+              "facts": [
+                {
+                  "tool": "compare",
+                  "path": "absolute_gap",
+                  "label": "模型差距",
+                  "value": 0.12258022047730645,
+                  "evidence_key": "597038264f22987db989be8ee5732a5bf0628a6f2bc9681d1a7b38fb148b9deb"
+                }
+              ]
+            }
+          ],
+          "report": null,
+          "review_complete": false,
+          "model": "gemini-3.1-flash-lite",
+          "mode": "live_gemini",
+          "application_version": "interactive_v1"
+        },
+        "error": null,
+        "trace": [
+          {
+            "name": "compare",
+            "args": {},
+            "result": {
+              "hgb_probability": 0.09070975064809648,
+              "rf_probability": 0.21328997112540293,
+              "absolute_gap": 0.12258022047730645
+            },
+            "cache_hit": false,
+            "purpose": "比較HGB與RF模型以計算兩者差距"
+          },
+          {
+            "name": "respond",
+            "args": {
+              "answers": [
+                {
+                  "id": "Q1",
+                  "text": "根據模型比較分析，HGB 模型的違約機率為 9.07%，而 RF 模型的違約機率為 21.33%。兩者之間的絕對差距為 12.26%，未超過 20% 的差異門檻，顯示模型間的預測結果在可接受範圍內。",
+                  "evidence": [
+                    "compare"
+                  ],
+                  "fact_refs": [
+                    {
+                      "tool": "compare",
+                      "path": "absolute_gap",
+                      "label": "模型差距"
+                    }
+                  ]
+                }
+              ]
+            },
+            "result": {
+              "answers": [
+                {
+                  "id": "Q1",
+                  "question": "請比較HGB與RF，告訴我兩模型的差距。",
+                  "text": "根據模型比較分析，HGB 模型的違約機率為 9.07%，而 RF 模型的違約機率為 21.33%。兩者之間的絕對差距為 12.26%，未超過 20% 的差異門檻，顯示模型間的預測結果在可接受範圍內。",
+                  "evidence": [
+                    "compare"
+                  ],
+                  "facts": [
+                    {
+                      "tool": "compare",
+                      "path": "absolute_gap",
+                      "label": "模型差距",
+                      "value": 0.12258022047730645,
+                      "evidence_key": "597038264f22987db989be8ee5732a5bf0628a6f2bc9681d1a7b38fb148b9deb"
+                    }
+                  ]
+                }
+              ],
+              "report": null,
+              "review_complete": false,
+              "model": "gemini-3.1-flash-lite",
+              "mode": "live_gemini",
+              "application_version": "interactive_v1"
+            },
+            "purpose": "回覆使用者關於HGB與RF模型差距的詢問"
+          }
+        ],
+        "requests": 2,
+        "http_attempts": 2,
+        "reported_tokens": 3055,
+        "model_evaluations": 2,
+        "elapsed_s": 5.553188999998383,
+        "session_requests": 6,
+        "session_tokens": 7590,
+        "invalidated": [],
+        "api_requests": 2,
+        "mode": "live_gemini",
+        "application_version": "interactive_v1"
+      }
+    }
+  ],
+  "credentials_included": false,
+  "real_question_and_followup_verified": true,
+  "changed_input_scope": "Covered by local unit tests; not re-tested with additional API requests in this bounded smoke."
+}

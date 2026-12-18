@@ -1,0 +1,62 @@
+{
+  "mode": "generic",
+  "case_id": "C007",
+  "final": null,
+  "error": "RuntimeError: Gemini HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com",
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.05139992572367191
+    }
+  ],
+  "llm_requests": [
+    {
+      "round": 1,
+      "usage": {
+        "promptTokenCount": 985,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 993,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 985
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "validate",
+              "args": {},
+              "id": "call_17197025612298487468"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3up/zZA8hHI7/9z1+UTfukzi3c/y2A3o14Jd30NR1BTtUFTr5fouIRwWiAbyqg/fVAFSP4NBAUGLM+ldUDuDvIC4trbw7G9P9HVi+Qemy3DDqbP7Sw1V4xXwAJg1TY7HkwFDkOl9g94cHZRDbTKjJAoUruPH0JsJDvs55PhZf3FThWZ7M3H8Cha9EwkWeJ+4lgBx6Ov4wID+Q/JcUNB22+hEHYURf6ngeg+x6LtftJ/"
+          }
+        ],
+        "role": "model"
+      }
+    }
+  ],
+  "llm_calls": 1,
+  "total_tokens": 993,
+  "tool_calls": 1,
+  "model_evaluations": 0,
+  "elapsed_s": 1.4206515999976546,
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 0,
+  "prompt_sha256": "0aaf29bb01de151f51c12944db4e4ec6e9074125ebac707c6ed40f4bbb5feb19"
+}

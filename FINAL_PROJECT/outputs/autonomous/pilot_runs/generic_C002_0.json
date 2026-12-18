@@ -1,0 +1,21 @@
+{
+  "mode": "generic",
+  "case_id": "C002",
+  "final": null,
+  "error": "RuntimeError: Gemini HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com",
+  "trace": [],
+  "llm_requests": [],
+  "llm_calls": 0,
+  "total_tokens": 0,
+  "tool_calls": 0,
+  "model_evaluations": 0,
+  "elapsed_s": 0.06671680021099746,
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 0,
+  "prompt_sha256": "0aaf29bb01de151f51c12944db4e4ec6e9074125ebac707c6ed40f4bbb5feb19"
+}

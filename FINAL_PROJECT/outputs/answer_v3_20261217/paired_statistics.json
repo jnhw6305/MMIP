@@ -1,0 +1,11 @@
+{
+  "independent_customers": 12,
+  "primary": "equal_customer_strict",
+  "difference": 0.3888888888888889,
+  "exact_two_sided_signflip_p": 0.0009765625,
+  "paired_customer_bootstrap_ci95": [
+    0.2777777777777778,
+    0.513888888888889
+  ],
+  "scope": "Exploratory; compiler controls descriptive; no pooling with prior studies"
+}

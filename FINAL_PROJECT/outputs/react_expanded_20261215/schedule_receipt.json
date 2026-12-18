@@ -1,0 +1,15 @@
+{
+    "credential_value_written_to_project":  false,
+    "backend":  "Windows Task Scheduler",
+    "start_when_available":  true,
+    "worker":  "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\resume_expanded_job.ps1",
+    "credential_mode":  "ProtectedTemporary",
+    "next_run":  "2026-12-16T16:05:00.0000000+08:00",
+    "visual_review_required_after_generation":  true,
+    "task_name":  "CreditGuardExpanded20261216",
+    "requires_computer_on_and_user_logged_in":  true,
+    "timezone":  "Asia/Taipei",
+    "state":  "Ready",
+    "expected_unstarted_analyses":  53,
+    "temporary_key_deleted_after_attempt":  true
+}

@@ -1,0 +1,80 @@
+{
+  "mode": "custom",
+  "case_id": "C007",
+  "final": null,
+  "error": "RuntimeError: Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.07899990305304527
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": false,
+        "matches": [],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.013499986380338669
+    }
+  ],
+  "llm_requests": [
+    {
+      "round": 1,
+      "usage": {
+        "promptTokenCount": 1111,
+        "candidatesTokenCount": 17,
+        "totalTokenCount": 1128,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1111
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "validate",
+              "args": {},
+              "id": "call_14531656941681950260"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3tNjSgWMZMbfDAw2foKvlOXs8I6vIriYyWu/SovOPu/UImPNRXEHl8kBqPDNS4SzV/Q4hoWtGz4qsZ03TIW1gOlY4RUwbXnE55CFGHK6a/pf/MKoQ1y40zLx09+xm1n38c6uONly6XCOHEAucBhNnGpKZZ5gqxuZOv342OcViR0f9r8CEcZ+QyN3p1Xk0wDBsfb2T6Fb2b+ZjmzZvXC3h37U9oA0C2WhyxlHL9MRxkn"
+          },
+          {
+            "functionCall": {
+              "name": "security",
+              "args": {},
+              "id": "call_14531656941681949277"
+            }
+          }
+        ],
+        "role": "model"
+      }
+    }
+  ],
+  "llm_calls": 1,
+  "total_tokens": 1128,
+  "tool_calls": 2,
+  "model_evaluations": 0,
+  "elapsed_s": 2.9687570999376476,
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 1,
+  "prompt_sha256": "7a6c06bdd6776f73004c164b8d4ad3c67164fa748df2952996bc65cff5758dd3"
+}

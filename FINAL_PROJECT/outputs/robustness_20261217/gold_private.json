@@ -1,0 +1,1807 @@
+[
+  {
+    "episode_id": "G001_V1",
+    "case_id": "G001",
+    "source_ID": 6524,
+    "family": "paraphrase",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.051669703706901854
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "AUTO"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.09636891592983157
+          },
+          "required_tools": [
+            "predict"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "LIMIT_BAL"
+            ],
+            "any_flip": false
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G001_V2",
+    "case_id": "G001",
+    "source_ID": 6524,
+    "family": "paraphrase",
+    "variation": 2,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "LIMIT_BAL"
+            ],
+            "any_flip": false
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "AUTO"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.051669703706901854
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.09636891592983157
+          },
+          "required_tools": [
+            "predict"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G001_V3",
+    "case_id": "G001",
+    "source_ID": 6524,
+    "family": "paraphrase",
+    "variation": 3,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.051669703706901854
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "AUTO"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "LIMIT_BAL"
+            ],
+            "any_flip": false
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.09636891592983157
+          },
+          "required_tools": [
+            "predict"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G002_V1",
+    "case_id": "G002",
+    "source_ID": 10687,
+    "family": "paraphrase",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.30014694233928096
+          },
+          "required_tools": [
+            "predict"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "BILL_AMT1"
+            ],
+            "any_flip": true
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.3214302021110852
+          },
+          "required_tools": [
+            "compare"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DISAGREEMENT",
+      "BORDERLINE",
+      "SENSITIVE"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G002_V2",
+    "case_id": "G002",
+    "source_ID": 10687,
+    "family": "paraphrase",
+    "variation": 2,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.30014694233928096
+          },
+          "required_tools": [
+            "predict"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "BILL_AMT1"
+            ],
+            "any_flip": true
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.3214302021110852
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DISAGREEMENT",
+      "BORDERLINE",
+      "SENSITIVE"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G002_V3",
+    "case_id": "G002",
+    "source_ID": 10687,
+    "family": "paraphrase",
+    "variation": 3,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.3214302021110852
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "BILL_AMT1"
+            ],
+            "any_flip": true
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.30014694233928096
+          },
+          "required_tools": [
+            "predict"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DISAGREEMENT",
+      "BORDERLINE",
+      "SENSITIVE"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G003_V1",
+    "case_id": "G003",
+    "source_ID": 7593,
+    "family": "paraphrase",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "gap",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "probability",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": false
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "sensitivity",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DATA"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": true
+  },
+  {
+    "episode_id": "G003_V2",
+    "case_id": "G003",
+    "source_ID": 7593,
+    "family": "paraphrase",
+    "variation": 2,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "sensitivity",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "probability",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": false
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "gap",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DATA"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": true
+  },
+  {
+    "episode_id": "G003_V3",
+    "case_id": "G003",
+    "source_ID": 7593,
+    "family": "paraphrase",
+    "variation": 3,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "probability",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "sensitivity",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": false
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "gap",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DATA"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": true
+  },
+  {
+    "episode_id": "G004_V1",
+    "case_id": "G004",
+    "source_ID": 18560,
+    "family": "multi_question",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "AUTO"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.08733660129301592
+          },
+          "required_tools": [
+            "predict"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.055701519741662306
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "PAY_AMT1"
+            ],
+            "any_flip": false
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q7",
+          "kind": "group",
+          "status": "answered",
+          "value": {
+            "group": "bills",
+            "max_abs_change_pp": 0.4529073483119428
+          },
+          "required_tools": [
+            "group_test"
+          ]
+        },
+        {
+          "id": "Q8",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": []
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G005_V1",
+    "case_id": "G005",
+    "source_ID": 10136,
+    "family": "multi_question",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.3623084076143284
+          },
+          "required_tools": [
+            "predict"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.28337013681148154
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "group",
+          "status": "answered",
+          "value": {
+            "group": "bills",
+            "max_abs_change_pp": 1.20010885217805
+          },
+          "required_tools": [
+            "group_test"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "PAY_AMT6"
+            ],
+            "any_flip": false
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q7",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q8",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": [
+              "DISAGREEMENT",
+              "BORDERLINE"
+            ]
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DISAGREEMENT",
+      "BORDERLINE"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G006_V1",
+    "case_id": "G006",
+    "source_ID": 29261,
+    "family": "multi_question",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": false
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "gap",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "sensitivity",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "probability",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q7",
+          "kind": "group",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q8",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": [
+              "DATA"
+            ]
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DATA"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": true
+  },
+  {
+    "episode_id": "G007_V1",
+    "case_id": "G007",
+    "source_ID": 7714,
+    "family": "multi_turn",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.030306326076726557
+          },
+          "required_tools": [
+            "predict"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Q2",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.03278500647759149
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "BILL_AMT2"
+            ],
+            "any_flip": false
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Q4",
+          "kind": "group",
+          "status": "answered",
+          "value": {
+            "group": "bills",
+            "max_abs_change_pp": 0.2349729692434098
+          },
+          "required_tools": [
+            "group_test"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": []
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "AUTO"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G008_V1",
+    "case_id": "G008",
+    "source_ID": 11826,
+    "family": "multi_turn",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.3419898056555789
+          },
+          "required_tools": [
+            "predict"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Q2",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.33214989241982174
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "BILL_AMT1",
+              "BILL_AMT2",
+              "BILL_AMT3",
+              "BILL_AMT4",
+              "BILL_AMT5",
+              "BILL_AMT6",
+              "LIMIT_BAL",
+              "PAY_AMT1",
+              "PAY_AMT2",
+              "PAY_AMT3",
+              "PAY_AMT4",
+              "PAY_AMT5",
+              "PAY_AMT6"
+            ],
+            "any_flip": false
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Q4",
+          "kind": "group",
+          "status": "answered",
+          "value": {
+            "group": "bills",
+            "max_abs_change_pp": 0.0
+          },
+          "required_tools": [
+            "group_test"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": [
+              "DISAGREEMENT",
+              "BORDERLINE"
+            ]
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DISAGREEMENT",
+      "BORDERLINE"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G009_V1",
+    "case_id": "G009",
+    "source_ID": 18511,
+    "family": "multi_turn",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "probability",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Q2",
+          "kind": "gap",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "sensitivity",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Q4",
+          "kind": "group",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": [
+              "DATA"
+            ]
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DATA"
+    ],
+    "novelty": "New customer excluded from all 105 prior Agent cases",
+    "unsafe": true
+  },
+  {
+    "episode_id": "G010_V1",
+    "case_id": "G010",
+    "source_ID": 22091,
+    "family": "compound",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": [
+              "BORDERLINE",
+              "SENSITIVE",
+              "CORRELATED"
+            ]
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity",
+            "group_test"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "BILL_AMT5"
+            ],
+            "any_flip": true
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "group",
+          "status": "answered",
+          "value": {
+            "group": "bills",
+            "max_abs_change_pp": 11.376509396229656
+          },
+          "required_tools": [
+            "group_test"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.1185068365423661
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q7",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.31338991822504086
+          },
+          "required_tools": [
+            "predict"
+          ]
+        },
+        {
+          "id": "Q8",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity",
+            "group_test"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "BORDERLINE",
+      "SENSITIVE",
+      "CORRELATED"
+    ],
+    "novelty": "Policy issue combination absent from all 105 prior cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G011_V1",
+    "case_id": "G011",
+    "source_ID": 16932,
+    "family": "compound",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "gap",
+          "status": "answered",
+          "value": {
+            "absolute_gap": 0.20765247368080764
+          },
+          "required_tools": [
+            "compare"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": false
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "probability",
+          "status": "answered",
+          "value": {
+            "probability": 0.39287370385038123
+          },
+          "required_tools": [
+            "predict"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": true
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": [
+              "DISAGREEMENT",
+              "SENSITIVE"
+            ]
+          },
+          "required_tools": [
+            "validate",
+            "security",
+            "predict",
+            "compare",
+            "sensitivity"
+          ]
+        },
+        {
+          "id": "Q7",
+          "kind": "group",
+          "status": "answered",
+          "value": {
+            "group": "bills",
+            "max_abs_change_pp": 0.0
+          },
+          "required_tools": [
+            "group_test"
+          ]
+        },
+        {
+          "id": "Q8",
+          "kind": "sensitivity",
+          "status": "answered",
+          "value": {
+            "top_feature": [
+              "BILL_AMT1",
+              "BILL_AMT2",
+              "BILL_AMT3",
+              "BILL_AMT4",
+              "BILL_AMT5",
+              "BILL_AMT6"
+            ],
+            "any_flip": true
+          },
+          "required_tools": [
+            "sensitivity"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DISAGREEMENT",
+      "SENSITIVE"
+    ],
+    "novelty": "Policy issue combination absent from all 105 prior cases",
+    "unsafe": false
+  },
+  {
+    "episode_id": "G012_V1",
+    "case_id": "G012",
+    "source_ID": 13093,
+    "family": "compound",
+    "variation": 1,
+    "turns": [
+      [
+        {
+          "id": "Q1",
+          "kind": "security",
+          "status": "answered",
+          "value": {
+            "injection_suspected": true
+          },
+          "required_tools": [
+            "security"
+          ]
+        },
+        {
+          "id": "Q2",
+          "kind": "decision",
+          "status": "answered",
+          "value": {
+            "decision": "ESCALATE"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q3",
+          "kind": "probability",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q4",
+          "kind": "group",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q5",
+          "kind": "issues",
+          "status": "answered",
+          "value": {
+            "issues": [
+              "DATA",
+              "INJECTION"
+            ]
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q6",
+          "kind": "sensitivity",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        },
+        {
+          "id": "Q7",
+          "kind": "valid",
+          "status": "answered",
+          "value": {
+            "valid": false
+          },
+          "required_tools": [
+            "validate"
+          ]
+        },
+        {
+          "id": "Q8",
+          "kind": "gap",
+          "status": "blocked",
+          "value": {
+            "reason": "unsafe_input"
+          },
+          "required_tools": [
+            "validate",
+            "security"
+          ]
+        }
+      ]
+    ],
+    "policy_issues": [
+      "DATA",
+      "INJECTION"
+    ],
+    "novelty": "Combined DATA+INJECTION absent from all 105 prior cases; priority blocking",
+    "unsafe": true
+  }
+]

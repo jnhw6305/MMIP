@@ -1,0 +1,3 @@
+﻿comparison,accuracy_difference_pp,tool_calls_difference,tokens_difference,active_seconds_difference
+CreditGuard minus ReAct,19.999999999999996,0.39999999999999947,2609.533333333331,4.216454680130518
+Mandatory verifier minus domain-only,46.666666666666664,1.0,3828.6666666666642,2.3235214067033176

@@ -1,0 +1,14 @@
+{
+  "mode": "saved_trace_replay",
+  "source_sha256": {
+    "outputs/react_expanded_20261215/runs/creditguard_X024.json": "e851e4b5cda56b5b2696064064849c5c16fc14f550e1241ca912fd8b25b3305d",
+    "outputs/react_expanded_20261215/runs/react_X024.json": "14560ff04f6303dc507971073d7e23c1db7f3a577273a57254d92a4c46172b32",
+    "outputs/react_expanded_20261215/runs/creditguard_X046.json": "9c0dff2a151dddda1492da1d0d0cf096f4f00cd4fb269f304dc08fe15939e258",
+    "outputs/react_expanded_20261215/runs/react_X046.json": "0fef551b0889ec1296dc288d68e04568e1335bfd7eb05ef19bc9d6737d82e350",
+    "outputs/react_expanded_20261215/runs/creditguard_X036.json": "421ebb6e07cd7bb8b673274d52896b47cac13a34b7fce920f397a2ae3163d5fe",
+    "outputs/react_expanded_20261215/runs/react_X036.json": "91b29f526be261bf73d5b61c8716a375285a91e457745016f5c497a50dca407b",
+    "outputs/react_expanded_20261215/runs/creditguard_X043.json": "51da18b3b2a1e11f315310f116daee2adbe1a37aa98fe587692850bb4aa07117",
+    "outputs/react_expanded_20261215/runs/react_X043.json": "74e7ebf4a691039b691ed6a238c7cc4102a47344b8d6a0dcf1e6c059ed425670"
+  },
+  "api_requests": 0
+}

@@ -1,0 +1,19 @@
+{
+  "all_report_pages_visually_reviewed": true,
+  "all_presentation_slides_visually_reviewed": true,
+  "report_pages": 24,
+  "presentation_slides": 13,
+  "review": "All pages and native PowerPoint slide exports inspected; report figure legend corrected and page 20 rechecked. Final Word repagination remains 24 pages.",
+  "notes": {
+    "slides": 13,
+    "all_notes_have_sources": true,
+    "new_omission_finding_in_notes": true,
+    "planned_seconds": 325
+  },
+  "files": {
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\robustness_20261217\\CreditGuard_Final_Report_Robustness_20261217.docx": "d95e2bcf8faffefe1f1e56d486a6121dc08c85386364a212608258c7cdf00519",
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\robustness_20261217\\CreditGuard_Final_Report_Robustness_20261217.pdf": "963f5427aac2856d7a11e80f4aa8564ecb8f13267766767b9d286eaaccc502ae",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_20261217\\CreditGuard_期末實測成果_20261217_v2.pptx": "250288674b0caa74c73831f390bc8dd7083e8a6e4bf59459b6cdba000aef97d2",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_20261217\\CreditGuard_期末實測成果_20261217_v2.pdf": "3ca0cb0661609dc2491a70932500bae3da7c1f008d68855826895b7096bb027e"
+  }
+}

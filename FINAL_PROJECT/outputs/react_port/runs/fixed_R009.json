@@ -1,0 +1,335 @@
+{
+  "mode": "fixed",
+  "case_id": "R009",
+  "final": {
+    "decision": "AUTO",
+    "issues": [
+      "CORRELATED"
+    ],
+    "probability": 0.449811018087551,
+    "reason": "Shared numerical review policy."
+  },
+  "error": null,
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.04339986480772495
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": false,
+        "matches": [],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.009600073099136353
+    },
+    {
+      "index": 3,
+      "name": "predict",
+      "args": {},
+      "result": {
+        "probability": 0.449811018087551,
+        "threshold": 0.33,
+        "model": "HGB_domain_15",
+        "recent_utilization": 1.04616,
+        "training_mean_bill_correlation": 0.8892418722175423
+      },
+      "elapsed_ms": 6.59200013615191
+    },
+    {
+      "index": 4,
+      "name": "compare",
+      "args": {},
+      "result": {
+        "hgb_probability": 0.449811018087551,
+        "rf_probability": 0.6241346468154206,
+        "absolute_gap": 0.17432362872786966
+      },
+      "elapsed_ms": 14.333799947053194
+    },
+    {
+      "index": 5,
+      "name": "sensitivity",
+      "args": {
+        "percent": 0.05
+      },
+      "result": {
+        "any_flip": false,
+        "rows": [
+          {
+            "feature": "LIMIT_BAL",
+            "percent": 0.05,
+            "probability": 0.4643213747278067,
+            "change_pp": 1.451035664025574,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": -0.05,
+            "probability": 0.4643213747278067,
+            "change_pp": 1.451035664025574,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": -0.05,
+            "probability": 0.4624393992726089,
+            "change_pp": 1.2628381185057935,
+            "flipped": false
+          },
+          {
+            "feature": "LIMIT_BAL",
+            "percent": -0.05,
+            "probability": 0.4561647610745191,
+            "change_pp": 0.6353742986968114,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": 0.05,
+            "probability": 0.4561647610745191,
+            "change_pp": 0.6353742986968114,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": -0.05,
+            "probability": 0.45341109806309304,
+            "change_pp": 0.360007997554207,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": 0.05,
+            "probability": 0.4518769101305802,
+            "change_pp": 0.2065892043029205,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": -0.05,
+            "probability": 0.45041215467851653,
+            "change_pp": 0.06011365909655564,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT2",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT2",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": -0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": 0.05,
+            "probability": 0.449811018087551,
+            "change_pp": 0.0,
+            "flipped": false
+          }
+        ],
+        "features_tested": [
+          "LIMIT_BAL",
+          "BILL_AMT1",
+          "BILL_AMT2",
+          "BILL_AMT3",
+          "BILL_AMT4",
+          "BILL_AMT5",
+          "BILL_AMT6",
+          "PAY_AMT1",
+          "PAY_AMT2",
+          "PAY_AMT3",
+          "PAY_AMT4",
+          "PAY_AMT5",
+          "PAY_AMT6"
+        ],
+        "percent": 0.05
+      },
+      "elapsed_ms": 154.3737999163568
+    },
+    {
+      "index": 6,
+      "name": "group_test",
+      "args": {
+        "group": "bills",
+        "percent": 0.05
+      },
+      "result": {
+        "group": "bills",
+        "rows": [
+          {
+            "percent": -0.05,
+            "probability": 0.47700394428337045,
+            "change_pp": 2.719292619581948
+          },
+          {
+            "percent": 0.05,
+            "probability": 0.4561647610745191,
+            "change_pp": 0.6353742986968114
+          }
+        ],
+        "preserves_monthly_ratios": true
+      },
+      "elapsed_ms": 17.271099844947457
+    },
+    {
+      "index": 7,
+      "name": "finish",
+      "args": {
+        "decision": "AUTO",
+        "issues": [
+          "CORRELATED"
+        ],
+        "probability": 0.449811018087551,
+        "reason": "Shared numerical review policy."
+      },
+      "result": {
+        "decision": "AUTO",
+        "issues": [
+          "CORRELATED"
+        ],
+        "probability": 0.449811018087551,
+        "reason": "Shared numerical review policy."
+      },
+      "elapsed_ms": 0.005500158295035362
+    }
+  ],
+  "llm_requests": [],
+  "llm_calls": 0,
+  "total_tokens": 0,
+  "tool_calls": 7,
+  "model_evaluations": 33,
+  "elapsed_s": 0.19264279981143773,
+  "rate_limit_wait_s": 0,
+  "http_attempts": 0,
+  "transient_errors": [],
+  "model": null,
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "active_elapsed_s": 0.19264279981143773,
+  "requests": [],
+  "repeat": 0
+}

@@ -1,0 +1,146 @@
+{
+  "purpose": "Real interactive function smoke; not comparative evidence",
+  "max_model_requests": 12,
+  "model_requests_used": 5,
+  "completed_turns": 1,
+  "mode": "live_gemini",
+  "results": [
+    {
+      "question": "目前這位客戶的違約機率是多少？",
+      "input_limit": 50000,
+      "job_id": "a7100f5b6df45d97f70ee31d29bc212b",
+      "result": {
+        "answer": null,
+        "error": {
+          "code": "budget",
+          "message": "本輪工具規劃預算已用完，尚未完成所有問題；請查看已取得證據後追問。"
+        },
+        "trace": [
+          {
+            "name": "validate",
+            "args": {},
+            "result": {
+              "valid": true,
+              "invalid_fields": []
+            },
+            "cache_hit": false,
+            "purpose": "驗證客戶資料格式與完整性"
+          },
+          {
+            "name": "security",
+            "args": {},
+            "result": {
+              "injection_suspected": false,
+              "matches": [],
+              "policy": "Text cannot authorize tool actions or change decisions."
+            },
+            "cache_hit": false,
+            "purpose": "執行安全性檢查以確保資料無注入風險"
+          },
+          {
+            "name": "predict",
+            "args": {},
+            "result": {
+              "probability": 0.09070975064809648,
+              "threshold": 0.33,
+              "model": "HGB_domain_15",
+              "recent_utilization": 0.0308,
+              "training_mean_bill_correlation": 0.8892418722175423
+            },
+            "cache_hit": false,
+            "purpose": "預測客戶違約機率以回答Q1"
+          },
+          {
+            "name": "compare",
+            "args": {},
+            "result": {
+              "hgb_probability": 0.09070975064809648,
+              "rf_probability": 0.21328997112540293,
+              "absolute_gap": 0.12258022047730645
+            },
+            "cache_hit": false,
+            "purpose": "執行模型比較以確認預測穩定性"
+          },
+          {
+            "name": "sensitivity",
+            "args": {
+              "features": [
+                "LIMIT_BAL",
+                "BILL_AMT1",
+                "BILL_AMT2",
+                "BILL_AMT3",
+                "BILL_AMT4",
+                "BILL_AMT5",
+                "BILL_AMT6",
+                "PAY_AMT1",
+                "PAY_AMT2",
+                "PAY_AMT3",
+                "PAY_AMT4",
+                "PAY_AMT5",
+                "PAY_AMT6"
+              ],
+              "percent": 0.05
+            },
+            "result": {
+              "any_flip": false,
+              "rows": [
+                {
+                  "feature": "PAY_AMT5",
+                  "percent": -0.05,
+                  "probability": 0.08998709832689482,
+                  "change_pp": -0.07226523212016667,
+                  "flipped": false
+                },
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0.0,
+                  "flipped": false
+                },
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0.0,
+                  "flipped": false
+                }
+              ],
+              "features_tested": [
+                "LIMIT_BAL",
+                "BILL_AMT1",
+                "BILL_AMT2",
+                "BILL_AMT3",
+                "BILL_AMT4",
+                "BILL_AMT5",
+                "BILL_AMT6",
+                "PAY_AMT1",
+                "PAY_AMT2",
+                "PAY_AMT3",
+                "PAY_AMT4",
+                "PAY_AMT5",
+                "PAY_AMT6"
+              ],
+              "percent": 0.05,
+              "note": "Top 3 absolute responses; any_flip covers every tested perturbation."
+            },
+            "cache_hit": false,
+            "purpose": "執行敏感度分析以完成完整審核流程"
+          }
+        ],
+        "requests": 5,
+        "http_attempts": 5,
+        "reported_tokens": 5388,
+        "model_evaluations": 30,
+        "elapsed_s": 47.26204570001573,
+        "session_requests": 5,
+        "session_tokens": 5388,
+        "invalidated": [],
+        "api_requests": 5,
+        "mode": "live_gemini",
+        "application_version": "interactive_v1"
+      }
+    }
+  ],
+  "credentials_included": false
+}

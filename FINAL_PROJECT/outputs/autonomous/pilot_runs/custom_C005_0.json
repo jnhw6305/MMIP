@@ -1,0 +1,404 @@
+{
+  "mode": "custom",
+  "case_id": "C005",
+  "final": null,
+  "error": "RuntimeError: Gemini HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com",
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.05230004899203777
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": false,
+        "matches": [],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.011200085282325745
+    },
+    {
+      "index": 3,
+      "name": "predict",
+      "args": {},
+      "result": {
+        "probability": 0.2844531082404243,
+        "threshold": 0.33,
+        "model": "HGB_domain_15",
+        "recent_utilization": -0.0018166666666666667,
+        "training_mean_bill_correlation": 0.8892418722175423
+      },
+      "elapsed_ms": 7.272299844771624
+    },
+    {
+      "index": 4,
+      "name": "compare",
+      "args": {},
+      "result": {
+        "hgb_probability": 0.2844531082404243,
+        "rf_probability": 0.2752546433433657,
+        "absolute_gap": 0.009198464897058611
+      },
+      "elapsed_ms": 14.345100149512291
+    },
+    {
+      "index": 5,
+      "name": "sensitivity",
+      "args": {
+        "percent": 0.05
+      },
+      "result": {
+        "any_flip": false,
+        "rows": [
+          {
+            "feature": "LIMIT_BAL",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "LIMIT_BAL",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT2",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT2",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": -0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": 0.05,
+            "probability": 0.2844531082404243,
+            "change_pp": 0.0,
+            "flipped": false
+          }
+        ],
+        "features_tested": [
+          "LIMIT_BAL",
+          "BILL_AMT1",
+          "BILL_AMT2",
+          "BILL_AMT3",
+          "BILL_AMT4",
+          "BILL_AMT5",
+          "BILL_AMT6",
+          "PAY_AMT1",
+          "PAY_AMT2",
+          "PAY_AMT3",
+          "PAY_AMT4",
+          "PAY_AMT5",
+          "PAY_AMT6"
+        ],
+        "percent": 0.05
+      },
+      "elapsed_ms": 149.9063998926431
+    }
+  ],
+  "llm_requests": [
+    {
+      "round": 1,
+      "usage": {
+        "promptTokenCount": 1119,
+        "candidatesTokenCount": 17,
+        "totalTokenCount": 1136,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1119
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "validate",
+              "args": {},
+              "id": "call_16137449123902468666"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3tHonvQxdam6isZ93Ki2qJSwNXf/A7MTV2gto3an/ehrqsrbbkdH/00teiJ1KztVvjonbbxnr0uRsjo0MgSXnxJUEm3xv38vCuWBSsn8JUcvBjeAzjj6wZa7suGdrkGOSIwQCr07GzDv33I3DlD8bjapkkr8O9VSfXurlpFYlMFY80UmbwOeloI+RsQKjf1Nh/4HY9ulAz4Xa2oysml922WH1BmJCjbi0LcDQEhgeNg"
+          },
+          {
+            "functionCall": {
+              "name": "security",
+              "args": {},
+              "id": "call_16137449123902469615"
+            }
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 2,
+      "usage": {
+        "promptTokenCount": 1178,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1186,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1178
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "predict",
+              "args": {},
+              "id": "call_13807554557442451279"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3vdDJrDpQzzza+0JMqCPUl/Y+6YWxuOzWtlxbt4LX/QxOp8kB6O/eY2lP1L7ZNGL2Vq6Y65tTuQrmJ62O8YtHHlzYq5JuO3v03sRLjjCwv0kkLsZ3l2du0AdTRXZZ/GIKO+kSYqUn2RVOLUcJ3i+sJVfGfFUr5+trsaqiBj1Fpc876+w6h8kMpGqBaw+LCUN7XdW7ngJ2Y13fCV9PiKpuhofTPiy1gAyENHpICeuoEW"
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 3,
+      "usage": {
+        "promptTokenCount": 1282,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1290,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1282
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "compare",
+              "args": {},
+              "id": "call_11572640606905352176"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3u2UxaZW/Ncb7ljS6UsEIra5oIKEAfN1RHa1xBAgy79x7Nj5WO7RVAuwxGgt6z/M6k2OiAmYE69nnmyqGzrfbURKAmS5SHPV844reoROqc/ETNjri2qZcg8aFJ5NS7+yEswmd6P/ONmx/qLdqNUz8CarVKD8r5M2vs/8Vmt1M3rlxp9iY7lhO02j02wYRn1QgvYDNl2iQxRfPUacPNgh8irYrzWfdcOWIior4G34oJx"
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 4,
+      "usage": {
+        "promptTokenCount": 1365,
+        "candidatesTokenCount": 15,
+        "totalTokenCount": 1380,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1365
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "sensitivity",
+              "args": {
+                "percent": 0.05
+              },
+              "id": "call_7445540778070688906"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3sy9lhZvZ1N7Xep/4kcuDYRPBI87TYTwV5jxnOfnAw8ytG5wIb4HkfsenX3T967jg+la5j+hs3uu381+Tqw1ndBFfeTd2HzGwlFJSpCxghYMntRONuIxEojFVSYlbKeJwGGmUF/w/bjxqzioI5jJ4VvDXN6pJNVaIdeS25GR0dg6blbRVLW9eyJ5fPF5vi4tKQkL67gxzKy+TavqLRUq1Sg9J5RjDW/xrdVunmi1yKe"
+          }
+        ],
+        "role": "model"
+      }
+    }
+  ],
+  "llm_calls": 4,
+  "total_tokens": 4992,
+  "tool_calls": 5,
+  "model_evaluations": 30,
+  "elapsed_s": 8.979855099925771,
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 0,
+  "prompt_sha256": "7a6c06bdd6776f73004c164b8d4ad3c67164fa748df2952996bc65cff5758dd3"
+}

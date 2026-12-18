@@ -1,0 +1,27 @@
+{
+  "report_pages": 33,
+  "presentation_slides": 13,
+  "all_report_pages_visually_reviewed": true,
+  "all_presentation_slides_visually_reviewed": true,
+  "renderers": [
+    "Microsoft Word PDF export plus Poppler",
+    "Microsoft PowerPoint native PNG/PDF export"
+  ],
+  "report_revision_check": "After all33 pages inspected, moved conclusion to new page. Rerendered all33; only29,30 changed and both were inspected again.",
+  "planned_oral_seconds": 330,
+  "script_characters": 1351,
+  "native_chart_count": 4,
+  "native_table_count": 12,
+  "all13_notes_have_sources": true,
+  "api_requests": 0,
+  "scope": "Original75 main result; version controls/cost/failures disclosed; v4 remains paused.",
+  "files": {
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\final_75_main_20261217\\CreditGuard_期末報告_75案主結果_20261217.docx": "8caf47738c0113233cd98f58677e0e47b93cdabebcc713047b03646eaf7f2cf1",
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\final_75_main_20261217\\CreditGuard_期末報告_75案主結果_20261217.pdf": "979df2f40903847e03d624d9e9d226e271c0538bd750c8f46e7233f3fb914d2e",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_75_main_20261217\\CreditGuard_期末簡報_75案主結果_20261217.pptx": "1e4f82faadb439b085dc12b866381356c57fc31bbcae64b0f768ad0e11eb3f1c",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_75_main_20261217\\CreditGuard_期末簡報_75案主結果_20261217.pdf": "dcff73e13c352ca7bf6df13748371be6355f42f3942daa4476e1276ff4a16d30"
+  },
+  "oral_manuscript_pages": 3,
+  "all_oral_pages_visually_reviewed": true,
+  "oral_docx_sha256": "752fb3d69c5ed6b9b97ad6f809a17c7d96a0b124674c243ed4095ff96c16fa80"
+}

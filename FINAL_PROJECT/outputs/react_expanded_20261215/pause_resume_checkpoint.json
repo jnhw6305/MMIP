@@ -1,0 +1,252 @@
+{
+  "snapshot_utc": "2026-12-15T13:20:15.123187+00:00",
+  "status": "paused_daily_quota",
+  "planned_independent_customers": 75,
+  "planned_analyses": 150,
+  "executed_analyses": 97,
+  "normally_finished_workflows": 93,
+  "service_failures": [
+    {
+      "mode": "creditguard",
+      "case_id": "X010",
+      "error": "RuntimeError: Provider request failed: 429"
+    },
+    {
+      "mode": "creditguard",
+      "case_id": "X037",
+      "error": "RuntimeError: Provider request failed: 429"
+    },
+    {
+      "mode": "react",
+      "case_id": "X031",
+      "error": "RuntimeError: Provider request failed: 429"
+    },
+    {
+      "mode": "react",
+      "case_id": "X037",
+      "error": "RuntimeError: Provider request failed: 429"
+    }
+  ],
+  "unstarted_analyses": [
+    {
+      "case_id": "X031",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X027",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X027",
+      "mode": "react"
+    },
+    {
+      "case_id": "X049",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X049",
+      "mode": "react"
+    },
+    {
+      "case_id": "X052",
+      "mode": "react"
+    },
+    {
+      "case_id": "X052",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X038",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X038",
+      "mode": "react"
+    },
+    {
+      "case_id": "X065",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X065",
+      "mode": "react"
+    },
+    {
+      "case_id": "X042",
+      "mode": "react"
+    },
+    {
+      "case_id": "X042",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X007",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X007",
+      "mode": "react"
+    },
+    {
+      "case_id": "X050",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X050",
+      "mode": "react"
+    },
+    {
+      "case_id": "X036",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X036",
+      "mode": "react"
+    },
+    {
+      "case_id": "X075",
+      "mode": "react"
+    },
+    {
+      "case_id": "X075",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X074",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X074",
+      "mode": "react"
+    },
+    {
+      "case_id": "X003",
+      "mode": "react"
+    },
+    {
+      "case_id": "X003",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X019",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X019",
+      "mode": "react"
+    },
+    {
+      "case_id": "X072",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X072",
+      "mode": "react"
+    },
+    {
+      "case_id": "X012",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X012",
+      "mode": "react"
+    },
+    {
+      "case_id": "X034",
+      "mode": "react"
+    },
+    {
+      "case_id": "X034",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X009",
+      "mode": "react"
+    },
+    {
+      "case_id": "X009",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X030",
+      "mode": "react"
+    },
+    {
+      "case_id": "X030",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X018",
+      "mode": "react"
+    },
+    {
+      "case_id": "X018",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X043",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X043",
+      "mode": "react"
+    },
+    {
+      "case_id": "X068",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X068",
+      "mode": "react"
+    },
+    {
+      "case_id": "X066",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X066",
+      "mode": "react"
+    },
+    {
+      "case_id": "X035",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X035",
+      "mode": "react"
+    },
+    {
+      "case_id": "X063",
+      "mode": "react"
+    },
+    {
+      "case_id": "X063",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X016",
+      "mode": "creditguard"
+    },
+    {
+      "case_id": "X016",
+      "mode": "react"
+    },
+    {
+      "case_id": "X046",
+      "mode": "react"
+    },
+    {
+      "case_id": "X046",
+      "mode": "creditguard"
+    }
+  ],
+  "counts_are_execution_status_not_correctness": true,
+  "interim_confirmatory_p_value_generated": false,
+  "daily_limit_returned_by_provider": 500,
+  "scheduled_resume_at": "2026-12-16T16:05:00.0000000+08:00",
+  "backend": "Windows Task Scheduler",
+  "task_name": "CreditGuardExpanded20261216",
+  "preserve_failed_runs": true,
+  "frozen_manifest_sha256": "5f7216bac0680cfcbf6d8f522497a7c5b97a5f77b4e4ac8b7cba1e889e27c842"
+}

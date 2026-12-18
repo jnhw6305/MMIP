@@ -1,0 +1,22 @@
+{
+  "code_sha256": {
+    "react_credit.py": "57723e81ef531ebfec155555aab3546a833da323a061564bd06f01cb9e6452b2",
+    "autonomous_agent.py": "b0f4c91eac713b93d13f5464472df57a36ba00322cf33f2337bed0b7e36cc2e7",
+    "train_improved.py": "5fe2cb2cc31c02cd37020f6b2db91e3c2aabcc0d69ca773804162fa884898cbf",
+    "benchmark_autonomous.py": "b99e77a2593f4abaab39ee43ec28c86452fe27f911a0841af8c43e0907312003",
+    "robustness_agent.py": "430bd53f0d4a869838550db4d9dbf76aa293a108b97538d2f6b47cacbdd691df",
+    "robustness_scoring.py": "13bd8bb3320ec6f0bf6d69d740461015dbcc201afa8da50be91fe4b2ea127125",
+    "benchmark_robustness.py": "1b2ee13b1264e98556085264328fe266c1b5fd16292820a97390cfacc8d045d3"
+  },
+  "data_sha256": {
+    "episodes_public.json": "210c1e5bbeef8adb56b5baeea52ba69e4ab836a3874b41fda30f7d45dcebcbe0",
+    "gold_private.json": "38543a7c3a04148d2268dd2a9f0cf65663d6dec665fcc94ae204c82fe4acb77a",
+    "schedule.json": "0e3f52c71c595ee6bd3f627d854ec26180c2196a77c0e7576d17afcdff806693",
+    "training_examples.txt": "6da5bd433001e63934d59949315680a903ee564a170bcc5122d905717e1a6992",
+    "preregistration.json": "e4daf6802a0b8c0cf64b062538c9eeaff6584e2059803b125c5744f9b4dc699f"
+  },
+  "model_sha256": {
+    "creditguard_selected.joblib": "56a4f3749a6ddde10cf56e1e6a5ce8279f7cbb702b85616f3bd1c4007d78d1fa",
+    "RF_midterm.joblib": "3d4a516428eea9b5fb614ccca7acd23ed98e9b90de36defd397194bfa5867187"
+  }
+}

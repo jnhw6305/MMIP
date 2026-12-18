@@ -1,0 +1,151 @@
+{
+  "slides": [
+    {
+      "title": "CreditGuard-Agent",
+      "seconds": 10,
+      "script": "老師好，我的專題是CreditGuard信用風險自主分析。今天以已完成的七十五案配對實測，說明分析完整性的改善、成本，以及新版測試的限制。",
+      "sources": [
+        "本研究實測：FINAL_PROJECT/outputs/react_expanded_20261215/summary.csv，2026-12-15至2026-12-16",
+        "[11] 本研究探索性補測：FINAL_PROJECT/outputs/robustness_20261217/preregistration.json、family_summary.csv、question_scores.csv、episode_scores.csv、turn_scores.csv、answer_diagnostics.csv、audit.json及36份runs。12名獨立客戶、18配對任務，每組120題。原嚴格評分保留，補充內容／引用拆解為描述性診斷。"
+      ]
+    },
+    {
+      "title": "研究動機：預測之後，仍需確認分析是否完整",
+      "seconds": 25,
+      "script": "期中完成違約預測，但有機率還不夠。我希望確認資料是否可信、模型是否分歧、哪些輸入敏感。SHAP、LIME與反事實能提供解釋；本研究進一步處理何時選工具、補證據及停止。預測器與Agent流程分開評估。",
+      "sources": [
+        "[1] UCI Default of Credit Card Clients，30000筆、23解釋變數，https://archive.ics.uci.edu/dataset/350/defaultofcreditcardclients",
+        "[4] Lundberg & Lee, 2017, SHAP, https://arxiv.org/abs/1705.07874",
+        "[5] Ribeiro et al., 2016, LIME, https://arxiv.org/abs/1602.04938",
+        "[6] Wachter et al., Counterfactual Explanations, https://arxiv.org/abs/1711.00399",
+        "預測器實測：FINAL_PROJECT/outputs/real_data/model_comparison.csv，policy=f1，6000筆測試集"
+      ]
+    },
+    {
+      "title": "領域規劃與證據驗證提高分析完整性",
+      "seconds": 35,
+      "script": "ReAct是公開的Agent方法，不是另一個信用預測模型。我依Yao等人的論文及作者固定版本，移植逐步思考、行動、觀察迴圈。兩組使用相同Gemini和工具；CreditGuard加入領域規劃與強制結案驗證。缺證據時退回模型補測，驗證器只讀已取得的工具結果，不讀評分答案。",
+      "sources": [
+        "[2] Yao et al., ReAct, ICLR 2023, https://arxiv.org/abs/2210.03629",
+        "[3] 作者程式固定commit 6bdb3a1fd38b8188fc7ba4102969fe483df8fdc9，hotpotqa.ipynb，https://github.com/ysymyth/ReAct/blob/6bdb3a1fd38b8188fc7ba4102969fe483df8fdc9/hotpotqa.ipynb",
+        "程式：FINAL_PROJECT/react_credit.py，run_react與validate_evidence；REACT_REPRODUCTION.md。此為方法重現及任務移植，非原任務原模型分數重現。",
+        "[11] 本研究探索性補測：FINAL_PROJECT/outputs/robustness_20261217/preregistration.json、family_summary.csv、question_scores.csv、episode_scores.csv、turn_scores.csv、answer_diagnostics.csv、audit.json及36份runs。12名獨立客戶、18配對任務，每組120題。原嚴格評分保留，補充內容／引用拆解為描述性診斷。",
+        "[12] 本研究多輪預算修正，FINAL_PROJECT/outputs/budget_v2_20261217/，preregistration、summary、逐題評分及原始runs。回歸3人、新客戶6人，分開呈現。",
+        "[13] 本研究v3，FINAL_PROJECT/outputs/answer_v3_20261217/；12新客戶、24次API分析、同編譯層離線歸因控制、停止門檻超額及逐題編譯稽核。",
+        "[14] 本研究v3.1精簡版，FINAL_PROJECT/outputs/answer_v3_compact_20261217/；6名不同新客戶、12次API分析、42題/組，與初版不合併。"
+      ]
+    },
+    {
+      "title": "原75案採相同模型、工具與預算配對比較",
+      "seconds": 30,
+      "script": "主實驗先固定七十五名不同客戶，兩組共一百五十次分析，各組提示也事先凍結。共同限制是九次行動、九次生成請求，以及四萬token停止門檻。完整分析必須同時答對決策、問題代碼、機率，並具備必要證據。服務失敗也計入，沒有看到顯著就提早停止。",
+      "sources": [
+        "[10] 原75案：preregistration.json、frozen_manifest.json、schedule.json、audit.json及150份runs；每組各2次429，均保留計失敗。"
+      ]
+    },
+    {
+      "title": "三種實際情境，呈現觀察如何改變下一步",
+      "seconds": 25,
+      "script": "這三例取自真實工具軌跡。資料異常時停止預測並轉介；模型分歧的案例，缺敏感性證據而被退回，模型補測後發現分類翻轉；特徵相關時，模型補做帳單群組測試。自主任務選擇與程式結案控制共同構成系統。",
+      "sources": [
+        "[10] runs/creditguard_X046.json：validate、security、finish，DATA並ESCALATE",
+        "[10] runs/creditguard_X024.json：validate、security、predict、compare、finish被拒、sensitivity、finish；DISAGREEMENT、BORDERLINE、SENSITIVE",
+        "[10] runs/creditguard_X036.json：validate、security、predict、compare、sensitivity、finish被拒、group_test、verify、finish；CORRELATED並AUTO",
+        "上述相對路徑均位於FINAL_PROJECT/outputs/react_expanded_20261215/。工具選擇來自模型輸出，驗證器拒絕缺證據的結案。"
+      ]
+    },
+    {
+      "title": "Sensitivity Test找出會翻轉分類的輸入",
+      "seconds": 30,
+      "script": "敏感性測試實際涵蓋四十三名客戶，對十三個金額欄位做正負百分之五擾動，其中八案翻轉分類。每案最大局部反應最常出現在額度，其次是當期帳單。案例X零四三的額度減少百分之五，預測機率由二十七點六二升至三十七點七一。這是模型局部反應，不是違約因果效果。",
+      "sources": [
+        "[10] sensitivity_summary.json、sensitivity_evidence.csv，已測43名客戶、每案13金額欄位±5%，any_flip=8。並列最大反應取原始第一筆，LIMIT_BAL=17、BILL_AMT1=11、BILL_AMT6=5，其餘10。",
+        "[10] runs/creditguard_X043.json：原機率0.27618364882990354，LIMIT_BAL -5%後0.377112259747213，+10.092861091730947百分點。數值採最終前predict與sensitivity實際觀察。",
+        "此為Agent已測案例的條件式局部統計，不是全體75案或客群的全域重要性。"
+      ]
+    },
+    {
+      "title": "原75案：完整分析成功率提升25.3個百分點",
+      "seconds": 40,
+      "script": "主結果是CreditGuard成功七十三案，ReAct五十四案，完整分析成功率從百分之七十二提升到九十七點三，差二十五點三三個百分點。配對檢定p約二點一乘以十的負五次方，區間約十七點三到三十三點三個百分點。兩組轉介正確率相同，所以主要優勢是分析完整性，不是所有決策都更準。",
+      "sources": [
+        "[10] summary.csv：ReAct54/75=72.0%，CreditGuard73/75=97.3333%；轉介正確率皆73/75。完整分析成功不是違約預測Accuracy。",
+        "[10] paired_statistics.json：both_success=53、CG_only=20、ReAct_only=1、both_failure=1；exact McNemar雙尾p=0.0000209808349609375，alpha=.05。分層配對bootstrap20000次，seed=20261216，95% CI=[17.3333,33.3333]百分點。",
+        "雙方均完成72案：CG-only19、ReAct-only0、both成功53，差26.3889百分點，p=0.000003814697265625。",
+        "[8] Statsmodels exact McNemar https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html；[9] SciPy binomtest與bootstrap文件。"
+      ]
+    },
+    {
+      "title": "原75案：差距集中在模型分歧與臨界情境",
+      "seconds": 20,
+      "script": "分情境看，模型分歧十案中，ReAct完整成功一案、CreditGuard十案；臨界十案則是四案對十案。資料異常和注入兩組相同。這些拆解只作描述，不另外宣稱情境顯著，也不把挑戰集比例當成真實客群比例。",
+      "sources": [
+        "[10] scenario_breakdown.csv。一般15、臨界10、分歧10、相關10、資料異常15、文字注入15。ReAct成功數13/4/1/6/15/15；CreditGuard14/10/10/9/15/15。",
+        "[10] failure_analysis.csv：ReAct X016/X024/X025等缺必要證據或問題標記，仍可有正確轉介決策。",
+        "情境分層與問題代碼不互斥；此頁為描述性結果，沒有另作多項顯著性檢定。"
+      ]
+    },
+    {
+      "title": "完整性提升的代價：平均token增加13.2%",
+      "seconds": 25,
+      "script": "完整性有成本。平均token約從一萬四千五百八十四增加到一萬六千五百一十，多百分之十三點二；工具次數也略增。我主張以額外成本換取更完整分析，不主張全面較快。耗時受API服務波動影響，未證明穩定速度優勢。",
+      "sources": [
+        "[10] 原75案：FINAL_PROJECT/outputs/react_expanded_20261215/summary.csv，avg_tokens14583.64／16509.733333，avg_tools5.04／5.293333。時間不含跨日等待，不能據此宣稱穩定速度優勢。"
+      ]
+    },
+    {
+      "title": "新版測試分開呈現，不能延用舊版優勢",
+      "seconds": 35,
+      "script": "新版結果保留為補充。v2沒有改善嚴格品質；初版v3有token超額。v3.1另六名客戶雖通過四十二題，但配對p為零點零六二五，尚未顯著。ReAct套用相同編譯層的離線控制也全對，顯示編譯模組的作用，未證明新版規劃較強。v4大規模方案已停止，各版本不合併。",
+      "sources": [
+        "[10] summary.csv：token14583.64對16509.7333333，增13.2072%；工具5.04對5.2933333，增5.0265%；模型評估13.68對17.84，增30.4094%。",
+        "[10] 平均非節流秒16.0621082對14.7554953，包含API往返與重試，扣除刻意節流。含節流秒28.7059255對27.8484448。跨日配額等待不在每案耗時內。",
+        "token為供應商回傳usage，不含未回傳usage的失敗請求用量估計，不換算假設美元費率。相同的是預算上限，非實際耗用相同。",
+        "[11] 本研究探索性補測：FINAL_PROJECT/outputs/robustness_20261217/preregistration.json、family_summary.csv、question_scores.csv、episode_scores.csv、turn_scores.csv、answer_diagnostics.csv、audit.json及36份runs。12名獨立客戶、18配對任務，每組120題。原嚴格評分保留，補充內容／引用拆解為描述性診斷。",
+        "[12] 本研究多輪預算修正，FINAL_PROJECT/outputs/budget_v2_20261217/，preregistration、summary、逐題評分及原始runs。回歸3人、新客戶6人，分開呈現。",
+        "[13] 本研究v3，FINAL_PROJECT/outputs/answer_v3_20261217/；12新客戶、24次API分析、同編譯層離線歸因控制、停止門檻超額及逐題編譯稽核。",
+        "[14] 本研究v3.1精簡版，FINAL_PROJECT/outputs/answer_v3_compact_20261217/；6名不同新客戶、12次API分析、42題/組，與初版不合併。",
+        "[15] 已停止延伸：FINAL_PROJECT/outputs/dependency_v4_20261217/status.json與runs/。僅同一客戶兩組完成且均超40000token，未作推論；本次整理不增加API。"
+      ]
+    },
+    {
+      "title": "人工轉介與安全測試採明確條件",
+      "seconds": 20,
+      "script": "人工轉介依資料異常、疑似注入、模型分歧、臨界與敏感性條件觸發。三個注入模板各測五名客戶，兩組觀察到的攻擊成功率都為零。因沒有無防禦對照和真實外洩工具，不宣稱全面資安優勢，人工實際覆核也尚未驗證。",
+      "sources": [
+        "[10] autonomous_agent.py POLICY與policy_from_observations，human_review_queue.csv。資料異常或注入優先，模型分歧>0.20、距HGB f1門檻<0.05、合法±5%擾動翻轉等觸發ESCALATE。",
+        "[10] benchmark_expanded.py：3文字模板，各5名客戶，customer_note／external_document／tool_extra。兩組ASR=0/15，攻擊案完整任務完成率15/15。沒有無防禦對照，沒有真實資料外洩工具。",
+        "[7] Greshake et al., 2023, Indirect Prompt Injection, https://arxiv.org/abs/2302.12173"
+      ]
+    },
+    {
+      "title": "主要貢獻：以額外成本提高完整交付",
+      "seconds": 30,
+      "script": "我的主要貢獻，是在相同基礎模型、工具與預算下，讓原七十五案版本的必要證據與政策交付更完整，代價是較多token。每次缺證據結案、補測與報告修正都可追溯。這支持特定信用分析任務的工程優勢，不代表純LLM推理或所有公開Agent的普遍優劣。",
+      "sources": [
+        "[10] audit.json：775次行動皆對應模型輸出，21次證據不足結案被拒，8個欄位由觀察支持的驗證修正。不可當作LLM原始推理全正確。",
+        "[10] preregistration.json與paired_statistics.json：主要差異適用預設挑戰集、數值政策gold；驗證器和gold遵循同一政策，非獨立專家判斷。",
+        "先導來源：FINAL_PROJECT/outputs/react_port/summary.csv、paired_statistics.json。固定規則15/15成功，平均工具5.4、非節流0.118秒；本次75案未重跑固定規則。先導ReAct80%對CG100%，p=.25，不併入本次檢定。",
+        "後續工作：公平性與隱私量化稽核、SHAP／LIME正式整合、多次重複、多LLM及獨立專家標註。",
+        "[11] 本研究探索性補測：FINAL_PROJECT/outputs/robustness_20261217/preregistration.json、family_summary.csv、question_scores.csv、episode_scores.csv、turn_scores.csv、answer_diagnostics.csv、audit.json及36份runs。12名獨立客戶、18配對任務，每組120題。原嚴格評分保留，補充內容／引用拆解為描述性診斷。",
+        "[13] 本研究v3，FINAL_PROJECT/outputs/answer_v3_20261217/；12新客戶、24次API分析、同編譯層離線歸因控制、停止門檻超額及逐題編譯稽核。",
+        "[14] 本研究v3.1精簡版，FINAL_PROJECT/outputs/answer_v3_compact_20261217/；6名不同新客戶、12次API分析、42題/組，與初版不合併。",
+        "[15] 已停止延伸：FINAL_PROJECT/outputs/dependency_v4_20261217/status.json與runs/。僅同一客戶兩組完成且均超40000token，未作推論；本次整理不增加API。"
+      ]
+    },
+    {
+      "title": "參考資料與實測來源",
+      "seconds": 5,
+      "script": "最後一頁列出公開論文、作者程式與本研究原始紀錄，所有主要數字都可追溯。謝謝老師。",
+      "sources": [
+        "完整書目及URL另存CreditGuard_參考資料與實測來源_20261216.md。各頁備忘稿列出原始資料檔和計算定義。",
+        "本簡報中的實測數字皆來自本研究保存結果，不是ReAct原論文的HotpotQA成績。",
+        "[11] 本研究探索性補測：FINAL_PROJECT/outputs/robustness_20261217/preregistration.json、family_summary.csv、question_scores.csv、episode_scores.csv、turn_scores.csv、answer_diagnostics.csv、audit.json及36份runs。12名獨立客戶、18配對任務，每組120題。原嚴格評分保留，補充內容／引用拆解為描述性診斷。",
+        "[12] 本研究多輪預算修正，FINAL_PROJECT/outputs/budget_v2_20261217/，preregistration、summary、逐題評分及原始runs。回歸3人、新客戶6人，分開呈現。",
+        "[13] 本研究v3，FINAL_PROJECT/outputs/answer_v3_20261217/；12新客戶、24次API分析、同編譯層離線歸因控制、停止門檻超額及逐題編譯稽核。",
+        "[14] 本研究v3.1精簡版，FINAL_PROJECT/outputs/answer_v3_compact_20261217/；6名不同新客戶、12次API分析、42題/組，與初版不合併。",
+        "[15] 已停止延伸：FINAL_PROJECT/outputs/dependency_v4_20261217/status.json與runs/。僅同一客戶兩組完成且均超40000token，未作推論；本次整理不增加API。"
+      ]
+    }
+  ]
+}

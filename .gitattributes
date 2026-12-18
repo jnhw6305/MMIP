@@ -1,0 +1,2 @@
+# Frozen experiment manifests verify exact source/data bytes across Windows/Linux.
+FINAL_PROJECT/** -text

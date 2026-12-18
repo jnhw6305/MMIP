@@ -1,0 +1,13 @@
+.git
+.venv*
+__pycache__
+**/__pycache__
+*.pyc
+.env
+reproduced
+outputs/new_customer
+outputs/*/runs
+outputs/*/report_render
+outputs/*/scheduled_logs
+work
+*.zip

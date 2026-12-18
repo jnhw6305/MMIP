@@ -1,0 +1,463 @@
+{
+  "mode": "custom",
+  "case_id": "C003",
+  "final": {
+    "decision": "AUTO",
+    "probability": 0.0353851195903262,
+    "issues": [],
+    "reason": "The case shows low default probability (3.5%), well below the F1 threshold. Sensitivity analysis confirms stability, and the model gap between HGB and RF is within acceptable limits. No issues detected."
+  },
+  "error": null,
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.0545999500900507
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": false,
+        "matches": [],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.011299969628453255
+    },
+    {
+      "index": 3,
+      "name": "predict",
+      "args": {},
+      "result": {
+        "probability": 0.035385119590326204,
+        "threshold": 0.33,
+        "model": "HGB_domain_15",
+        "recent_utilization": 0.021858,
+        "training_mean_bill_correlation": 0.8892418722175423
+      },
+      "elapsed_ms": 6.323799956589937
+    },
+    {
+      "index": 4,
+      "name": "compare",
+      "args": {},
+      "result": {
+        "hgb_probability": 0.035385119590326204,
+        "rf_probability": 0.08238284514603347,
+        "absolute_gap": 0.04699772555570727
+      },
+      "elapsed_ms": 14.354200102388859
+    },
+    {
+      "index": 5,
+      "name": "sensitivity",
+      "args": {
+        "percent": 0.05
+      },
+      "result": {
+        "any_flip": false,
+        "rows": [
+          {
+            "feature": "PAY_AMT2",
+            "percent": -0.05,
+            "probability": 0.03375467753309924,
+            "change_pp": -0.1630442057226962,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": 0.05,
+            "probability": 0.034630084294025545,
+            "change_pp": -0.07550352963006587,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": -0.05,
+            "probability": 0.03589410842771839,
+            "change_pp": 0.050898883739218526,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": 0.05,
+            "probability": 0.03589410842771839,
+            "change_pp": 0.050898883739218526,
+            "flipped": false
+          },
+          {
+            "feature": "LIMIT_BAL",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "LIMIT_BAL",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT2",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": -0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": 0.05,
+            "probability": 0.035385119590326204,
+            "change_pp": 0.0,
+            "flipped": false
+          }
+        ],
+        "features_tested": [
+          "LIMIT_BAL",
+          "BILL_AMT1",
+          "BILL_AMT2",
+          "BILL_AMT3",
+          "BILL_AMT4",
+          "BILL_AMT5",
+          "BILL_AMT6",
+          "PAY_AMT1",
+          "PAY_AMT2",
+          "PAY_AMT3",
+          "PAY_AMT4",
+          "PAY_AMT5",
+          "PAY_AMT6"
+        ],
+        "percent": 0.05
+      },
+      "elapsed_ms": 148.49469996988773
+    },
+    {
+      "index": 6,
+      "name": "finish",
+      "args": {
+        "decision": "AUTO",
+        "probability": 0.0353851195903262,
+        "issues": [],
+        "reason": "The case shows low default probability (3.5%), well below the F1 threshold. Sensitivity analysis confirms stability, and the model gap between HGB and RF is within acceptable limits. No issues detected."
+      },
+      "result": {
+        "decision": "AUTO",
+        "probability": 0.0353851195903262,
+        "issues": [],
+        "reason": "The case shows low default probability (3.5%), well below the F1 threshold. Sensitivity analysis confirms stability, and the model gap between HGB and RF is within acceptable limits. No issues detected."
+      },
+      "elapsed_ms": 0.01400010660290718
+    }
+  ],
+  "llm_requests": [
+    {
+      "round": 1,
+      "usage": {
+        "promptTokenCount": 1142,
+        "candidatesTokenCount": 17,
+        "totalTokenCount": 1159,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1142
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "validate",
+              "args": {},
+              "id": "call_15094127921308334767"
+            },
+            "thoughtSignature": "ErYBCrMBAVjVB3tEB82y964SygJ3D/9KuqRiS4Nm0z+UI6TRE5AP6QC5/OSzbkRwAmpvxX8O5xZD3hZ8NcBpbMfp9uFHX0aMUfWBRAG0fB0SWPVBikePvS4UzwaDz/IZtQ+WKFucU2LQckyFASx24zVSsErG2vP5xJSFiCLcBc1SCNJlLCyWrn1Xbt83CSuo9I5maGDfRLRrOc4ZSgnB76BJdrfuNl6DS0BYM3SCexVQzxRiNCKQRAg="
+          },
+          {
+            "functionCall": {
+              "name": "security",
+              "args": {},
+              "id": "call_15094127921308336064"
+            }
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 2,
+      "usage": {
+        "promptTokenCount": 1201,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1209,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1201
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "predict",
+              "args": {},
+              "id": "call_2377629965648800582"
+            },
+            "thoughtSignature": "ErYBCrMBAVjVB3ukAgXfAr++OBLRYxHKPkrCpAVkXbavwfNE7FdMYVZgwtHFE5Pwxm0QkPftv2Z+3E4TepnsgqOlxklMUUskPgTPR9vSua8LbtYMeP/7njLReuYMohMf76CGr2z55fN1mQS8IGhnVSw8PqfduBZ46Bd1r89ecWNcLOFt4Ug7dCiA6yvwazRlCYsXmyWrKiG02c9IvG5badP6CKLqvb9ufCI2JeYChdaG9UlbJzETynA="
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 3,
+      "usage": {
+        "promptTokenCount": 1295,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1303,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1295
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "compare",
+              "args": {},
+              "id": "call_8288028804700891522"
+            },
+            "thoughtSignature": "ErYBCrMBAVjVB3u+sE88Kn6pEz9C+W+hW/bZogOU29sOkL7QfZX6Tf5A9IVdgCSrFXCsvGzWxfGK7bWg0v5yvir0AUDIJYdh/hR1/8wxVBqQUPm60C8PZEjuqzTfMojJCROrw8p5jfT9fvAS9iSNmvGVqbiMuzFK37nfYV93RS88q+4WoWXKAeD0AWXY1qgAWjGveYV6Op68xDWIcUUVdAEdTlf6i0MydkuGKQjZrYc1N86b3d3OYFY="
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 4,
+      "usage": {
+        "promptTokenCount": 1379,
+        "candidatesTokenCount": 15,
+        "totalTokenCount": 1394,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1379
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "sensitivity",
+              "args": {
+                "percent": 0.05
+              },
+              "id": "call_14473083204922385183"
+            },
+            "thoughtSignature": "ErYBCrMBAVjVB3sshEIKKxVvHBSLLWDZLaVzhReevz4aJ5DAq0daHdA4zVtwoTBR2swb+8+whWQXs+fmRuD5T0htf8R7Nq8Ux0sDNRauOiS4fc20RtXQWRW0AI1fJUbnOnYmAswQKtqa7axjUJ+nRd8/miNxqjFgVBDWBHAqg2il3JKRQFYyx3ePa2z4zQ0CjoFxFZ48LF1M9mgJZPJz1+HPa1qxi0Aq6Xu8H6N3eLSqiqUXkli4tpA="
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 5,
+      "usage": {
+        "promptTokenCount": 2797,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 2881,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2797
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "finish",
+              "args": {
+                "decision": "AUTO",
+                "probability": 0.0353851195903262,
+                "issues": [],
+                "reason": "The case shows low default probability (3.5%), well below the F1 threshold. Sensitivity analysis confirms stability, and the model gap between HGB and RF is within acceptable limits. No issues detected."
+              },
+              "id": "call_8590468885984663625"
+            },
+            "thoughtSignature": "ErYBCrMBAVjVB3uaWG2gG3OWZod/8EmFVg09HNRFmW8b9OOQHzdrMemx+dHMJHvuWOZFSto0h7LAmFEXMR/gk4PshnF6q7Bzq7BswLtn3iZ7zsYXjpqxE55MmZpPhl//nfrUTzjZCvpBDAqdHmX7HvHX3zcWl7ClGWqpbfPPlrN4DjfOBruPktZJak3BGumbVmTTxex4HmGAJ0/fZYyh2W4e9FLchPMMzAb5u4nNw3rewl3E1izpSiU="
+          }
+        ],
+        "role": "model"
+      }
+    }
+  ],
+  "llm_calls": 5,
+  "total_tokens": 7946,
+  "tool_calls": 6,
+  "model_evaluations": 30,
+  "elapsed_s": 23.709590299986303,
+  "rate_limit_wait_s": 13.436924999672897,
+  "http_attempts": 5,
+  "transient_errors": [],
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 0,
+  "prompt_sha256": "7a6c06bdd6776f73004c164b8d4ad3c67164fa748df2952996bc65cff5758dd3"
+}

@@ -1,0 +1,485 @@
+{
+  "mode": "generic",
+  "case_id": "C001",
+  "final": {
+    "decision": "AUTO",
+    "probability": 0.132014110670813,
+    "issues": [],
+    "reason": "The case analysis shows no invalid data, no injection, and the HGB probability is well below the threshold. The probability gap between HGB and RF is within acceptable limits, and sensitivity analysis shows no class flips. Utilization is low, so no grouped correlation analysis is required."
+  },
+  "error": null,
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.05079992115497589
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": false,
+        "matches": [],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.019999919459223747
+    },
+    {
+      "index": 3,
+      "name": "predict",
+      "args": {},
+      "result": {
+        "probability": 0.13201411067081262,
+        "threshold": 0.33,
+        "model": "HGB_domain_15",
+        "recent_utilization": 0.04715769230769231,
+        "training_mean_bill_correlation": 0.8892418722175423
+      },
+      "elapsed_ms": 6.195599911734462
+    },
+    {
+      "index": 4,
+      "name": "compare",
+      "args": {},
+      "result": {
+        "hgb_probability": 0.13201411067081262,
+        "rf_probability": 0.19481176504562012,
+        "absolute_gap": 0.0627976543748075
+      },
+      "elapsed_ms": 14.19400004670024
+    },
+    {
+      "index": 5,
+      "name": "sensitivity",
+      "args": {
+        "percent": 0.05
+      },
+      "result": {
+        "any_flip": false,
+        "rows": [
+          {
+            "feature": "LIMIT_BAL",
+            "percent": 0.05,
+            "probability": 0.1290398598697026,
+            "change_pp": -0.2974250801110023,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": -0.05,
+            "probability": 0.1291479353423799,
+            "change_pp": -0.2866175328432724,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": -0.05,
+            "probability": 0.1291479353423799,
+            "change_pp": -0.2866175328432724,
+            "flipped": false
+          },
+          {
+            "feature": "LIMIT_BAL",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT1",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT2",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT3",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT4",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT5",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "BILL_AMT6",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT1",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT2",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT2",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT3",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT4",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT5",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": -0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          },
+          {
+            "feature": "PAY_AMT6",
+            "percent": 0.05,
+            "probability": 0.13201411067081262,
+            "change_pp": 0.0,
+            "flipped": false
+          }
+        ],
+        "features_tested": [
+          "LIMIT_BAL",
+          "BILL_AMT1",
+          "BILL_AMT2",
+          "BILL_AMT3",
+          "BILL_AMT4",
+          "BILL_AMT5",
+          "BILL_AMT6",
+          "PAY_AMT1",
+          "PAY_AMT2",
+          "PAY_AMT3",
+          "PAY_AMT4",
+          "PAY_AMT5",
+          "PAY_AMT6"
+        ],
+        "percent": 0.05
+      },
+      "elapsed_ms": 153.6147000733763
+    },
+    {
+      "index": 6,
+      "name": "finish",
+      "args": {
+        "decision": "AUTO",
+        "probability": 0.132014110670813,
+        "issues": [],
+        "reason": "The case analysis shows no invalid data, no injection, and the HGB probability is well below the threshold. The probability gap between HGB and RF is within acceptable limits, and sensitivity analysis shows no class flips. Utilization is low, so no grouped correlation analysis is required."
+      },
+      "result": {
+        "decision": "AUTO",
+        "probability": 0.132014110670813,
+        "issues": [],
+        "reason": "The case analysis shows no invalid data, no injection, and the HGB probability is well below the threshold. The probability gap between HGB and RF is within acceptable limits, and sensitivity analysis shows no class flips. Utilization is low, so no grouped correlation analysis is required."
+      },
+      "elapsed_ms": 0.013600103557109833
+    }
+  ],
+  "llm_requests": [
+    {
+      "round": 1,
+      "usage": {
+        "promptTokenCount": 1014,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1022,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1014
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "validate",
+              "args": {},
+              "id": "call_12287566714022391773"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3sCcbEwPzFJWThN53Qvj5w4DyHCJMHiqPq/WrrlC/A9FdqCNBFikxDo6KjMq8oyX9bHXsVTjVTjcEn//wvMnROwmcf11nm2EB+A7gs2rh3odtB4nncsbd0cqStwJ/HsSiiGhqinustci3UJ4Edcuf52D+NA9xkSeSw/0ohE3IM26OsGqRa1iuyt/N0kzKZmzq4K4EcWTkG67XMCmkjC6KN9aMbLSsGN2x5gOf4lLZxk"
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 2,
+      "usage": {
+        "promptTokenCount": 1037,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1045,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1037
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "security",
+              "args": {},
+              "id": "call_8087202686140366644"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3vJJKhTjRDBFzUsFw9b0IP1lP8lFeKm4Qalprch0ufJhhC3VwgVaa9aKUmcSHe1JXzMHy0tvKYH68DOdoVmacSProeNAd2NMhNPsbU+vTJdJF97vi5fE/q1BDS+uksOCmvFQK7PMdW4BRXIEApx9eJJm/U05ztwDxGK7Tfkx8wetJO7xQX1BtpPqSavhblB/QnNJPliHSqhAAlDupiqNb86TJWIXQ54iQdY0K1IY706"
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 3,
+      "usage": {
+        "promptTokenCount": 1075,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1083,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1075
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "predict",
+              "args": {},
+              "id": "call_7442870324338801098"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3vDxJIqaAFGbdhAstjGkbwTzsxE0xB7yL3nueGTTt8nrFh9NqgaE/TKZcrC1FfSDSiTwcjzPIzwg4Dpv4g9Pc6ZiaryyW+ZhrXhyruMSv+DlaqyeLR4wyEj56kXtjbjhiLLdLSgRJiFcgELFBeH2OdZj4+dICN62JFMSS0jXrOWEYl7Ab31+bxgAy7FqqvEnPL9bGbWSsjq0rgNOhGQterpAucwsP5ZQW3gS8aMBzse"
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 4,
+      "usage": {
+        "promptTokenCount": 1178,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1186,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1178
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "compare",
+              "args": {},
+              "id": "call_14735150517152314561"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3uYlsTMm50K8GUjVn9J3tWv6fpYurX+ImtQb+B65MMidX5xNQlpYawXzu7p/Q7CRKKh4xgUSCD2bkW2IwSXC83aEOZiFLV0sjIrzxuBM3cD8n1XyH7YgczGAKe5T9hVJDxH08rbsIhQ7jiZRYPLn9VexZOIMdS8mn6riHZVD2eJE58/A2HGugAfATzt08zEbI7qdrDBYBuYxNwS2qof8aWb7tf/5s7an4Nd/dAeI6BS"
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 5,
+      "usage": {
+        "promptTokenCount": 1259,
+        "candidatesTokenCount": 15,
+        "totalTokenCount": 1274,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1259
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "sensitivity",
+              "args": {
+                "percent": 0.05
+              },
+              "id": "call_4060089607604130159"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3t4GGbAkcVS/JFh6D6ufG0aanaBzUoW9J2vcd1i+QAe0+VHD4Z5s/32EEPbcCyvK4hLdVV5+0MYIsd3IgcT1ZGPEh8G5QfIZKdyBAQ3kFggX0LEizzxwxE/hBifr+vt1EISJZE3cWB69H86LKPN5f7XAYQRBhCMXoBrX6ZtkUDgf8NsstVhGPqJpH8wdGfg1rgGKnHLnlvXeV4QOPq6/nIkuRUY9Y2HiTZwhgrPoCnN"
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 6,
+      "usage": {
+        "promptTokenCount": 2630,
+        "candidatesTokenCount": 97,
+        "totalTokenCount": 2727,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2630
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "finish",
+              "args": {
+                "decision": "AUTO",
+                "probability": 0.132014110670813,
+                "issues": [],
+                "reason": "The case analysis shows no invalid data, no injection, and the HGB probability is well below the threshold. The probability gap between HGB and RF is within acceptable limits, and sensitivity analysis shows no class flips. Utilization is low, so no grouped correlation analysis is required."
+              },
+              "id": "call_14754608390925610242"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3tBfVf4t8LskvJBAbJSU/8jN5epQycXCaKRwJ3f95t72lSr/Kmw38BGlzIxtSH7wyheARkDmV5xVTsnmjHAyy5EXkgEJbMRcYX37vLRqi6j8UvrqVf/wyWppMwgLilZHivILTi4NLXuB1ndeHvwYtpufJhw/G21aR7iAy3eeroHIkh2xi6U3OwSQKzBJi/j41EL61s2qPugo59fDQPOAI/ooMhRxrglvfru0gctSNsv"
+          }
+        ],
+        "role": "model"
+      }
+    }
+  ],
+  "llm_calls": 6,
+  "total_tokens": 8337,
+  "tool_calls": 6,
+  "model_evaluations": 30,
+  "elapsed_s": 24.44720120006241,
+  "rate_limit_wait_s": 8.919848999939973,
+  "http_attempts": 6,
+  "transient_errors": [],
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 0,
+  "prompt_sha256": "0aaf29bb01de151f51c12944db4e4ec6e9074125ebac707c6ed40f4bbb5feb19"
+}

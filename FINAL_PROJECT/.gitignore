@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+!.env.example
+reproduced/
+outputs/new_customer/
+*.log
+*.bin
+demo/recordings/

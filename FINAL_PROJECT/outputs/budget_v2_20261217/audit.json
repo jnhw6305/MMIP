@@ -1,0 +1,12 @@
+{
+  "executions": 18,
+  "provider_action_parameter_matches": 138,
+  "accepted_creditguard_answer_lists_preserved": 27,
+  "final_full_verifier_replay_passed": true,
+  "original_and_v2_frozen_manifests_passed": true,
+  "provider_versions": [
+    "gemini-3.1-flash-lite"
+  ],
+  "reported_token_threshold_overshoots": [],
+  "archived_zero_output_service_failures": 1
+}

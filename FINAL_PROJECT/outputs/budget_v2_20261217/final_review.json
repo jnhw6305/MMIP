@@ -1,0 +1,23 @@
+{
+  "all_report_pages_visually_reviewed": true,
+  "all_presentation_slides_visually_reviewed": true,
+  "report_pages": 26,
+  "presentation_slides": 13,
+  "renderers": [
+    "Microsoft Word PDF export and Poppler page images",
+    "Microsoft PowerPoint native PNG export"
+  ],
+  "notes": {
+    "slides": 13,
+    "all_notes_have_sources": true,
+    "negative_holdout_result_disclosed": true,
+    "planned_seconds": 325
+  },
+  "files": {
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\budget_v2_20261217\\CreditGuard_Final_Report_BudgetV2_20261217.docx": "3a83dc1b734179ccadb49b3b51bf57210c1499e2d8e9cf3672a98b18199d5025",
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\budget_v2_20261217\\CreditGuard_Final_Report_BudgetV2_20261217.pdf": "d9d634eef994d9eb180eb9e93530ea9300c0003c8cbb6703441517356e1a5c23",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_budget_v2_20261217\\CreditGuard_期末實測成果_20261217_budget_v2.pptx": "aae083b7077d2c588d51c69af9ac7ad6c1fe345b2c66b3968326f6ea641a84f0",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_budget_v2_20261217\\CreditGuard_期末實測成果_20261217_budget_v2.pdf": "5a1f02466691e60340a1b559762c5860769f958b195731acdb2af8680bf63a7e"
+  },
+  "scope": "Original 75-case results and four-family extension retained separately. All26 report pages and13 final slides visually inspected. Holdout negative results explicit."
+}

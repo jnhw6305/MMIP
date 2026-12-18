@@ -1,0 +1,15 @@
+{
+  "executions": 12,
+  "provider_action_parameter_matches": 92,
+  "compiled_answer_events": 42,
+  "changed_answers": 17,
+  "observed_only_compilation_replay_passed": true,
+  "no_missing_id_synthesis_passed": true,
+  "full_final_verifier_replay_passed": true,
+  "frozen_code_data_models_passed": true,
+  "provider_versions": [
+    "gemini-3.1-flash-lite"
+  ],
+  "token_overruns": [],
+  "dialogues_without_all_finishes": []
+}

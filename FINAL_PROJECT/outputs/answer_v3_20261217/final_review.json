@@ -1,0 +1,23 @@
+{
+  "all_report_pages_visually_reviewed": true,
+  "all_presentation_slides_visually_reviewed": true,
+  "report_pages": 31,
+  "presentation_slides": 13,
+  "renderers": [
+    "Microsoft Word PDF export and Poppler",
+    "Microsoft PowerPoint native PNG/PDF export"
+  ],
+  "notes": {
+    "slides": 13,
+    "all_notes_have_sources": true,
+    "program_assistance_and_controls_disclosed": true,
+    "planned_seconds": 325
+  },
+  "files": {
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\answer_v3_20261217\\CreditGuard_Final_Report_AnswerV3_20261217.docx": "dc5eacd396efe2c87a3680c4283cd5a1195c97bd104043b71bbbb6b853718648",
+    "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\answer_v3_20261217\\CreditGuard_Final_Report_AnswerV3_20261217.pdf": "05caf4fee4042b36e6ab7fd623b4c54c8a97069f164af60142c5786e82273243",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_answer_v3_20261217\\CreditGuard_期末實測成果_20261217_answer_v3.pptx": "ee6b2c5b6981317805b0abbe60f0bf383ec71b65512d1c0f6069a3a5bc5988a9",
+    "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\final_presentation_answer_v3_20261217\\CreditGuard_期末實測成果_20261217_answer_v3.pdf": "387865e639f81ccd3984e420c00e1e3cdf240174ede08a7d21bf3afda5572bdc"
+  },
+  "scope": "24 initial and12 compact executions kept separate; raw/compiled attribution and token overruns disclosed."
+}

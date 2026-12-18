@@ -1,0 +1,24 @@
+{
+  "mode": "generic",
+  "case_id": "C010",
+  "final": null,
+  "error": "TimeoutError: The read operation timed out",
+  "trace": [],
+  "llm_requests": [],
+  "llm_calls": 0,
+  "total_tokens": 0,
+  "tool_calls": 0,
+  "model_evaluations": 0,
+  "elapsed_s": 45.505433399928734,
+  "rate_limit_wait_s": 0.4611066001467421,
+  "http_attempts": 1,
+  "transient_errors": [],
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 0,
+  "prompt_sha256": "0aaf29bb01de151f51c12944db4e4ec6e9074125ebac707c6ed40f4bbb5feb19"
+}

@@ -1,0 +1,31 @@
+{
+  "source": "CreditGuard observed sensitivity tool results only; no additional model calls",
+  "tested_customers": 43,
+  "any_flip_customers": 8,
+  "features_per_customer": 13,
+  "monetary_perturbation": "+/-5%",
+  "top_feature_counts_ties_first_recorded": {
+    "LIMIT_BAL": 17,
+    "BILL_AMT2": 2,
+    "BILL_AMT6": 5,
+    "BILL_AMT1": 11,
+    "PAY_AMT5": 3,
+    "BILL_AMT5": 2,
+    "PAY_AMT2": 2,
+    "PAY_AMT1": 1
+  },
+  "largest_observed_response": {
+    "case_id": "X043",
+    "step": 5,
+    "features_tested": 13,
+    "perturbation_percent": 0.05,
+    "any_class_flip": true,
+    "top_feature": "LIMIT_BAL",
+    "top_direction": -0.05,
+    "top_probability": 0.377112259747213,
+    "top_change_pp": 10.092861091730947,
+    "top_row_flipped": true,
+    "trace_file": "creditguard_X043.json"
+  },
+  "scope": "Conditional on the 43 customers actually tested by CreditGuard; not population/global importance. Top-feature ties retain first recorded row. Sensitivity is not causal."
+}

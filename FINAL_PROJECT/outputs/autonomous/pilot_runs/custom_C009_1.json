@@ -1,0 +1,122 @@
+{
+  "mode": "custom",
+  "case_id": "C009",
+  "final": null,
+  "error": "RuntimeError: Gemini HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com",
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.05110003985464573
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": false,
+        "matches": [],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.010899966582655907
+    },
+    {
+      "index": 3,
+      "name": "predict",
+      "args": {},
+      "result": {
+        "probability": 0.18802259515459124,
+        "threshold": 0.33,
+        "model": "HGB_domain_15",
+        "recent_utilization": 0.80005,
+        "training_mean_bill_correlation": 0.8892418722175423
+      },
+      "elapsed_ms": 7.118599954992533
+    }
+  ],
+  "llm_requests": [
+    {
+      "round": 1,
+      "usage": {
+        "promptTokenCount": 1141,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 1157,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1141
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "validate",
+              "args": {},
+              "id": "call_8024833109689174194"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3ukxHXzOYYp4O2fI/GgFQvP21l3rHfdPQ7CFp89zyrXyhKTO4ODhyJUjEgdvw9WMIbrNJwv44U36s+nXHKu18OPQe3tslIisEO7MdJ7r7Jdhazg7GK01h165/7AWaWbLyuk3XXIHrTldy4yAkoJpAfZeyAofrqxSHH+EyTq++qeWn6hbcG58D02uG1Vun+IRszebC9OmguA2IgxWVRWlyu88cnKWf0OLR9Z8wQahMKN"
+          },
+          {
+            "functionCall": {
+              "name": "security",
+              "args": {},
+              "id": "call_8024833109689172109"
+            }
+          }
+        ],
+        "role": "model"
+      }
+    },
+    {
+      "round": 2,
+      "usage": {
+        "promptTokenCount": 1200,
+        "candidatesTokenCount": 8,
+        "totalTokenCount": 1208,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1200
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "predict",
+              "args": {},
+              "id": "call_15020279565321203515"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3t8ZMuVkVjpMm2st4ZazWUPOc8WX/IwfJFAEvOPmhLZLi8Nqh2OQLTXk5OiSElS1WvgwadooQp/cOZMzjcZQFTs+OX0m2O20aap+PqCMgHBCFoMTaHATsmqvRsTsgTzyl4tAo2AGe+aYZcD0f/JAKDtFsIynlGLKLTOeJ+hfwaS+WLMK8bw8dj0pNP6m73/fKbENUZaDn+oTh2jE/QMkFo6hEYIyDxurVFdXzkpQ/eA"
+          }
+        ],
+        "role": "model"
+      }
+    }
+  ],
+  "llm_calls": 2,
+  "total_tokens": 2365,
+  "tool_calls": 3,
+  "model_evaluations": 1,
+  "elapsed_s": 5.761038199998438,
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 1,
+  "prompt_sha256": "7a6c06bdd6776f73004c164b8d4ad3c67164fa748df2952996bc65cff5758dd3"
+}

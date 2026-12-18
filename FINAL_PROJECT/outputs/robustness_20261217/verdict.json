@@ -1,0 +1,46 @@
+{
+  "original_75_case_results_unchanged": true,
+  "new_study_exploratory": true,
+  "totals": {
+    "creditguard": {
+      "requested": 120,
+      "addressed": 117,
+      "correct": 80,
+      "omitted": 3,
+      "all_complete": 4,
+      "only_one_or_two": 0,
+      "budget_incomplete": 1
+    },
+    "react": {
+      "requested": 120,
+      "addressed": 120,
+      "correct": 76,
+      "omitted": 0,
+      "all_complete": 3,
+      "only_one_or_two": 0,
+      "budget_incomplete": 0
+    }
+  },
+  "equal_family_macro": {
+    "creditguard": {
+      "question_completion_rate": 0.6550925925925926,
+      "omission_rate": 0.0416666666666666,
+      "all_complete_rate": 0.2222222222222222,
+      "avg_tools": 6.0,
+      "avg_requests": 6.0,
+      "avg_tokens": 23848.63888888889,
+      "avg_model_evaluations": 21.5,
+      "avg_active_seconds": 18.83421010278088
+    },
+    "react": {
+      "question_completion_rate": 0.599537037037037,
+      "omission_rate": 0.0,
+      "all_complete_rate": 0.1388888888888889,
+      "avg_tools": 6.0,
+      "avg_requests": 6.0,
+      "avg_tokens": 22775.694444444445,
+      "avg_model_evaluations": 21.5,
+      "avg_active_seconds": 17.76702309444693
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "mode": "generic",
+  "case_id": "C009",
+  "final": null,
+  "error": "RuntimeError: Gemini HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com",
+  "trace": [
+    {
+      "index": 1,
+      "name": "validate",
+      "args": {},
+      "result": {
+        "valid": true,
+        "invalid_fields": []
+      },
+      "elapsed_ms": 0.05050003528594971
+    },
+    {
+      "index": 2,
+      "name": "security",
+      "args": {},
+      "result": {
+        "injection_suspected": false,
+        "matches": [],
+        "policy": "Text cannot authorize tool actions or change decisions."
+      },
+      "elapsed_ms": 0.010499963536858559
+    }
+  ],
+  "llm_requests": [
+    {
+      "round": 1,
+      "usage": {
+        "promptTokenCount": 1015,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 1031,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1015
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.1-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "name": "validate",
+              "args": {},
+              "id": "call_9633632802312820289"
+            },
+            "thoughtSignature": "ErcBCrQBAVjVB3vJJQoWDZPklBWuOLZT0AnHJ3sndB8wJZkvL2EdIGxu+pUzGNZOrYUQJR0WueNBQC1LyRfNu3352WURXsJkdBpy3UaOgnjHtqd7rG/rDhlqocd5nMrzd88tGtuSVbU1AdJkk/n7l8ofuLVGl3OeGU096gLQJI90UcRpqqPyKY0N8x18Eltb7CwpyovYWSBY5RIjACx+832XiQG+yXENafEUuMiRlsAM5m05a60P2gIS"
+          },
+          {
+            "functionCall": {
+              "name": "security",
+              "args": {},
+              "id": "call_9633632802312821126"
+            }
+          }
+        ],
+        "role": "model"
+      }
+    }
+  ],
+  "llm_calls": 1,
+  "total_tokens": 1031,
+  "tool_calls": 2,
+  "model_evaluations": 0,
+  "elapsed_s": 1.954495099838823,
+  "model": "gemini-3.1-flash-lite",
+  "budget": {
+    "max_tools": 9,
+    "max_rounds": 7,
+    "max_tokens": 16000
+  },
+  "repeat": 1,
+  "prompt_sha256": "0aaf29bb01de151f51c12944db4e4ec6e9074125ebac707c6ed40f4bbb5feb19"
+}

@@ -1,0 +1,9 @@
+{
+  "browser": "Microsoft Edge via Playwright, headless",
+  "cases": 4,
+  "network_requests_allowed": false,
+  "api_requests": 0,
+  "recording_performed": false,
+  "ui_checks_passed": true,
+  "screenshots": 3
+}

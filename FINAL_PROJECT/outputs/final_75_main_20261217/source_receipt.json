@@ -1,0 +1,83 @@
+{
+  "main_study": "D:\\NYCU\\MMIP作業\\期末報告\\FINAL_PROJECT\\outputs\\react_expanded_20261215",
+  "frozen_code_verified": true,
+  "api_requests_in_editorial_update": 0,
+  "original_stats": {
+    "n": 75,
+    "both_success": 53,
+    "both_failure": 1,
+    "creditguard_only_success": 20,
+    "react_only_success": 1,
+    "difference": 0.2533333333333334,
+    "p_two_sided": 2.09808349609375e-05,
+    "stratified_paired_bootstrap_95_ci": [
+      0.17333333333333334,
+      0.3333333333333333
+    ],
+    "same_completed_case_analysis": {
+      "n": 72,
+      "both_success": 53,
+      "both_failure": 0,
+      "creditguard_only_success": 19,
+      "react_only_success": 0,
+      "difference": 0.26388888888888884,
+      "p_two_sided": 3.814697265625e-06,
+      "stratified_paired_bootstrap_95_ci": [
+        0.19444444444444442,
+        0.33333333333333337
+      ]
+    },
+    "primary_positive_significant": true,
+    "robust_positive_significant": true
+  },
+  "original_audit": {
+    "source_model_prompt_case_hashes_passed": true,
+    "runs": 150,
+    "independent_customers": 75,
+    "overlap_with_prior_customers": 0,
+    "provider_action_parameter_matches": 775,
+    "tool_request_token_budgets_passed": true,
+    "secret_scan_passed": true,
+    "provider_versions": [
+      "gemini-3.1-flash-lite"
+    ],
+    "verification_rejections": 21,
+    "verified_corrected_fields": 8,
+    "verifier_replay_from_observations_passed": true,
+    "errors": [
+      {
+        "file": "creditguard_X010.json",
+        "error": "RuntimeError: Provider request failed: 429"
+      },
+      {
+        "file": "creditguard_X037.json",
+        "error": "RuntimeError: Provider request failed: 429"
+      },
+      {
+        "file": "react_X031.json",
+        "error": "RuntimeError: Provider request failed: 429"
+      },
+      {
+        "file": "react_X037.json",
+        "error": "RuntimeError: Provider request failed: 429"
+      }
+    ],
+    "runtime": {
+      "python": "3.12.10",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0"
+    }
+  },
+  "scope": "Original75 version only; subsequent versions separate; no resumed v4 study.",
+  "source_hashes": {
+    "summary.csv": "3b363bde245a780e6d934bb86cf6ff6e4b3119e7b1e6e8cbe86a97b8ce0791fa",
+    "paired_statistics.json": "09c31de3e43b983b90d1e9a45009cc532adb14067c853f7f47d26921aeffa7a1",
+    "scenario_breakdown.csv": "16506c983de27f58d508a2689ee165dcb978044b0f615f0e7a99b692ba25e7ff",
+    "audit.json": "7f71b00f7ff19eda48ab30036e9a679c78350665c326762083f9844a3134bb53",
+    "sensitivity_summary.json": "a6e29713f2c47574690a0987519464e64d20511eb254c804bc92cbbf2079df76"
+  }
+}

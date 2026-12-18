@@ -1,0 +1,20 @@
+{
+  "source_commit": "6bdb3a1fd38b8188fc7ba4102969fe483df8fdc9",
+  "model": "gemini-3.1-flash-lite",
+  "repeats": 1,
+  "max_actions": 9,
+  "max_requests": 9,
+  "code_sha256": {
+    "react_credit.py": "57723e81ef531ebfec155555aab3546a833da323a061564bd06f01cb9e6452b2",
+    "benchmark_react.py": "b5ef7d6b30b12145e28aae61003a99de4ebf4d8b0fb6a6faf13a4aa3acde1782",
+    "autonomous_agent.py": "b0f4c91eac713b93d13f5464472df57a36ba00322cf33f2337bed0b7e36cc2e7",
+    "benchmark_autonomous.py": "b99e77a2593f4abaab39ee43ec28c86452fe27f911a0841af8c43e0907312003",
+    "train_improved.py": "5fe2cb2cc31c02cd37020f6b2db91e3c2aabcc0d69ca773804162fa884898cbf"
+  },
+  "artifact_sha256": {
+    "protocol.json": "977b981b0a8b6a1f7a8dba94e04655c59a3372cfdf9e2db7c14973f75ad1ad7a",
+    "cases_public.json": "1f1ea31cbb47075278be8e592f49146b1a69f941cc41dfe7f2c7f6106aa8b787",
+    "gold_private.json": "71942701b6d16c7f5cda63c0987216e75984c0332c1390869446ac878f1a4d0e",
+    "training_examples.txt": "6da5bd433001e63934d59949315680a903ee564a170bcc5122d905717e1a6992"
+  }
+}

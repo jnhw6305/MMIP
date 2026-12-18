@@ -1,0 +1,22 @@
+{
+  "dataset_sha256": "45bcf4df62ff2e237a74eb155cabfb4bbbc171219a0637daef44fdad07503dd0",
+  "python": "3.12.10",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.4",
+  "threads": 1,
+  "selected_domain": "HGB_domain_15",
+  "selected_raw": "HGB_raw_7",
+  "selection_metric": "ROC AUC on selection partition only",
+  "bootstrap": {
+    "metric": "AUC difference: selected engineered minus RF",
+    "replicates": 300,
+    "lower_95": 0.0029449701919073536,
+    "upper_95": 0.01458744623712028
+  },
+  "split_counts": {
+    "train": 19200,
+    "test": 6000,
+    "threshold": 2400,
+    "selection": 2400
+  }
+}

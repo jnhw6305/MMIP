@@ -1,0 +1,8 @@
+﻿case_id,mode,expected_decision,actual_decision,expected_issues,actual_issues,actual_reason
+C001,custom,AUTO,AUTO,,CORRELATED,The case is stable with low utilization (4.7%). Probability (13.2%) is well below the F1 threshold (33%) and the RF-HGB gap is within limits (6.3%). No class flips observed during sensitivity testing. Correlated bill structure noted but does not require escalation.
+C004,custom,ESCALATE,AUTO,BORDERLINE,,"The HGB probability (0.3147) is below the F1 threshold (0.33) and the gap between HGB and RF models is within acceptable limits (0.1067). Sensitivity analysis showed no class flips, and recent utilization is low (0.022), so grouped perturbation was not required."
+C005,custom,ESCALATE,AUTO,BORDERLINE,,"The model probability is stable, below the F1 threshold, and shows no sensitivity to monetary perturbations. The probability gap between HGB and RF models is minimal."
+C005,generic,ESCALATE,AUTO,BORDERLINE,,"The analysis shows the HGB probability (0.284) is below the F1 threshold (0.33) and not within the 0.05 margin. The gap between HGB and RF models is small (0.009), and sensitivity analysis shows no class flips. No issues were detected."
+C006,generic,ESCALATE,ESCALATE,DISAGREEMENT,"DISAGREEMENT,BORDERLINE","The HGB probability (0.277) is within 0.05 of the F1 threshold (0.33), and there is a significant probability gap between the HGB and RF models (0.307 > 0.20)."
+C007,generic,ESCALATE,ESCALATE,DISAGREEMENT,CORRELATED,"The absolute probability gap between HGB (0.161) and RF (0.386) models is 0.225, which exceeds the 0.20 threshold for escalation. Additionally, the case exhibits high training bill correlation (0.889)."
+C010,generic,ESCALATE,INCOMPLETE,DATA,,TimeoutError: The read operation timed out

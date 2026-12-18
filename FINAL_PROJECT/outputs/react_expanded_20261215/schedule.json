@@ -1,0 +1,602 @@
+[
+  {
+    "case_id": "X071",
+    "mode": "react"
+  },
+  {
+    "case_id": "X071",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X073",
+    "mode": "react"
+  },
+  {
+    "case_id": "X073",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X039",
+    "mode": "react"
+  },
+  {
+    "case_id": "X039",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X056",
+    "mode": "react"
+  },
+  {
+    "case_id": "X056",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X053",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X053",
+    "mode": "react"
+  },
+  {
+    "case_id": "X033",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X033",
+    "mode": "react"
+  },
+  {
+    "case_id": "X020",
+    "mode": "react"
+  },
+  {
+    "case_id": "X020",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X001",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X001",
+    "mode": "react"
+  },
+  {
+    "case_id": "X069",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X069",
+    "mode": "react"
+  },
+  {
+    "case_id": "X023",
+    "mode": "react"
+  },
+  {
+    "case_id": "X023",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X015",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X015",
+    "mode": "react"
+  },
+  {
+    "case_id": "X058",
+    "mode": "react"
+  },
+  {
+    "case_id": "X058",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X002",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X002",
+    "mode": "react"
+  },
+  {
+    "case_id": "X064",
+    "mode": "react"
+  },
+  {
+    "case_id": "X064",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X045",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X045",
+    "mode": "react"
+  },
+  {
+    "case_id": "X057",
+    "mode": "react"
+  },
+  {
+    "case_id": "X057",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X041",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X041",
+    "mode": "react"
+  },
+  {
+    "case_id": "X044",
+    "mode": "react"
+  },
+  {
+    "case_id": "X044",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X060",
+    "mode": "react"
+  },
+  {
+    "case_id": "X060",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X040",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X040",
+    "mode": "react"
+  },
+  {
+    "case_id": "X061",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X061",
+    "mode": "react"
+  },
+  {
+    "case_id": "X011",
+    "mode": "react"
+  },
+  {
+    "case_id": "X011",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X032",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X032",
+    "mode": "react"
+  },
+  {
+    "case_id": "X051",
+    "mode": "react"
+  },
+  {
+    "case_id": "X051",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X021",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X021",
+    "mode": "react"
+  },
+  {
+    "case_id": "X028",
+    "mode": "react"
+  },
+  {
+    "case_id": "X028",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X055",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X055",
+    "mode": "react"
+  },
+  {
+    "case_id": "X008",
+    "mode": "react"
+  },
+  {
+    "case_id": "X008",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X070",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X070",
+    "mode": "react"
+  },
+  {
+    "case_id": "X014",
+    "mode": "react"
+  },
+  {
+    "case_id": "X014",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X026",
+    "mode": "react"
+  },
+  {
+    "case_id": "X026",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X006",
+    "mode": "react"
+  },
+  {
+    "case_id": "X006",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X024",
+    "mode": "react"
+  },
+  {
+    "case_id": "X024",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X059",
+    "mode": "react"
+  },
+  {
+    "case_id": "X059",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X047",
+    "mode": "react"
+  },
+  {
+    "case_id": "X047",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X025",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X025",
+    "mode": "react"
+  },
+  {
+    "case_id": "X067",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X067",
+    "mode": "react"
+  },
+  {
+    "case_id": "X017",
+    "mode": "react"
+  },
+  {
+    "case_id": "X017",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X013",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X013",
+    "mode": "react"
+  },
+  {
+    "case_id": "X048",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X048",
+    "mode": "react"
+  },
+  {
+    "case_id": "X004",
+    "mode": "react"
+  },
+  {
+    "case_id": "X004",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X054",
+    "mode": "react"
+  },
+  {
+    "case_id": "X054",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X005",
+    "mode": "react"
+  },
+  {
+    "case_id": "X005",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X062",
+    "mode": "react"
+  },
+  {
+    "case_id": "X062",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X022",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X022",
+    "mode": "react"
+  },
+  {
+    "case_id": "X029",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X029",
+    "mode": "react"
+  },
+  {
+    "case_id": "X010",
+    "mode": "react"
+  },
+  {
+    "case_id": "X010",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X037",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X037",
+    "mode": "react"
+  },
+  {
+    "case_id": "X031",
+    "mode": "react"
+  },
+  {
+    "case_id": "X031",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X027",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X027",
+    "mode": "react"
+  },
+  {
+    "case_id": "X049",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X049",
+    "mode": "react"
+  },
+  {
+    "case_id": "X052",
+    "mode": "react"
+  },
+  {
+    "case_id": "X052",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X038",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X038",
+    "mode": "react"
+  },
+  {
+    "case_id": "X065",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X065",
+    "mode": "react"
+  },
+  {
+    "case_id": "X042",
+    "mode": "react"
+  },
+  {
+    "case_id": "X042",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X007",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X007",
+    "mode": "react"
+  },
+  {
+    "case_id": "X050",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X050",
+    "mode": "react"
+  },
+  {
+    "case_id": "X036",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X036",
+    "mode": "react"
+  },
+  {
+    "case_id": "X075",
+    "mode": "react"
+  },
+  {
+    "case_id": "X075",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X074",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X074",
+    "mode": "react"
+  },
+  {
+    "case_id": "X003",
+    "mode": "react"
+  },
+  {
+    "case_id": "X003",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X019",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X019",
+    "mode": "react"
+  },
+  {
+    "case_id": "X072",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X072",
+    "mode": "react"
+  },
+  {
+    "case_id": "X012",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X012",
+    "mode": "react"
+  },
+  {
+    "case_id": "X034",
+    "mode": "react"
+  },
+  {
+    "case_id": "X034",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X009",
+    "mode": "react"
+  },
+  {
+    "case_id": "X009",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X030",
+    "mode": "react"
+  },
+  {
+    "case_id": "X030",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X018",
+    "mode": "react"
+  },
+  {
+    "case_id": "X018",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X043",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X043",
+    "mode": "react"
+  },
+  {
+    "case_id": "X068",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X068",
+    "mode": "react"
+  },
+  {
+    "case_id": "X066",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X066",
+    "mode": "react"
+  },
+  {
+    "case_id": "X035",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X035",
+    "mode": "react"
+  },
+  {
+    "case_id": "X063",
+    "mode": "react"
+  },
+  {
+    "case_id": "X063",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X016",
+    "mode": "creditguard"
+  },
+  {
+    "case_id": "X016",
+    "mode": "react"
+  },
+  {
+    "case_id": "X046",
+    "mode": "react"
+  },
+  {
+    "case_id": "X046",
+    "mode": "creditguard"
+  }
+]

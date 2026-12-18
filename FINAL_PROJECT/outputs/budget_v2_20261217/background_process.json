@@ -1,0 +1,7 @@
+{
+  "credential_storage": "inherited process memory only",
+  "requires_computer_awake": true,
+  "not_before": "2026-12-17T16:05:00+08:00",
+  "automatic_exports": "review drafts only",
+  "pid": 31820
+}

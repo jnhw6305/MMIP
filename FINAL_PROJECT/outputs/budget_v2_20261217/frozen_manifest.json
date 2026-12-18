@@ -1,0 +1,16 @@
+{
+  "code_sha256": {
+    "budget_aware_agent.py": "63915b4705efd38ad51476ea1af5ed610d5acb19690a30b1da7b37a710129942",
+    "benchmark_budget_v2.py": "386f4423e8aa1c85abc033811fafe50b729599045603db946d01c26daee08a01",
+    "robustness_scoring.py": "13bd8bb3320ec6f0bf6d69d740461015dbcc201afa8da50be91fe4b2ea127125",
+    "react_credit.py": "57723e81ef531ebfec155555aab3546a833da323a061564bd06f01cb9e6452b2",
+    "autonomous_agent.py": "b0f4c91eac713b93d13f5464472df57a36ba00322cf33f2337bed0b7e36cc2e7"
+  },
+  "data_sha256": {
+    "episodes_public.json": "ef1df196aec563fec08e9a4a2157668b1de0a8f80855c409d8710a8a69788078",
+    "gold_private.json": "ce7ce25fc1831095aea9611d441860ecaf3b7420262e539ecd09fe29420852b5",
+    "schedule.json": "2281feb5a0c8f73b932180132d9653a47cdb5586100fc0b3a9eecd8d9bfedddd",
+    "training_examples.txt": "6da5bd433001e63934d59949315680a903ee564a170bcc5122d905717e1a6992",
+    "preregistration.json": "426d9d89e69a694b298090ad367137a92057df48d911d40579f09b385ce6c5ff"
+  }
+}

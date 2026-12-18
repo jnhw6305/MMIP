@@ -1,0 +1,17 @@
+{
+  "browser": "Microsoft Edge headless",
+  "editable_fields": 23,
+  "multi_question_input": true,
+  "server_status": {
+    "service": "live_agent",
+    "model": "gemini-3.1-flash-lite",
+    "server_key_configured": true,
+    "requires_access_token": false,
+    "model_loaded": true,
+    "application_version": "interactive_v1",
+    "benchmark_scope": "互動應用版，未納入原75案統計；即時問題由Gemini選工具，不讀重播答案。"
+  },
+  "api_chat_requests_in_this_ui_check": 0,
+  "recording_performed": false,
+  "passed": true
+}

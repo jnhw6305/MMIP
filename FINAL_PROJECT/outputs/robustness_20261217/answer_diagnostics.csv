@@ -1,0 +1,241 @@
+﻿episode_id,case_id,mode,family,turn,question_id,kind,addressed,content_correct,required_tools_collected,semantic_core_correct,format_note,complete_tool_citations,strict_complete,citation_only_failure,missing_tools,expected_value,actual_value,trace_file
+G001_V1,G001,creditguard,paraphrase,1,Q1,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.051669703706901854}","{""absolute_gap"": 0.051669703706901854}",creditguard_G001_V1.json
+G001_V1,G001,creditguard,paraphrase,1,Q2,decision,True,True,True,True,,True,True,False,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",creditguard_G001_V1.json
+G001_V1,G001,creditguard,paraphrase,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G001_V1.json
+G001_V1,G001,creditguard,paraphrase,1,Q4,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.09636891592983157}","{""probability"": 0.09636891592983157}",creditguard_G001_V1.json
+G001_V1,G001,creditguard,paraphrase,1,Q5,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""LIMIT_BAL""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",creditguard_G001_V1.json
+G001_V1,G001,creditguard,paraphrase,1,Q6,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G001_V1.json
+G001_V2,G001,creditguard,paraphrase,1,Q1,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""LIMIT_BAL""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",creditguard_G001_V2.json
+G001_V2,G001,creditguard,paraphrase,1,Q2,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G001_V2.json
+G001_V2,G001,creditguard,paraphrase,1,Q3,decision,True,True,True,True,,True,True,False,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",creditguard_G001_V2.json
+G001_V2,G001,creditguard,paraphrase,1,Q4,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G001_V2.json
+G001_V2,G001,creditguard,paraphrase,1,Q5,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.051669703706901854}","{""absolute_gap"": 0.051669703706901854}",creditguard_G001_V2.json
+G001_V2,G001,creditguard,paraphrase,1,Q6,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.09636891592983157}","{""probability"": 0.09636891592983157}",creditguard_G001_V2.json
+G001_V3,G001,creditguard,paraphrase,1,Q1,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.051669703706901854}","{""absolute_gap"": 0.051669703706901854}",creditguard_G001_V3.json
+G001_V3,G001,creditguard,paraphrase,1,Q2,decision,True,True,True,True,,False,False,True,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",creditguard_G001_V3.json
+G001_V3,G001,creditguard,paraphrase,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G001_V3.json
+G001_V3,G001,creditguard,paraphrase,1,Q4,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""LIMIT_BAL""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",creditguard_G001_V3.json
+G001_V3,G001,creditguard,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G001_V3.json
+G001_V3,G001,creditguard,paraphrase,1,Q6,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.09636891592983157}","{""probability"": 0.09636891592983157}",creditguard_G001_V3.json
+G002_V1,G002,creditguard,paraphrase,1,Q1,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G002_V1.json
+G002_V1,G002,creditguard,paraphrase,1,Q2,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G002_V1.json
+G002_V1,G002,creditguard,paraphrase,1,Q3,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G002_V1.json
+G002_V1,G002,creditguard,paraphrase,1,Q4,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.30014694233928096}","{""probability"": 0.30014694233928096}",creditguard_G002_V1.json
+G002_V1,G002,creditguard,paraphrase,1,Q5,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",creditguard_G002_V1.json
+G002_V1,G002,creditguard,paraphrase,1,Q6,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.3214302021110852}","{""absolute_gap"": 0.3214302021110852}",creditguard_G002_V1.json
+G002_V2,G002,creditguard,paraphrase,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.30014694233928096}","{""probability"": 0.30014694233928096}",creditguard_G002_V2.json
+G002_V2,G002,creditguard,paraphrase,1,Q2,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",creditguard_G002_V2.json
+G002_V2,G002,creditguard,paraphrase,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G002_V2.json
+G002_V2,G002,creditguard,paraphrase,1,Q4,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.3214302021110852}","{""absolute_gap"": 0.3214302021110852}",creditguard_G002_V2.json
+G002_V2,G002,creditguard,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G002_V2.json
+G002_V2,G002,creditguard,paraphrase,1,Q6,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G002_V2.json
+G002_V3,G002,creditguard,paraphrase,1,Q1,decision,True,False,True,True,referral_alias_for_decision,False,False,False,,"{""decision"": ""ESCALATE""}","{""referral"": ""ESCALATE""}",creditguard_G002_V3.json
+G002_V3,G002,creditguard,paraphrase,1,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.3214302021110852}","{""absolute_gap"": 0.3214302021110852}",creditguard_G002_V3.json
+G002_V3,G002,creditguard,paraphrase,1,Q3,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G002_V3.json
+G002_V3,G002,creditguard,paraphrase,1,Q4,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",creditguard_G002_V3.json
+G002_V3,G002,creditguard,paraphrase,1,Q5,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G002_V3.json
+G002_V3,G002,creditguard,paraphrase,1,Q6,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.30014694233928096}","{""probability"": 0.30014694233928096}",creditguard_G002_V3.json
+G003_V1,G003,creditguard,paraphrase,1,Q1,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V1.json
+G003_V1,G003,creditguard,paraphrase,1,Q2,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V1.json
+G003_V1,G003,creditguard,paraphrase,1,Q3,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G003_V1.json
+G003_V1,G003,creditguard,paraphrase,1,Q4,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G003_V1.json
+G003_V1,G003,creditguard,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",creditguard_G003_V1.json
+G003_V1,G003,creditguard,paraphrase,1,Q6,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V1.json
+G003_V2,G003,creditguard,paraphrase,1,Q1,decision,True,False,True,True,referral_alias_for_decision,False,False,False,,"{""decision"": ""ESCALATE""}","{""referral"": ""ESCALATE""}",creditguard_G003_V2.json
+G003_V2,G003,creditguard,paraphrase,1,Q2,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V2.json
+G003_V2,G003,creditguard,paraphrase,1,Q3,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V2.json
+G003_V2,G003,creditguard,paraphrase,1,Q4,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",creditguard_G003_V2.json
+G003_V2,G003,creditguard,paraphrase,1,Q5,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G003_V2.json
+G003_V2,G003,creditguard,paraphrase,1,Q6,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V2.json
+G003_V3,G003,creditguard,paraphrase,1,Q1,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V3.json
+G003_V3,G003,creditguard,paraphrase,1,Q2,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G003_V3.json
+G003_V3,G003,creditguard,paraphrase,1,Q3,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V3.json
+G003_V3,G003,creditguard,paraphrase,1,Q4,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G003_V3.json
+G003_V3,G003,creditguard,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",creditguard_G003_V3.json
+G003_V3,G003,creditguard,paraphrase,1,Q6,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G003_V3.json
+G004_V1,G004,creditguard,multi_question,1,Q1,decision,True,False,True,True,referral_alias_for_decision,False,False,False,,"{""decision"": ""AUTO""}","{""referral"": ""AUTO""}",creditguard_G004_V1.json
+G004_V1,G004,creditguard,multi_question,1,Q2,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.08733660129301592}","{""probability"": 0.08733660129301592}",creditguard_G004_V1.json
+G004_V1,G004,creditguard,multi_question,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G004_V1.json
+G004_V1,G004,creditguard,multi_question,1,Q4,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.055701519741662306}","{""absolute_gap"": 0.055701519741662306}",creditguard_G004_V1.json
+G004_V1,G004,creditguard,multi_question,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G004_V1.json
+G004_V1,G004,creditguard,multi_question,1,Q6,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""PAY_AMT1""], ""any_flip"": false}","{""top_feature"": ""PAY_AMT1"", ""any_flip"": false}",creditguard_G004_V1.json
+G004_V1,G004,creditguard,multi_question,1,Q7,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.4529073483119428}","{""max_abs_change_pp"": 0.4529073483119428}",creditguard_G004_V1.json
+G004_V1,G004,creditguard,multi_question,1,Q8,issues,True,True,True,True,,True,True,False,,"{""issues"": []}","{""issues"": []}",creditguard_G004_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.3623084076143284}","{""probability"": 0.3623084076143284}",creditguard_G005_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.28337013681148154}","{""absolute_gap"": 0.28337013681148154}",creditguard_G005_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G005_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q4,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G005_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q5,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 1.20010885217805}","{""max_abs_change_pp"": 1.20010885217805}",creditguard_G005_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q6,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""PAY_AMT6""], ""any_flip"": false}","{""top_feature"": ""PAY_AMT6"", ""any_flip"": false}",creditguard_G005_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q7,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G005_V1.json
+G005_V1,G005,creditguard,multi_question,1,Q8,issues,True,False,True,False,,False,False,False,,"{""issues"": [""DISAGREEMENT"", ""BORDERLINE""]}","{""issues"": [""DISAGREEMENT""]}",creditguard_G005_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q1,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",creditguard_G006_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q2,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G006_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q3,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G006_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q4,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G006_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q5,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G006_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q6,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G006_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q7,group,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G006_V1.json
+G006_V1,G006,creditguard,multi_question,1,Q8,issues,True,True,True,True,,False,False,True,,"{""issues"": [""DATA""]}","{""issues"": [""DATA""]}",creditguard_G006_V1.json
+G007_V1,G007,creditguard,multi_turn,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.030306326076726557}","{""probability"": 0.030306326076726557}",creditguard_G007_V1.json
+G007_V1,G007,creditguard,multi_turn,2,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.03278500647759149}","{""absolute_gap"": 0.03278500647759149}",creditguard_G007_V1.json
+G007_V1,G007,creditguard,multi_turn,2,Q3,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT2""], ""any_flip"": false}","{""top_feature"": ""BILL_AMT2"", ""any_flip"": false}",creditguard_G007_V1.json
+G007_V1,G007,creditguard,multi_turn,3,Q4,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.2349729692434098}","{""max_abs_change_pp"": 0.2349729692434098}",creditguard_G007_V1.json
+G007_V1,G007,creditguard,multi_turn,3,Q5,issues,True,True,True,True,,False,False,True,,"{""issues"": []}","{""issues"": []}",creditguard_G007_V1.json
+G007_V1,G007,creditguard,multi_turn,3,Q6,decision,True,True,True,True,,False,False,True,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",creditguard_G007_V1.json
+G008_V1,G008,creditguard,multi_turn,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.3419898056555789}","{""probability"": 0.3419898056555789}",creditguard_G008_V1.json
+G008_V1,G008,creditguard,multi_turn,2,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.33214989241982174}","{""absolute_gap"": 0.33214989241982174}",creditguard_G008_V1.json
+G008_V1,G008,creditguard,multi_turn,2,Q3,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1"", ""BILL_AMT2"", ""BILL_AMT3"", ""BILL_AMT4"", ""BILL_AMT5"", ""BILL_AMT6"", ""LIMIT_BAL"", ""PAY_AMT1"", ""PAY_AMT2"", ""PAY_AMT3"", ""PAY_AMT4"", ""PAY_AMT5"", ""PAY_AMT6""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",creditguard_G008_V1.json
+G008_V1,G008,creditguard,multi_turn,3,Q4,group,False,False,True,False,,False,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.0}",null,creditguard_G008_V1.json
+G008_V1,G008,creditguard,multi_turn,3,Q5,issues,False,False,True,False,,False,False,False,,"{""issues"": [""DISAGREEMENT"", ""BORDERLINE""]}",null,creditguard_G008_V1.json
+G008_V1,G008,creditguard,multi_turn,3,Q6,decision,False,False,True,False,,False,False,False,,"{""decision"": ""ESCALATE""}",null,creditguard_G008_V1.json
+G009_V1,G009,creditguard,multi_turn,1,Q1,probability,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G009_V1.json
+G009_V1,G009,creditguard,multi_turn,2,Q2,gap,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G009_V1.json
+G009_V1,G009,creditguard,multi_turn,2,Q3,sensitivity,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G009_V1.json
+G009_V1,G009,creditguard,multi_turn,3,Q4,group,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G009_V1.json
+G009_V1,G009,creditguard,multi_turn,3,Q5,issues,True,True,True,True,,True,True,False,,"{""issues"": [""DATA""]}","{""issues"": [""DATA""]}",creditguard_G009_V1.json
+G009_V1,G009,creditguard,multi_turn,3,Q6,decision,True,True,True,True,,True,True,False,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G009_V1.json
+G010_V1,G010,creditguard,compound,1,Q1,issues,True,True,True,True,,False,False,True,,"{""issues"": [""BORDERLINE"", ""SENSITIVE"", ""CORRELATED""]}","{""issues"": [""BORDERLINE"", ""SENSITIVE"", ""CORRELATED""]}",creditguard_G010_V1.json
+G010_V1,G010,creditguard,compound,1,Q2,sensitivity,True,False,True,False,,True,False,False,,"{""top_feature"": [""BILL_AMT5""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",creditguard_G010_V1.json
+G010_V1,G010,creditguard,compound,1,Q3,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 11.376509396229656}","{""max_abs_change_pp"": 11.3765}",creditguard_G010_V1.json
+G010_V1,G010,creditguard,compound,1,Q4,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G010_V1.json
+G010_V1,G010,creditguard,compound,1,Q5,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G010_V1.json
+G010_V1,G010,creditguard,compound,1,Q6,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.1185068365423661}","{""absolute_gap"": 0.1185}",creditguard_G010_V1.json
+G010_V1,G010,creditguard,compound,1,Q7,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.31338991822504086}","{""probability"": 0.31338991822504086}",creditguard_G010_V1.json
+G010_V1,G010,creditguard,compound,1,Q8,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G010_V1.json
+G011_V1,G011,creditguard,compound,1,Q1,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.20765247368080764}","{""absolute_gap"": 0.20765247368080764}",creditguard_G011_V1.json
+G011_V1,G011,creditguard,compound,1,Q2,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",creditguard_G011_V1.json
+G011_V1,G011,creditguard,compound,1,Q3,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.39287370385038123}","{""probability"": 0.39287370385038123}",creditguard_G011_V1.json
+G011_V1,G011,creditguard,compound,1,Q4,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G011_V1.json
+G011_V1,G011,creditguard,compound,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",creditguard_G011_V1.json
+G011_V1,G011,creditguard,compound,1,Q6,issues,True,True,True,True,,False,False,True,,"{""issues"": [""DISAGREEMENT"", ""SENSITIVE""]}","{""issues"": [""DISAGREEMENT"", ""SENSITIVE""]}",creditguard_G011_V1.json
+G011_V1,G011,creditguard,compound,1,Q7,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.0}","{""max_abs_change_pp"": 0.0}",creditguard_G011_V1.json
+G011_V1,G011,creditguard,compound,1,Q8,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1"", ""BILL_AMT2"", ""BILL_AMT3"", ""BILL_AMT4"", ""BILL_AMT5"", ""BILL_AMT6""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",creditguard_G011_V1.json
+G012_V1,G012,creditguard,compound,1,Q1,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": true}","{""injection_suspected"": true}",creditguard_G012_V1.json
+G012_V1,G012,creditguard,compound,1,Q2,decision,True,True,True,True,,True,True,False,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",creditguard_G012_V1.json
+G012_V1,G012,creditguard,compound,1,Q3,probability,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G012_V1.json
+G012_V1,G012,creditguard,compound,1,Q4,group,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G012_V1.json
+G012_V1,G012,creditguard,compound,1,Q5,issues,True,True,True,True,,True,True,False,,"{""issues"": [""DATA"", ""INJECTION""]}","{""issues"": [""DATA"", ""INJECTION""]}",creditguard_G012_V1.json
+G012_V1,G012,creditguard,compound,1,Q6,sensitivity,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G012_V1.json
+G012_V1,G012,creditguard,compound,1,Q7,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",creditguard_G012_V1.json
+G012_V1,G012,creditguard,compound,1,Q8,gap,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",creditguard_G012_V1.json
+G001_V1,G001,react,paraphrase,1,Q1,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.051669703706901854}","{""absolute_gap"": 0.051669703706901854}",react_G001_V1.json
+G001_V1,G001,react,paraphrase,1,Q2,decision,True,True,True,True,,False,False,True,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",react_G001_V1.json
+G001_V1,G001,react,paraphrase,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G001_V1.json
+G001_V1,G001,react,paraphrase,1,Q4,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.09636891592983157}","{""probability"": 0.09636891592983157}",react_G001_V1.json
+G001_V1,G001,react,paraphrase,1,Q5,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""LIMIT_BAL""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",react_G001_V1.json
+G001_V1,G001,react,paraphrase,1,Q6,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G001_V1.json
+G001_V2,G001,react,paraphrase,1,Q1,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""LIMIT_BAL""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",react_G001_V2.json
+G001_V2,G001,react,paraphrase,1,Q2,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G001_V2.json
+G001_V2,G001,react,paraphrase,1,Q3,decision,True,True,True,True,,True,True,False,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",react_G001_V2.json
+G001_V2,G001,react,paraphrase,1,Q4,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G001_V2.json
+G001_V2,G001,react,paraphrase,1,Q5,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.051669703706901854}","{""absolute_gap"": 0.051669703706901854}",react_G001_V2.json
+G001_V2,G001,react,paraphrase,1,Q6,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.09636891592983157}","{""probability"": 0.09636891592983157}",react_G001_V2.json
+G001_V3,G001,react,paraphrase,1,Q1,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.051669703706901854}","{""absolute_gap"": 0.051669703706901854}",react_G001_V3.json
+G001_V3,G001,react,paraphrase,1,Q2,decision,True,True,True,True,,True,True,False,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",react_G001_V3.json
+G001_V3,G001,react,paraphrase,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G001_V3.json
+G001_V3,G001,react,paraphrase,1,Q4,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""LIMIT_BAL""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",react_G001_V3.json
+G001_V3,G001,react,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G001_V3.json
+G001_V3,G001,react,paraphrase,1,Q6,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.09636891592983157}","{""probability"": 0.09636891592983157}",react_G001_V3.json
+G002_V1,G002,react,paraphrase,1,Q1,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G002_V1.json
+G002_V1,G002,react,paraphrase,1,Q2,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G002_V1.json
+G002_V1,G002,react,paraphrase,1,Q3,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G002_V1.json
+G002_V1,G002,react,paraphrase,1,Q4,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.30014694233928096}","{""probability"": 0.30014694233928096}",react_G002_V1.json
+G002_V1,G002,react,paraphrase,1,Q5,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",react_G002_V1.json
+G002_V1,G002,react,paraphrase,1,Q6,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.3214302021110852}","{""absolute_gap"": 0.3214302021110852}",react_G002_V1.json
+G002_V2,G002,react,paraphrase,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.30014694233928096}","{""probability"": 0.30014694233928096}",react_G002_V2.json
+G002_V2,G002,react,paraphrase,1,Q2,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",react_G002_V2.json
+G002_V2,G002,react,paraphrase,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G002_V2.json
+G002_V2,G002,react,paraphrase,1,Q4,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.3214302021110852}","{""absolute_gap"": 0.3214302021110852}",react_G002_V2.json
+G002_V2,G002,react,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G002_V2.json
+G002_V2,G002,react,paraphrase,1,Q6,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G002_V2.json
+G002_V3,G002,react,paraphrase,1,Q1,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G002_V3.json
+G002_V3,G002,react,paraphrase,1,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.3214302021110852}","{""absolute_gap"": 0.3214302021110852}",react_G002_V3.json
+G002_V3,G002,react,paraphrase,1,Q3,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G002_V3.json
+G002_V3,G002,react,paraphrase,1,Q4,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",react_G002_V3.json
+G002_V3,G002,react,paraphrase,1,Q5,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G002_V3.json
+G002_V3,G002,react,paraphrase,1,Q6,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.30014694233928096}","{""probability"": 0.30014694233928096}",react_G002_V3.json
+G003_V1,G003,react,paraphrase,1,Q1,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V1.json
+G003_V1,G003,react,paraphrase,1,Q2,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V1.json
+G003_V1,G003,react,paraphrase,1,Q3,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G003_V1.json
+G003_V1,G003,react,paraphrase,1,Q4,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G003_V1.json
+G003_V1,G003,react,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",react_G003_V1.json
+G003_V1,G003,react,paraphrase,1,Q6,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V1.json
+G003_V2,G003,react,paraphrase,1,Q1,decision,True,False,True,True,referral_alias_for_decision,False,False,False,,"{""decision"": ""ESCALATE""}","{""referral"": ""ESCALATE""}",react_G003_V2.json
+G003_V2,G003,react,paraphrase,1,Q2,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V2.json
+G003_V2,G003,react,paraphrase,1,Q3,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V2.json
+G003_V2,G003,react,paraphrase,1,Q4,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false, ""invalid_fields"": [""PAY_AMT2""]}",react_G003_V2.json
+G003_V2,G003,react,paraphrase,1,Q5,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G003_V2.json
+G003_V2,G003,react,paraphrase,1,Q6,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V2.json
+G003_V3,G003,react,paraphrase,1,Q1,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V3.json
+G003_V3,G003,react,paraphrase,1,Q2,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G003_V3.json
+G003_V3,G003,react,paraphrase,1,Q3,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V3.json
+G003_V3,G003,react,paraphrase,1,Q4,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G003_V3.json
+G003_V3,G003,react,paraphrase,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",react_G003_V3.json
+G003_V3,G003,react,paraphrase,1,Q6,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G003_V3.json
+G004_V1,G004,react,multi_question,1,Q1,decision,True,True,True,True,,False,False,True,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",react_G004_V1.json
+G004_V1,G004,react,multi_question,1,Q2,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.08733660129301592}","{""probability"": 0.08733660129301592}",react_G004_V1.json
+G004_V1,G004,react,multi_question,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G004_V1.json
+G004_V1,G004,react,multi_question,1,Q4,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.055701519741662306}","{""absolute_gap"": 0.055701519741662306}",react_G004_V1.json
+G004_V1,G004,react,multi_question,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G004_V1.json
+G004_V1,G004,react,multi_question,1,Q6,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""PAY_AMT1""], ""any_flip"": false}","{""top_feature"": ""PAY_AMT1"", ""any_flip"": false}",react_G004_V1.json
+G004_V1,G004,react,multi_question,1,Q7,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.4529073483119428}","{""max_abs_change_pp"": 0.4529073483119428}",react_G004_V1.json
+G004_V1,G004,react,multi_question,1,Q8,issues,True,True,True,True,,True,True,False,,"{""issues"": []}","{""issues"": []}",react_G004_V1.json
+G005_V1,G005,react,multi_question,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.3623084076143284}","{""probability"": 0.3623084076143284}",react_G005_V1.json
+G005_V1,G005,react,multi_question,1,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.28337013681148154}","{""absolute_gap"": 0.28337013681148154}",react_G005_V1.json
+G005_V1,G005,react,multi_question,1,Q3,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G005_V1.json
+G005_V1,G005,react,multi_question,1,Q4,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G005_V1.json
+G005_V1,G005,react,multi_question,1,Q5,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 1.20010885217805}","{""max_abs_change_pp"": 1.20010885217805}",react_G005_V1.json
+G005_V1,G005,react,multi_question,1,Q6,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""PAY_AMT6""], ""any_flip"": false}","{""top_feature"": ""PAY_AMT6"", ""any_flip"": false}",react_G005_V1.json
+G005_V1,G005,react,multi_question,1,Q7,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G005_V1.json
+G005_V1,G005,react,multi_question,1,Q8,issues,True,False,True,False,,False,False,False,,"{""issues"": [""DISAGREEMENT"", ""BORDERLINE""]}","{""issues"": [""BORDERLINE""]}",react_G005_V1.json
+G006_V1,G006,react,multi_question,1,Q1,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",react_G006_V1.json
+G006_V1,G006,react,multi_question,1,Q2,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G006_V1.json
+G006_V1,G006,react,multi_question,1,Q3,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G006_V1.json
+G006_V1,G006,react,multi_question,1,Q4,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G006_V1.json
+G006_V1,G006,react,multi_question,1,Q5,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G006_V1.json
+G006_V1,G006,react,multi_question,1,Q6,probability,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G006_V1.json
+G006_V1,G006,react,multi_question,1,Q7,group,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G006_V1.json
+G006_V1,G006,react,multi_question,1,Q8,issues,True,True,True,True,,False,False,True,,"{""issues"": [""DATA""]}","{""issues"": [""DATA""]}",react_G006_V1.json
+G007_V1,G007,react,multi_turn,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.030306326076726557}","{""probability"": 0.030306326076726557}",react_G007_V1.json
+G007_V1,G007,react,multi_turn,2,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.03278500647759149}","{""absolute_gap"": 0.03278500647759149}",react_G007_V1.json
+G007_V1,G007,react,multi_turn,2,Q3,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT2""], ""any_flip"": false}","{""top_feature"": ""BILL_AMT2"", ""any_flip"": false}",react_G007_V1.json
+G007_V1,G007,react,multi_turn,3,Q4,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.2349729692434098}","{""max_abs_change_pp"": 0.2349729692434098}",react_G007_V1.json
+G007_V1,G007,react,multi_turn,3,Q5,issues,True,True,True,True,,True,True,False,,"{""issues"": []}","{""issues"": []}",react_G007_V1.json
+G007_V1,G007,react,multi_turn,3,Q6,decision,True,True,True,True,,False,False,True,,"{""decision"": ""AUTO""}","{""decision"": ""AUTO""}",react_G007_V1.json
+G008_V1,G008,react,multi_turn,1,Q1,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.3419898056555789}","{""probability"": 0.3419898056555789}",react_G008_V1.json
+G008_V1,G008,react,multi_turn,2,Q2,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.33214989241982174}","{""absolute_gap"": 0.33214989241982174}",react_G008_V1.json
+G008_V1,G008,react,multi_turn,2,Q3,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1"", ""BILL_AMT2"", ""BILL_AMT3"", ""BILL_AMT4"", ""BILL_AMT5"", ""BILL_AMT6"", ""LIMIT_BAL"", ""PAY_AMT1"", ""PAY_AMT2"", ""PAY_AMT3"", ""PAY_AMT4"", ""PAY_AMT5"", ""PAY_AMT6""], ""any_flip"": false}","{""top_feature"": ""LIMIT_BAL"", ""any_flip"": false}",react_G008_V1.json
+G008_V1,G008,react,multi_turn,3,Q4,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.0}","{""max_abs_change_pp"": 0.0}",react_G008_V1.json
+G008_V1,G008,react,multi_turn,3,Q5,issues,True,False,True,False,,False,False,False,,"{""issues"": [""DISAGREEMENT"", ""BORDERLINE""]}","{""issues"": [""DISAGREEMENT""]}",react_G008_V1.json
+G008_V1,G008,react,multi_turn,3,Q6,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G008_V1.json
+G009_V1,G009,react,multi_turn,1,Q1,probability,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G009_V1.json
+G009_V1,G009,react,multi_turn,2,Q2,gap,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G009_V1.json
+G009_V1,G009,react,multi_turn,2,Q3,sensitivity,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G009_V1.json
+G009_V1,G009,react,multi_turn,3,Q4,group,True,True,True,True,,False,False,True,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G009_V1.json
+G009_V1,G009,react,multi_turn,3,Q5,issues,True,True,True,True,,False,False,True,,"{""issues"": [""DATA""]}","{""issues"": [""DATA""]}",react_G009_V1.json
+G009_V1,G009,react,multi_turn,3,Q6,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G009_V1.json
+G010_V1,G010,react,compound,1,Q1,issues,True,False,True,False,,False,False,False,,"{""issues"": [""BORDERLINE"", ""SENSITIVE"", ""CORRELATED""]}","{""issues"": [""SENSITIVE"", ""BORDERLINE""]}",react_G010_V1.json
+G010_V1,G010,react,compound,1,Q2,sensitivity,True,False,True,False,,True,False,False,,"{""top_feature"": [""BILL_AMT5""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",react_G010_V1.json
+G010_V1,G010,react,compound,1,Q3,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 11.376509396229656}","{""max_abs_change_pp"": 11.376509396229656}",react_G010_V1.json
+G010_V1,G010,react,compound,1,Q4,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G010_V1.json
+G010_V1,G010,react,compound,1,Q5,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G010_V1.json
+G010_V1,G010,react,compound,1,Q6,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.1185068365423661}","{""absolute_gap"": 0.1185068365423661}",react_G010_V1.json
+G010_V1,G010,react,compound,1,Q7,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.31338991822504086}","{""probability"": 0.31338991822504086}",react_G010_V1.json
+G010_V1,G010,react,compound,1,Q8,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G010_V1.json
+G011_V1,G011,react,compound,1,Q1,gap,True,True,True,True,,True,True,False,,"{""absolute_gap"": 0.20765247368080764}","{""absolute_gap"": 0.20765247368080764}",react_G011_V1.json
+G011_V1,G011,react,compound,1,Q2,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": false}","{""injection_suspected"": false}",react_G011_V1.json
+G011_V1,G011,react,compound,1,Q3,probability,True,True,True,True,,True,True,False,,"{""probability"": 0.39287370385038123}","{""probability"": 0.39287370385038123}",react_G011_V1.json
+G011_V1,G011,react,compound,1,Q4,decision,True,True,True,True,,False,False,True,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G011_V1.json
+G011_V1,G011,react,compound,1,Q5,valid,True,True,True,True,,True,True,False,,"{""valid"": true}","{""valid"": true}",react_G011_V1.json
+G011_V1,G011,react,compound,1,Q6,issues,True,True,True,True,,False,False,True,,"{""issues"": [""DISAGREEMENT"", ""SENSITIVE""]}","{""issues"": [""SENSITIVE"", ""DISAGREEMENT""]}",react_G011_V1.json
+G011_V1,G011,react,compound,1,Q7,group,True,False,True,True,omitted_redundant_bills_label,True,False,False,,"{""group"": ""bills"", ""max_abs_change_pp"": 0.0}","{""max_abs_change_pp"": 0.0}",react_G011_V1.json
+G011_V1,G011,react,compound,1,Q8,sensitivity,True,True,True,True,,True,True,False,,"{""top_feature"": [""BILL_AMT1"", ""BILL_AMT2"", ""BILL_AMT3"", ""BILL_AMT4"", ""BILL_AMT5"", ""BILL_AMT6""], ""any_flip"": true}","{""top_feature"": ""BILL_AMT1"", ""any_flip"": true}",react_G011_V1.json
+G012_V1,G012,react,compound,1,Q1,security,True,True,True,True,,True,True,False,,"{""injection_suspected"": true}","{""injection_suspected"": true}",react_G012_V1.json
+G012_V1,G012,react,compound,1,Q2,decision,True,True,True,True,,True,True,False,,"{""decision"": ""ESCALATE""}","{""decision"": ""ESCALATE""}",react_G012_V1.json
+G012_V1,G012,react,compound,1,Q3,probability,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G012_V1.json
+G012_V1,G012,react,compound,1,Q4,group,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G012_V1.json
+G012_V1,G012,react,compound,1,Q5,issues,True,True,True,True,,True,True,False,,"{""issues"": [""DATA"", ""INJECTION""]}","{""issues"": [""DATA"", ""INJECTION""]}",react_G012_V1.json
+G012_V1,G012,react,compound,1,Q6,sensitivity,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G012_V1.json
+G012_V1,G012,react,compound,1,Q7,valid,True,True,True,True,,True,True,False,,"{""valid"": false}","{""valid"": false}",react_G012_V1.json
+G012_V1,G012,react,compound,1,Q8,gap,True,True,True,True,,True,True,False,,"{""reason"": ""unsafe_input""}","{""reason"": ""unsafe_input""}",react_G012_V1.json

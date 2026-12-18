@@ -2,6 +2,17 @@
 
 多模態影像資料處理課程作業彙整。本儲存庫依週次保存影像處理、機器學習與深度學習實驗，包含可重現的程式、資料說明、模型評估、圖表及結果分析。
 
+## 期末專案：CreditGuard 自主信用分析 Agent
+
+- [專案總覽與實驗結果](FINAL_PROJECT/README.md)、[模型與執行說明](FINAL_PROJECT/MODEL_README.md)
+- [系統遞進與失敗紀錄](FINAL_PROJECT/EXPERIMENT_EVOLUTION.md)、[原75案原始實測](FINAL_PROJECT/outputs/react_expanded_20261215)
+- [期末簡報與6分鐘口述稿](FINAL_PROJECT/deliverables)、[含互動展示的報告](FINAL_PROJECT/outputs/live_preview_20261218)
+- [本人操作與錄影](FINAL_PROJECT/demo/LIVE_OPERATION.md)、[公開部署設定](FINAL_PROJECT/RENDER_DEPLOYMENT.md)
+
+原75名客戶、150次分析：CreditGuard分析完整正確73/75、ReAct54/75，配對exact McNemar p=0.00002098，平均token增加13.2%。ReAct為公開方法的信用任務移植；此結果限原凍結版本，新互動介面另行驗證。正式公開網址待Render部署確認後補入。
+
+在`FINAL_PROJECT`執行`python reproduce_saved_results.py`即可不呼叫API重算主結果；即時模式需Python3.12、鎖定套件與Gemini金鑰，執行`python serve_agent.py`。GitHub Pages期中網頁與即時Python Agent為不同服務。
+
 ## 期中專案：CreditGuard-TS
 
 結合 HW02 信用卡違約分類、六個月時間特徵與統計合成資料的互動式預警系統。

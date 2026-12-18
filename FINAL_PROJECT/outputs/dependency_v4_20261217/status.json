@@ -1,0 +1,7 @@
+{
+  "reason": "User has insufficient time for multi-day quota waits. API process stopped; original frozen records preserved; no scheduled task registered.",
+  "scheduled_original": 192,
+  "completed": 2,
+  "status": "paused_user_scope_revision",
+  "inference_performed": false
+}

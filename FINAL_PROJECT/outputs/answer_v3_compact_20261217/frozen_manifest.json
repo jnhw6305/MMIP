@@ -1,0 +1,22 @@
+{
+  "code_sha256": {
+    "answer_contract.py": "c6bc1a3a7ab106484dd81cfb39354bfc1d5a89f0f1f4c959bf94a37a4c7427cd",
+    "compact_answer_agent.py": "8462a84befee2599804b1c0aabebbd8ac1112e39f0d7c460d48e20b445387c86",
+    "benchmark_compact_v3.py": "e5ebc0ca2133c3c27e3c2e259782cce63112ca4267ddc2a58f2931c1d66f7f69",
+    "robustness_scoring.py": "13bd8bb3320ec6f0bf6d69d740461015dbcc201afa8da50be91fe4b2ea127125",
+    "react_credit.py": "57723e81ef531ebfec155555aab3546a833da323a061564bd06f01cb9e6452b2",
+    "autonomous_agent.py": "b0f4c91eac713b93d13f5464472df57a36ba00322cf33f2337bed0b7e36cc2e7",
+    "train_improved.py": "5fe2cb2cc31c02cd37020f6b2db91e3c2aabcc0d69ca773804162fa884898cbf"
+  },
+  "data_sha256": {
+    "episodes_public.json": "d282be1bd4d3f98170288ffd735758c7b1dd2261307583edd798653593725a45",
+    "gold_private.json": "f2ecc218a115d5836b790692c72dbc476b9fea41135497f18e30d21aa711d0c4",
+    "schedule.json": "fdb530ac975a79dd6ace0b75de123b085b0ca99c70704a636eb5e7c3b8137655",
+    "training_examples.txt": "6da5bd433001e63934d59949315680a903ee564a170bcc5122d905717e1a6992",
+    "preregistration.json": "7162bda17e16753eab39d89d4d096208a100bfb422dcc0e1a320992a97e53f2f"
+  },
+  "model_sha256": {
+    "creditguard_selected.joblib": "56a4f3749a6ddde10cf56e1e6a5ce8279f7cbb702b85616f3bd1c4007d78d1fa",
+    "RF_midterm.joblib": "3d4a516428eea9b5fb614ccca7acd23ed98e9b90de36defd397194bfa5867187"
+  }
+}

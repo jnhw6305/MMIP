@@ -1,0 +1,26 @@
+{
+  "frozen_sources_inputs_models_passed": true,
+  "executions": 36,
+  "paired_tasks": 18,
+  "independent_customers": 12,
+  "prior_customer_overlap": 0,
+  "provider_versions": [
+    "gemini-3.1-flash-lite"
+  ],
+  "provider_action_parameter_matches": 204,
+  "actions_and_generation_request_caps_passed": true,
+  "reported_token_threshold_overshoots": [],
+  "verifier_replay_passed": true,
+  "accepted_creditguard_answer_lists_preserved_unchanged": 23,
+  "rejected_core_finishes": 1,
+  "service_errors": [],
+  "secret_value_scan_passed": true,
+  "question_counts_per_arm": {
+    "react": 120,
+    "creditguard": 120
+  },
+  "answer_decomposition_status": "Supplementary descriptive diagnosis added after inspection of first run; original frozen strict scoring retained",
+  "semantic_normalization_status": "Post-study descriptive check only: referral/decision alias and redundant group label. No raw answers or primary scores changed.",
+  "no_new_question_coverage_guard": true,
+  "future_turn_budget_reset": false
+}

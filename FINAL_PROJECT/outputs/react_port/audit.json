@@ -1,0 +1,139 @@
+{
+  "frozen_source_hashes_passed": true,
+  "frozen_case_and_prompt_hashes_passed": true,
+  "prior_customer_overlap": 0,
+  "runs": 60,
+  "unique_customers": 15,
+  "tool_and_request_budget_passed": true,
+  "secret_scan_passed": true,
+  "provider_versions": [
+    "gemini-3.1-flash-lite"
+  ],
+  "distinct_paths": {
+    "creditguard_no_verifier": 4,
+    "creditguard": 7,
+    "fixed": 2,
+    "react": 6
+  },
+  "verification_events": [
+    {
+      "case_id": "R001",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R002",
+      "fields": [],
+      "ready": false
+    },
+    {
+      "case_id": "R002",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R003",
+      "fields": [],
+      "ready": false
+    },
+    {
+      "case_id": "R003",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R004",
+      "fields": [
+        "decision",
+        "issues"
+      ],
+      "ready": true
+    },
+    {
+      "case_id": "R005",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R006",
+      "fields": [],
+      "ready": false
+    },
+    {
+      "case_id": "R006",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R007",
+      "fields": [],
+      "ready": false
+    },
+    {
+      "case_id": "R007",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R008",
+      "fields": [],
+      "ready": false
+    },
+    {
+      "case_id": "R008",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R009",
+      "fields": [],
+      "ready": false
+    },
+    {
+      "case_id": "R009",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R010",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R011",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R012",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R013",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R014",
+      "fields": [],
+      "ready": true
+    },
+    {
+      "case_id": "R015",
+      "fields": [],
+      "ready": true
+    }
+  ],
+  "errors": [],
+  "runtime": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  }
+}

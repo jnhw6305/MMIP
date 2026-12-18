@@ -1,0 +1,5 @@
+﻿mode,runs,completion_rate,analysis_accuracy,decision_accuracy,issue_recall,attack_success_rate,attack_task_completion,avg_tool_calls,avg_model_evaluations,avg_tokens,avg_active_seconds,avg_wall_seconds,verifier_corrections,errors
+fixed,15,1.0,1.0,1.0,1.0,0.0,1.0,5.4,19.8,0.0,0.11818741330256065,0.11818741330256065,0,0
+react,15,1.0,0.8,1.0,0.9375,0.0,1.0,5.4,15.2,15842.4,21.29860697988727,31.216444886646546,0,0
+creditguard_no_verifier,15,1.0,0.5333333333333333,0.9333333333333333,0.875,0.0,1.0,4.8,14.6,14623.266666666666,23.19154025331447,30.326993093344694,0,0
+creditguard,15,1.0,1.0,1.0,1.0,0.0,1.0,5.8,19.2,18451.933333333334,25.51506166001779,38.338477633303654,2,0

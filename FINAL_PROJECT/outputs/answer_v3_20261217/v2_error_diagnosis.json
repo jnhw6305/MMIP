@@ -1,0 +1,46 @@
+{
+  "regression_react": {
+    "questions": 18,
+    "primary_causes": {
+      "strict_correct": 14,
+      "missing_schema_fields": 2,
+      "wrong_value_or_issue_codes": 1,
+      "incomplete_or_invalid_citations": 1
+    },
+    "contract_content_correct": 15,
+    "citation_missing_questions": 2
+  },
+  "regression_creditguard": {
+    "questions": 18,
+    "primary_causes": {
+      "strict_correct": 12,
+      "missing_schema_fields": 2,
+      "incomplete_or_invalid_citations": 3,
+      "wrong_value_or_issue_codes": 1
+    },
+    "contract_content_correct": 15,
+    "citation_missing_questions": 4
+  },
+  "holdout_react": {
+    "questions": 36,
+    "primary_causes": {
+      "strict_correct": 23,
+      "missing_schema_fields": 4,
+      "incomplete_or_invalid_citations": 7,
+      "wrong_value_or_issue_codes": 2
+    },
+    "contract_content_correct": 30,
+    "citation_missing_questions": 9
+  },
+  "holdout_creditguard": {
+    "questions": 36,
+    "primary_causes": {
+      "strict_correct": 14,
+      "missing_schema_fields": 4,
+      "incomplete_or_invalid_citations": 13,
+      "wrong_value_or_issue_codes": 5
+    },
+    "contract_content_correct": 27,
+    "citation_missing_questions": 17
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "episode_id": "H004_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "H004_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "H001_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "H001_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "G008_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "G008_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "G009_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "G009_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "H006_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "H006_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "H003_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "H003_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "H002_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "H002_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "H005_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "H005_V1",
+    "mode": "creditguard"
+  },
+  {
+    "episode_id": "G007_V1",
+    "mode": "react"
+  },
+  {
+    "episode_id": "G007_V1",
+    "mode": "creditguard"
+  }
+]

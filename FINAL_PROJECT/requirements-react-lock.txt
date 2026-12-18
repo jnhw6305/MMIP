@@ -1,0 +1,8 @@
+# Formal benchmark runtime: CPython 3.12.10, Windows.
+# Plotting is optional and uses a separately installed matplotlib.
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.7.0

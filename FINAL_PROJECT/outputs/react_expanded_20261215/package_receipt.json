@@ -1,0 +1,9 @@
+{
+  "package": "D:\\NYCU\\MMIP作業\\期末報告\\outputs\\CreditGuard_Expanded_75cases_20261216.zip",
+  "files": 484,
+  "bytes": 22502858,
+  "sha256": "1b0a9e87a53288bd678fbab6548f8d4aa15814bd4eb64538463c1ec5d1b421c1",
+  "zip_integrity_passed": true,
+  "secret_value_scan_passed": true,
+  "encrypted_credential_included": false
+}
