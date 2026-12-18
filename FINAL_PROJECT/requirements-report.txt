@@ -1,0 +1,4 @@
+# Optional authoring dependencies; not needed by the deployed analysis app.
+reportlab>=4
+python-docx>=1
+pypdf>=5

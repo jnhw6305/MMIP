@@ -4,6 +4,8 @@
 
 ## 期末專案：CreditGuard 自主信用分析 Agent
 
+**[最新期末報告與口述稿（2026/12/19）](FINAL_PROJECT/FINAL_DELIVERY.md)**：13頁圖表精簡PDF，逐頁口述目標6分10秒；原75案研究與現行無API網頁分開呈現。
+
 **[直接開啟 CreditGuard 公開互動網頁](https://creditguard-agent.onrender.com)**：現行無API版支援新客戶、隨機範例、JSON、信用分析問答與追問，使用真實HGB／RF、觀察驅動的條件規劃及多樣化模板，不呼叫Gemini或其他語言模型。詳見[無API版說明](FINAL_PROJECT/LOCAL_RULES_README.md)。Free主機閒置後可能需約一分鐘啟動。
 
 - [專案總覽與實驗結果](FINAL_PROJECT/README.md)、[模型與執行說明](FINAL_PROJECT/MODEL_README.md)

@@ -1,0 +1,38 @@
+{
+  "report_pages": 13,
+  "oral_pages": 3,
+  "all_report_pages_visually_reviewed": true,
+  "all_oral_pages_visually_reviewed": true,
+  "unchanged_report_pages_pixel_identical_to_reviewed_draft": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13
+  ],
+  "modified_pages_reinspected": [
+    1,
+    8,
+    11
+  ],
+  "report_renderer": "ReportLab + Poppler",
+  "oral_renderer": "Microsoft Word PDF export + Poppler",
+  "planned_seconds": 370,
+  "buffer_to_seven_minutes_seconds": 50,
+  "script_characters": 1604,
+  "api_requests": 0,
+  "hyperlinks": 11,
+  "screenshots_uploaded": false,
+  "files": {
+    "CreditGuard_7分鐘內中文口述稿_20261219.docx": "4458cb19ec57973a9535917edb952951d1f723637fec5e14c07058a50a8fd97e",
+    "CreditGuard_7分鐘內中文口述稿_20261219.md": "d001c85c724fc7cd2e3c8d671a1c675fca765e974e6ad11e59a718dfb57ceb89",
+    "CreditGuard_7分鐘內中文口述稿_20261219.pdf": "f63104d4c26ea5685e941fecbcfcb9a1055988168f41d0224882367abaa98f0a",
+    "CreditGuard_期末報告_圖表精簡版_20261219.pdf": "0150bedbc134456052de00352e8bbad053fee7b5c9e706223984b6149d8f25f4",
+    "逐頁與參考資料來源_20261219.md": "9927733235562cbeec5b74ceb6be99b3af9728b4f589b43979a1e554bab51abf"
+  }
+}
