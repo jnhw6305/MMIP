@@ -19,7 +19,7 @@ jobs:
       - name: Run Agent and HTTP tests without Gemini
         run: >-
           docker run --rm --memory=512m
-          -v "$PWD/FINAL_PROJECT/tests:/app/tests:ro"
+          -v "$PWD/FINAL_PROJECT:/app:ro"
           creditguard:check
           python -m unittest discover -s tests -p 'test_live*.py' -v
       - name: Check actual saved models under 512 MB without API
