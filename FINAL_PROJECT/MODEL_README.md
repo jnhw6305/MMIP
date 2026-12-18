@@ -8,7 +8,7 @@
 |真正輸入資料與對話|`python serve_agent.py`，瀏覽器連到服務網址|Python3.12、鎖定ML套件、HGB／RF權重、Gemini金鑰|
 |查看歷史工具軌跡|`demo/replay.html`|瀏覽器，不是即時Agent|
 
-正式公開網址須部署能執行後端的服務；GitHub只保存原始碼，不會自動執行Python。使用者已要求先檢查介面，故目前只提供預覽，不宣稱已有公開即時Agent網址。部署與錄影操作見[DEPLOYMENT.md](DEPLOYMENT.md)。
+公開服務：https://creditguard-agent.onrender.com 。訪客不需安裝程式或提供自己的Gemini金鑰；Python模型與Gemini請求由Render後端處理。GitHub保存原始碼與研究證據，並非此即時後端的執行主機。使用者已確認介面並授權公開部署。部署與錄影操作見[DEPLOYMENT.md](DEPLOYMENT.md)。
 
 ## 模型使用與來源
 
@@ -38,7 +38,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-react-lock.txt
 ```
 
-原正式環境：CPython3.12.10、numpy2.5.4、pandas3.0.6、scipy1.18.1、scikit-learn1.9.1、joblib1.6.0、threadpoolctl3.7.0。權重使用joblib，應搭配相同scikit-learn版本，只載入本專案自行訓練且雜湊吻合的檔案。Windows本機驗證與其他OS／Docker建置驗證分開記錄，不冒稱已在未測主機成功。
+原正式環境：CPython3.12.10、numpy2.5.4、pandas3.0.6、scipy1.18.1、scikit-learn1.9.1、joblib1.6.0、threadpoolctl3.7.0。權重使用joblib，應搭配相同scikit-learn版本，只載入本專案自行訓練且雜湊吻合的檔案。另已通過Linux Docker建置、15項離線測試及512MB限制下的真實模型預測核對；GitHub Actions run 50264880235。此部署檢查不等於重新進行原75案LLM比較。
 
 ## 新客戶分析
 

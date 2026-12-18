@@ -36,8 +36,8 @@ class ProviderError(RuntimeError):
     def __init__(self,status,message):self.status=status;super().__init__(message)
 
 class LiveGemini:
-    def __init__(self,key,model='gemini-3.1-flash-lite'):
-        self.key=key;self.model=model;self.last_request=0
+    def __init__(self,key,model='gemini-3.1-flash-lite',timeout=45):
+        self.key=key;self.model=model;self.last_request=0;self.timeout=timeout
     def complete(self,system,state):
         wait=max(0,4.6-(time.perf_counter()-self.last_request))
         if wait:time.sleep(wait)
@@ -47,12 +47,15 @@ class LiveGemini:
         req=urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{self.model}:generateContent',data=json.dumps(body).encode(),
               headers={'x-goog-api-key':self.key,'Content-Type':'application/json'})
         try:
-            with urllib.request.urlopen(req,timeout=45) as response:result=json.load(response)
+            with urllib.request.urlopen(req,timeout=self.timeout) as response:result=json.load(response)
         except urllib.error.HTTPError as exc:
             # Provider body is deliberately not echoed; it can contain credentials.
             if exc.code==429:raise ProviderError(429,'Gemini額度或速率限制（HTTP429）。本輪已停止，沒有改用歷史答案。') from None
             raise ProviderError(exc.code,f'Gemini服務回傳HTTP{exc.code}；請檢查模型、金鑰或權限。') from None
-        except (urllib.error.URLError,TimeoutError):raise ProviderError(503,'Gemini連線失敗或逾時；本輪已停止，沒有產生替代答案。') from None
+        except TimeoutError:raise ProviderError(504,f'Gemini回應逾時（{self.timeout}秒）；本輪已停止，沒有產生替代答案。') from None
+        except urllib.error.URLError as exc:
+            if isinstance(exc.reason,TimeoutError):raise ProviderError(504,f'Gemini回應逾時（{self.timeout}秒）；本輪已停止，沒有產生替代答案。') from None
+            raise ProviderError(503,'Gemini連線失敗；本輪已停止，沒有產生替代答案。') from None
         content=''.join(p.get('text','') for p in result.get('candidates',[{}])[0].get('content',{}).get('parts',[]) if not p.get('thought'))
         return content,result.get('usageMetadata',{}),result.get('modelVersion',self.model)
 

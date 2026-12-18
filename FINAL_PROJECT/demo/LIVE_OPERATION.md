@@ -2,9 +2,9 @@
 
 ## 開啟
 
-在FINAL_PROJECT內，以已安裝requirements-react-lock.txt的Python3.12執行 `python serve_agent.py`，開啟 http://127.0.0.1:8765/ 。右側可輸入自己的Gemini金鑰；伺服器已有環境變數GEMINI_API_KEY時可留空。直接用file://打開index.html不會啟動Python，頁面會提示，不會使用歷史答案替代。
+直接開啟 https://creditguard-agent.onrender.com/ 。公開版由伺服器配置Gemini金鑰，訪客不用填右側的金鑰或服務密碼；其他電腦也不需安裝Python。Free主機閒置15分鐘可能休眠，第一次開啟需約一分鐘。
 
-目前是本機審閱版，尚未正式部署到對外網址。使用者要求先確認內容後再部署。正式目標是其他電腦只需網址，不用安裝Python；GitHub與Docker使用方式是可重現／可攜方案，不等同已有公開服務。
+若要自行架設，在FINAL_PROJECT內，以已安裝requirements-react-lock.txt的Python3.12執行 `python serve_agent.py`，開啟 http://127.0.0.1:8765/ 。右側可輸入自己的Gemini金鑰；伺服器已有環境變數GEMINI_API_KEY時可留空。直接用file://打開index.html不會啟動Python，頁面會提示，不會使用歷史答案替代。
 
 ## 可以親自操作的功能
 

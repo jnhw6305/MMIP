@@ -1,5 +1,7 @@
 # 即時Agent與跨主機部署
 
+已建立的公開服務：https://creditguard-agent.onrender.com 。訪客不需安裝Python、金鑰或密碼；Render後端獨立於本機執行。服務設定與免費主機限制見[RENDER_DEPLOYMENT.md](RENDER_DEPLOYMENT.md)，驗證收據在`outputs/public_deployment_20261218/`。下列本機、Docker與區網步驟供自行重現或另行部署。
+
 互動應用版提供23欄客戶表單／JSON上傳、自由提問、多題與多輪追問。Gemini實際選工具，服務執行保存的HGB／RF及敏感性計算，回覆附有效證據。數值卡片由工具JSON路徑取值，資料更新會使相關快取失效。此應用介面不是原75案的固定版本，不能沿用原97.3%作為互動版正確率。
 
 ## 本機啟動
@@ -14,7 +16,7 @@ py -3.12 -m venv .venv
 
 開啟 http://127.0.0.1:8765/ 。可在右側輸入自己的Gemini API金鑰；若已設定伺服器環境變數GEMINI_API_KEY，可留空。介面本身不會把金鑰寫入程式、記錄或瀏覽器儲存空間。沒有金鑰、遇到429或逾時時會明確顯示錯誤，不改用歷史答案。
 
-若只有一般python命令，確認它是已安裝鎖定依賴的Python3.12後，使用 `python serve_agent.py`。macOS／Linux可用 `python3.12 -m venv .venv` 及 `.venv/bin/python`；目前實際驗證的作業系統是Windows，其他OS或Docker執行狀態另記於驗證收據，不冒稱已驗證。
+若只有一般python命令，確認它是已安裝鎖定依賴的Python3.12後，使用 `python serve_agent.py`。macOS／Linux可用 `python3.12 -m venv .venv` 及 `.venv/bin/python`；已驗證Windows本機與Linux Docker容器建置、15項離線測試及512MB限制下的真實模型推論；macOS尚未實測。
 
 ## 在其他主機部署Docker
 
@@ -29,7 +31,7 @@ docker compose up --build -d
 4. 使用者開啟 `http://目的主機IP:8765/`，在右側輸入服務存取密碼，再載入範例、輸入客戶資料或提問。若伺服器已配置Gemini金鑰，不需要每位使用者另輸入金鑰。
 5. 對外網際網路使用時，以目的主機的HTTPS反向代理連接服務，限制允許的使用者與網路；8765是應用程式連接埠，不會自動取得網域或公開網址。GitHub保存程式，不會替你執行Python後端。
 
-Dockerfile只複製應用、模型、必要資料與介面，沒有C盤、Codex路徑或本機使用者名稱。服務以非root帳號執行，綁定0.0.0.0時必須配置CREDITGUARD_ACCESS_TOKEN；金鑰與對話僅存在該服務進程記憶體，重啟後需重建對話。
+Dockerfile只複製應用、模型、必要資料與介面，沒有C盤、Codex路徑或本機使用者名稱。服務以非root帳號執行，綁定0.0.0.0時預設必須配置CREDITGUARD_ACCESS_TOKEN；明確允許無訪客密碼的公開展示則設定CREDITGUARD_PUBLIC_DEMO=1並清空存取密碼，見Render設定。對話存在該服務進程記憶體，重啟後需重建；雲端金鑰在Render環境變數管理，不隨對話下載或寫入倉庫。
 
 ## 同區網直接連線
 

@@ -67,7 +67,7 @@ class Application:
         def worker():
             def emit(event):
                 with self.lock:job['events'].append(copy.deepcopy(event))
-            client=LiveGemini(key,self.model)
+            client=LiveGemini(key,self.model,timeout=90 if self.public_demo else 45)
             app=self
             class MeteredClient:
                 def complete(self,system,state):
@@ -123,13 +123,16 @@ def handler(app):
                 return self.reply(404,{'error':'不存在的API路徑。'})
             return super().do_GET()
         def do_POST(self):
-            if not self.origin_ok():return self.reply(403,{'error':'不接受其他網站發起的請求。'})
-            if not self.authorized():return self.reply(401,{'error':'請輸入正確的服務存取密碼。'})
-            if 'application/json' not in self.headers.get('Content-Type',''):return self.reply(415,{'error':'請使用JSON內容。'})
             try:
                 length=int(self.headers.get('Content-Length','0'))
                 if not 0<length<=100000:raise ValueError('請求大小不符限制。')
-                body=json.loads(self.rfile.read(length),parse_constant=lambda s:(_ for _ in ()).throw(ValueError('不能包含NaN或Infinity')))
+                # Consume the bounded body before closing a rejected connection;
+                # otherwise Windows may reset TCP before the client reads the error.
+                raw=self.rfile.read(length)
+                if not self.origin_ok():return self.reply(403,{'error':'不接受其他網站發起的請求。'})
+                if not self.authorized():return self.reply(401,{'error':'請輸入正確的服務存取密碼。'})
+                if 'application/json' not in self.headers.get('Content-Type',''):return self.reply(415,{'error':'請使用JSON內容。'})
+                body=json.loads(raw,parse_constant=lambda s:(_ for _ in ()).throw(ValueError('不能包含NaN或Infinity')))
                 if not isinstance(body,dict):raise ValueError('請求必須是JSON物件。')
                 if self.path=='/api/chat':return self.reply(202,app.start(body))
                 if self.path=='/api/cancel':

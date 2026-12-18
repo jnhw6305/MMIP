@@ -1,6 +1,8 @@
 # CreditGuard-Agent 期末成果
 
-**即時互動預覽：** 執行 `python serve_agent.py` 後開啟 http://127.0.0.1:8765/ ，可手動輸入／上傳客戶資料、自由提問、多輪追問並查看真實工具證據。需要Python3.12、鎖定ML套件及Gemini金鑰，見 [模型使用說明](MODEL_README.md)、[跨主機部署](DEPLOYMENT.md)及[本人操作與錄影](demo/LIVE_OPERATION.md)。`demo/replay.html`才是歷史重播頁。使用者要求先檢查介面，目前尚未正式部署；新互動版未納入原75案統計。
+**公開互動網頁：** [開啟CreditGuard Agent](https://creditguard-agent.onrender.com)。訪客可直接輸入／上傳客戶資料、載入隨機合成範例、自由提問、多輪追問並查看真實工具證據，不需安裝Python或填入自己的Gemini金鑰。Render伺服器執行保存的Python模型並呼叫Gemini；Free主機閒置後可能需約一分鐘啟動。新互動版未納入原75案統計；實際部署與功能驗證收據見`outputs/public_deployment_20261218/`。
+
+**自行重現／架設：** 在已安裝鎖定依賴的Python3.12環境執行 `python serve_agent.py`，開啟 http://127.0.0.1:8765/ 。見 [模型使用說明](MODEL_README.md)、[跨主機部署](DEPLOYMENT.md)、[Render設定](RENDER_DEPLOYMENT.md)及[本人操作與錄影](demo/LIVE_OPERATION.md)。`demo/replay.html`另為歷史重播頁。
 
 **設計遞進摘要：** [EXPERIMENT_EVOLUTION.md](EXPERIMENT_EVOLUTION.md)依序記錄期中預測器、HGB與特徵工程、公開ReAct基準、75案主結果、逐題／多輪／編譯修正，以及已停止的快取延伸。成功、失敗、成本及版本界線都保留。
 
