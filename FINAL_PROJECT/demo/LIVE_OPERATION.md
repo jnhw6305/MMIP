@@ -1,5 +1,8 @@
 # 即時Agent操作與本人錄影
 
+> 現行公開服務不使用Gemini或其他語言模型，訪客不用填金鑰。操作與限制見 [無API版說明](../LOCAL_RULES_README.md)。以下舊版Gemini設定只保留作歷史紀錄。
+
+
 ## 開啟
 
 直接開啟 https://creditguard-agent.onrender.com/ 。公開版由伺服器配置Gemini金鑰，訪客不用填右側的金鑰或服務密碼；其他電腦也不需安裝Python。Free主機閒置15分鐘可能休眠，第一次開啟需約一分鐘。

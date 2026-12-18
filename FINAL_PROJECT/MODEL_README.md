@@ -1,5 +1,8 @@
 # 模型、Agent與跨主機重現
 
+> 現行網頁為無API的條件規劃與模板回答版本，不需Gemini金鑰。請先閱讀 [LOCAL_RULES_README.md](LOCAL_RULES_README.md)。下方Gemini互動版的設定與驗證為歷史紀錄；原75案統計不套用現行版。
+
+
 ## 三種使用方式
 
 |目的|開啟方式|需要什麼|

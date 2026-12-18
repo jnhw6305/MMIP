@@ -4,7 +4,7 @@
 
 ## 期末專案：CreditGuard 自主信用分析 Agent
 
-**[直接開啟 CreditGuard 公開互動網頁](https://creditguard-agent.onrender.com)**：可輸入客戶、產生隨機範例、上傳JSON、自由提問與多輪追問。訪客不用安裝Python或提供Gemini金鑰；模型與Agent由Render執行。Free主機閒置後可能需約一分鐘啟動，訪客共用伺服器Gemini專案額度。
+**[直接開啟 CreditGuard 公開互動網頁](https://creditguard-agent.onrender.com)**：現行無API版支援新客戶、隨機範例、JSON、信用分析問答與追問，使用真實HGB／RF、觀察驅動的條件規劃及多樣化模板，不呼叫Gemini或其他語言模型。詳見[無API版說明](FINAL_PROJECT/LOCAL_RULES_README.md)。Free主機閒置後可能需約一分鐘啟動。
 
 - [專案總覽與實驗結果](FINAL_PROJECT/README.md)、[模型與執行說明](FINAL_PROJECT/MODEL_README.md)
 - [系統遞進與失敗紀錄](FINAL_PROJECT/EXPERIMENT_EVOLUTION.md)、[原75案原始實測](FINAL_PROJECT/outputs/react_expanded_20261215)

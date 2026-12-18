@@ -1,5 +1,8 @@
 # 發布與整理狀態
 
+> 現行網頁為無API的條件規劃與模板回答版本，不需Gemini金鑰。請先閱讀 [LOCAL_RULES_README.md](LOCAL_RULES_README.md)。下方Gemini互動版的設定與驗證為歷史紀錄；原75案統計不套用現行版。
+
+
 2026-12-18：使用者確認介面後，已完成Render公開部署與真實對話驗證。正式網址：https://creditguard-agent.onrender.com 。訪客不需安裝Python或填入自己的金鑰／密碼；Render執行Python模型，Gemini金鑰由使用者在Render秘密環境變數設定，其值未被讀回或加入倉庫。
 
 本機預覽另可使用 http://127.0.0.1:8765/ ，與正式服務分開。公開服務不依賴本機保持開機；Free主機閒置後會休眠並清除記憶體對話，首次開啟可能需約一分鐘。

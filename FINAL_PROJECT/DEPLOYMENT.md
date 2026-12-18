@@ -1,5 +1,8 @@
 # 即時Agent與跨主機部署
 
+> 現行網頁為無API的條件規劃與模板回答版本，不需Gemini金鑰。請先閱讀 [LOCAL_RULES_README.md](LOCAL_RULES_README.md)。下方Gemini互動版的設定與驗證為歷史紀錄；原75案統計不套用現行版。
+
+
 已建立的公開服務：https://creditguard-agent.onrender.com 。訪客不需安裝Python、金鑰或密碼；Render後端獨立於本機執行。服務設定與免費主機限制見[RENDER_DEPLOYMENT.md](RENDER_DEPLOYMENT.md)，驗證收據在`outputs/public_deployment_20261218/`。下列本機、Docker與區網步驟供自行重現或另行部署。
 
 互動應用版提供23欄客戶表單／JSON上傳、自由提問、多題與多輪追問。Gemini實際選工具，服務執行保存的HGB／RF及敏感性計算，回覆附有效證據。數值卡片由工具JSON路徑取值，資料更新會使相關快取失效。此應用介面不是原75案的固定版本，不能沿用原97.3%作為互動版正確率。

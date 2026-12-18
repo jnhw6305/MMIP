@@ -4,7 +4,7 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
 COPY requirements-react-lock.txt ./
 RUN python -m pip install --no-cache-dir --only-binary=:all: -r requirements-react-lock.txt
-COPY autonomous_agent.py react_credit.py train_improved.py evidence_cache_v4.py live_agent.py serve_agent.py ./
+COPY autonomous_agent.py react_credit.py train_improved.py evidence_cache_v4.py live_agent.py local_rule_agent.py serve_agent.py ./
 COPY uci_credit_full.csv ./
 COPY outputs/real_data/ outputs/real_data/
 COPY demo/ demo/

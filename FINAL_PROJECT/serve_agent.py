@@ -18,6 +18,8 @@ ROOT=Path(__file__).resolve().parent
 class Application:
     def __init__(self,box,engine,model,key='',access_token='',public_demo=False,daily_limit=0):
         self.box=box;self.engine=engine;self.model=model;self.key=key;self.access_token=access_token
+        self.local_mode=getattr(engine,'mode',None)=='local_rules'
+        if self.local_mode:self.key=''
         self.public_demo=public_demo;self.daily_limit=daily_limit;self.quota_day='';self.daily_requests=0
         self.sessions={};self.jobs={};self.lock=threading.Lock();self.execution=threading.Lock()
     def reserve_request(self):
@@ -54,7 +56,8 @@ class Application:
             session=self.sessions[sid]
             if session['busy']:raise ValueError('此對話已有分析執行中，請等待或停止上一輪。')
             key=body.get('api_key') or session['key'] or self.key
-            if not isinstance(key,str) or not key.strip():raise ValueError('尚未設定Gemini金鑰。請在連線設定填入，或由伺服器設定GEMINI_API_KEY；不會改用重播結果。')
+            if self.local_mode:key=''
+            elif not isinstance(key,str) or not key.strip():raise ValueError('尚未設定Gemini金鑰。請在連線設定填入，或由伺服器設定GEMINI_API_KEY；不會改用重播結果。')
             case={'case_id':'INTERACTIVE_CUSTOMER','record':copy.deepcopy(record)}
             for k in ['customer_note','external_document','tool_extra']:
                 value=body.get(k,'')
@@ -67,15 +70,19 @@ class Application:
         def worker():
             def emit(event):
                 with self.lock:job['events'].append(copy.deepcopy(event))
-            client=LiveGemini(key,self.model,timeout=90 if self.public_demo else 45)
             app=self
             class MeteredClient:
                 def complete(self,system,state):
                     app.reserve_request()
-                    return client.complete(system,state)
-            try:job['result']=self.engine.run(session['state'],case,text,MeteredClient(),emit,job['cancel'],max_requests=requested_budget)
+                    return app_client.complete(system,state)
+            try:
+                if self.local_mode:client=None
+                else:
+                    app_client=LiveGemini(key,self.model,timeout=90 if self.public_demo else 45);client=MeteredClient()
+                job['result']=self.engine.run(session['state'],case,text,client,emit,job['cancel'],max_requests=requested_budget)
             except Exception as exc:
-                message=(type(exc).__name__+': '+str(exc)).replace(key,'[REDACTED]')[:400]
+                message=(type(exc).__name__+': '+str(exc))[:400]
+                if key:message=message.replace(key,'[REDACTED]')
                 job['result']={'answer':None,'error':{'code':'internal','message':message}}
                 emit({'type':'done','completed':False,'error':{'code':'internal','message':message},'usage':{}})
             finally:
@@ -104,10 +111,11 @@ def handler(app):
             return not origin or urlparse(origin).netloc==self.headers.get('Host')
         def do_GET(self):
             parsed=urlparse(self.path);path=parsed.path
-            if path=='/api/health':return self.reply(200,{'ok':True,'models_loaded':True,'application_version':'interactive_v1'})
+            if path=='/api/health':return self.reply(200,{'ok':True,'models_loaded':True,'application_version':'local_rules_v1' if app.local_mode else 'interactive_v1'})
             if path=='/api/status':return self.reply(200,{'service':'live_agent','model':app.model,'server_key_configured':bool(app.key),
-                'requires_access_token':bool(app.access_token),'public_demo':app.public_demo,'model_loaded':True,'application_version':'interactive_v1',
-                'benchmark_scope':'互動應用版，未納入原75案統計；即時問題由Gemini選工具，不讀重播答案。'})
+                'requires_access_token':bool(app.access_token),'public_demo':app.public_demo,'model_loaded':True,'application_version':'local_rules_v1' if app.local_mode else 'interactive_v1',
+                'mode':'local_rules' if app.local_mode else 'live_gemini','requires_api_key':not app.local_mode,
+                'benchmark_scope':'無LLM的條件規劃與模板回答版本，未納入原75案Gemini比較統計。' if app.local_mode else '互動應用版，未納入原75案統計；即時問題由Gemini選工具，不讀重播答案。'})
             if path.startswith('/api/'):
                 if not self.authorized():return self.reply(401,{'error':'請輸入正確的服務存取密碼。'})
                 if path=='/api/example':return self.reply(200,json.loads((ROOT/'outputs/real_data/example_customer.json').read_text(encoding='utf-8')))
@@ -144,22 +152,21 @@ def handler(app):
     return Handler
 
 def create_application(model='gemini-3.1-flash-lite',key='',access_token='',public_demo=False,daily_limit=0):
-    from autonomous_agent import ToolBox,policy_from_observations
+    from autonomous_agent import ToolBox
     from react_credit import validate_evidence
+    from local_rule_agent import LocalRuleEngine
     box=ToolBox();fingerprint=''.join(hashlib.sha256((ROOT/'outputs/real_data'/n).read_bytes()).hexdigest() for n in ['creditguard_selected.joblib','RF_midterm.joblib'])
-    return Application(box,LiveEngine(box,fingerprint,validate_evidence,policy_from_observations),model,key,access_token,public_demo,daily_limit)
+    return Application(box,LocalRuleEngine(box,fingerprint,validate_evidence),'HGB + RF / rule planner','',access_token,public_demo,0)
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--host',default='127.0.0.1');p.add_argument('--port',type=int,default=int(os.environ.get('PORT','8765')))
-    p.add_argument('--model',default=os.environ.get('GEMINI_MODEL','gemini-3.1-flash-lite'));a=p.parse_args()
+    a=p.parse_args()
     access=os.environ.get('CREDITGUARD_ACCESS_TOKEN','')
     public_demo=os.environ.get('CREDITGUARD_PUBLIC_DEMO')=='1'
     if a.host not in ['127.0.0.1','localhost','::1'] and not access and not public_demo:p.error('遠端綁定需設定CREDITGUARD_ACCESS_TOKEN；明確公開展示則設定CREDITGUARD_PUBLIC_DEMO=1。')
-    daily_limit=int(os.environ.get('CREDITGUARD_DAILY_REQUEST_LIMIT','250' if public_demo else '0'))
-    if daily_limit<0:p.error('CREDITGUARD_DAILY_REQUEST_LIMIT不能小於0。')
-    app=create_application(a.model,os.environ.get('GEMINI_API_KEY',''),access,public_demo,daily_limit)
+    app=create_application(access_token=access,public_demo=public_demo)
     server=ThreadingHTTPServer((a.host,a.port),handler(app))
-    print(f'CreditGuard LIVE interface: http://{a.host}:{a.port}/ | model loaded | key configured={bool(app.key)} | access protection={bool(access)}',flush=True)
+    print(f'CreditGuard LOCAL RULES: http://{a.host}:{a.port}/ | HGB/RF loaded | external AI calls disabled | access protection={bool(access)}',flush=True)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:server.server_close();app.key='';app.sessions.clear()

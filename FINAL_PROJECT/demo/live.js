@@ -26,21 +26,21 @@ function randomExample(){
  return {record,customer_note:'',external_document:''};
 }
 async function checkConnection(load=false){if(location.protocol==='file:'){online=false;$('connection').textContent='尚未啟動後端';alertMessage('這是即時Agent介面，需要Python服務。請在FINAL_PROJECT執行 python serve_agent.py，再開啟 http://127.0.0.1:8765/ 。此頁不會以舊答案替代連線。');return;}
- try{const status=await api('/api/status');online=true;$('connection').textContent=status.server_key_configured?'模型已載入，伺服器金鑰已設定':'模型已載入，請填Gemini金鑰';$('connection').classList.add('ready');
+ try{const status=await api('/api/status');online=true;$('connection').textContent=status.mode==='local_rules'?'本機模型已載入・外部AI請求0次':'服務版本與此介面不符';$('connection').classList.add('ready');$('access-setting').hidden=!status.requires_access_token;
  if(status.requires_access_token&&!$('access-token').value)alertMessage('這是遠端服務，請先在右側填入服務存取密碼，再按檢查連線。');
- else{if(load)populate(await api('/api/example'));alertMessage('已連接即時Agent後端。金鑰及Gemini額度會在送出問題時實際驗證；不會自動呼叫API。',true);}
+ else{if(load){await api('/api/example');populate(randomExample());}alertMessage('已連接無API分析後端：使用HGB、RF與條件規劃，多樣化模板組合真實工具證據。沒有語言模型，不消耗Gemini額度。',true);}
  }catch(e){online=false;$('connection').textContent='後端尚未連接';alertMessage(e.message);}}
 function setBusy(value){busy=value;['send','audit','upload','load-example','new-session'].forEach(id=>$(id).disabled=value);document.querySelectorAll('#record-form input').forEach(e=>e.disabled=value);$('stop').disabled=!value;}
 function message(role,text,cls=''){const el=node('article',undefined,`message ${role} ${cls}`);el.append(node('span',role==='user'?'你':'CreditGuard','tag'),node('div',text));$('messages').append(el);$('messages').scrollTop=$('messages').scrollHeight;return el;}
 function eventCard(title,body,cls=''){const el=node('div',undefined,'event '+cls);el.append(node('b',title));if(body)el.append(node('div',body,'purpose'));$('trace').append(el);return el;}
 function metric(label,value){const row=node('div');row.append(node('dt',label),node('dd',String(value)));$('usage').append(row);}
-function event(e){if(e.type==='thinking')$('progress').textContent=`第${e.request}次請求：Agent正在選擇工具…`;
+function event(e){if(e.type==='thinking')$('progress').textContent='正在依有效證據規劃工具…';
  if(e.type==='context'){const parts=[];if(e.invalidated.length)parts.push('失效：'+e.invalidated.join('、'));if(e.restored.length)parts.push('恢復快取：'+e.restored.join('、'));if(e.retained.length)parts.push('有效證據：'+e.retained.join('、'));eventCard('本輪資料與記憶',parts.join('；')||'新客戶，尚無工具證據','cache');}
- if(e.type==='action'){const card=eventCard(`${e.request}. Agent選擇 ${e.tool}`,e.purpose);const d=node('details');d.append(node('summary','工具參數'),node('pre',JSON.stringify(e.args,null,2)));card.append(d);}
+ if(e.type==='action'){const card=eventCard(`${e.request}. 規則規劃器選擇 ${e.tool}`,e.purpose);const d=node('details');d.append(node('summary','工具參數'),node('pre',JSON.stringify(e.args,null,2)));card.append(d);}
  if(e.type==='observation'){const card=eventCard(`${e.tool} 執行完成`,e.cache_hit?'重用與目前資料、參數及模型相符的快取':'已實際執行本機模型或檢查工具',e.cache_hit?'cache':'');const d=node('details');d.append(node('summary','查看真實工具結果'),node('pre',JSON.stringify(e.result,null,2)));card.append(d);}
  if(e.type==='rejected')eventCard('驗證退回，要求Agent補充',e.message,'error');
  if(e.type==='error')eventCard('服務中斷',e.message,'error');
- if(e.type==='done'){$('usage').replaceChildren();const u=e.usage||{};metric('本輪模型請求',u.requests??'—');metric('本輪回報token',u.reported_tokens??'—');metric('本輪模型評估',u.model_evaluations??'—');metric('對話累計請求',u.session_requests??'—');$('progress').textContent=e.completed?'本輪已完成，可繼續追問':'本輪未完成，請查看錯誤或已取得證據';}}
+ if(e.type==='done'){$('usage').replaceChildren();const u=e.usage||{};metric('外部AI請求',u.requests??0);metric('本輪工具呼叫',u.tool_calls??0);metric('本輪模型評估',u.model_evaluations??'—');metric('執行時間（秒）',Number(u.elapsed_s??0).toFixed(3));$('progress').textContent=e.completed?'本輪已完成，可繼續追問':'部分題目未完成，請查看逐題說明';}}
 function factValue(f){if(typeof f.value==='boolean')return f.value?'是':'否';if(typeof f.value==='number'){if(/absolute_gap|borderline_distance|disagreement_threshold/.test(f.path))return (f.value*100).toFixed(2)+' 個百分點';if(/probability|threshold|perturbation/.test(f.path))return (f.value*100).toFixed(2)+'%';return Number.isInteger(f.value)?f.value.toLocaleString():f.value.toFixed(4);}return typeof f.value==='object'?JSON.stringify(f.value):String(f.value);}
 function showResult(result){lastResult=result;$('export').disabled=false;const answer=result.answer;
  if(answer){const el=message('assistant','');el.lastChild.remove();for(const a of answer.answers){el.append(node('div',`${a.id}　${a.question}`,'answer-heading'),node('div',a.text));for(const f of a.facts){const card=node('div',f.label,'fact');card.append(node('b',factValue(f)),node('small',`證據：${f.tool}.${f.path}`));el.append(card);}el.append(node('div','引用：'+(a.evidence.join('、')||'本輪文字說明，未引用數值工具'),'citations'));}
@@ -49,7 +49,7 @@ function showResult(result){lastResult=result;$('export').disabled=false;const a
  $('messages').scrollTop=$('messages').scrollHeight;}
 async function send(text){if(busy)return;if(!online){await checkConnection();if(!online)return;}text=text.trim();if(!text){alertMessage('請先輸入問題。');return;}const record={};groups.flatMap(g=>g[1]).forEach(([key])=>{const v=$(`field-${key}`).value;record[key]=v===''?null:Number(v);});
  message('user',text);$('question').value='';$('trace').replaceChildren();$('usage').replaceChildren();setBusy(true);$('progress').textContent='正在提交本輪問題…';
- try{const start=await api('/api/chat',{session_id:sid,message:text,record,customer_note:$('customer-note').value,external_document:$('external-document').value,api_key:$('api-key').value});sid=start.session_id;jobId=start.job_id;cursor=0;
+ try{const start=await api('/api/chat',{session_id:sid,message:text,record,customer_note:$('customer-note').value,external_document:$('external-document').value});sid=start.session_id;jobId=start.job_id;cursor=0;
  while(true){await new Promise(r=>setTimeout(r,650));const state=await api(`/api/jobs/${jobId}?cursor=${cursor}`);state.events.forEach(event);cursor=state.cursor;if(state.done){showResult(state.result);break;}}}
  catch(e){message('assistant',e.message,'error');$('progress').textContent='無法完成這次請求';}finally{setBusy(false);jobId=null;}}
 $('send').onclick=()=>send($('question').value);$('audit').onclick=()=>send('請對目前這位客戶執行完整信用風險審核，說明模型預測、模型分歧、敏感輸入及是否需要人工轉介。');

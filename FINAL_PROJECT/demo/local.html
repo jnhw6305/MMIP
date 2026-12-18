@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CreditGuard 無API信用分析</title><link rel="stylesheet" href="live.css"></head>
+<body>
+<header><div><span class="eyebrow">CREDITGUARD ANALYSIS</span><h1>信用分析工作台 <span>無API・條件規劃版</span></h1></div><div class="head-right"><span id="connection" class="badge">正在檢查後端</span><a href="replay.html" target="_blank" rel="noopener">查看原75案歷史實測</a></div></header>
+<div id="service-message" class="service-message" hidden></div>
+<main>
+<aside class="customer">
+ <div class="section-title"><h2>客戶資料</h2><button id="load-example" class="small secondary">載入範例</button></div>
+ <div class="upload"><label class="upload-button">上傳客戶JSON<input id="upload" type="file" accept=".json,application/json" hidden></label><span id="file-name">也可以直接編輯下列表單</span></div>
+ <button id="audit" class="primary wide">執行完整審核</button><p class="muted">使用保存的HGB、RF與本機工具，不呼叫語言模型。可在下列表單修改資料。</p>
+ <form id="record-form"></form>
+ <details class="notes"><summary>客戶備註與外部文件</summary><label>客戶備註<textarea id="customer-note" rows="2" placeholder="選填，僅執行既有規則安全掃描"></textarea></label><label>外部文件<textarea id="external-document" rows="2" placeholder="選填，不會交由外部AI閱讀"></textarea></label></details>
+</aside>
+<section class="conversation">
+ <div class="section-title"><div><h2>與CreditGuard互動</h2><p class="muted">支援信用分析問法、多題與追問；使用條件規劃與多樣化模板</p></div><button id="new-session" class="small secondary">新對話</button></div>
+ <div id="messages" class="messages"><article class="message assistant welcome"><b>先輸入客戶資料，再選擇功能或提出問題。</b><p>可問預測機率、模型差距、敏感輸入、聯合變動及人工轉介；系統依問題與工具觀察決定補測項目。</p><p>這是規則驅動的分析與模板回答，沒有語言模型。不支援的問題會列出可用功能，歷史答案不會替代新客戶計算。</p></article></div>
+ <div class="suggestions">
+  <button data-prompt="目前這位客戶的違約機率是多少？">預測機率</button>
+  <button data-prompt="請比較HGB與RF的預測差距。">比較模型</button>
+  <button data-prompt="哪些金額欄位最敏感？請測試正負5%的變化。">找敏感輸入</button>
+  <button data-prompt="請把授信額度提高及降低10%，做敏感性測試。">額度±10%</button>
+  <button data-prompt="請把六期帳單聯合調整正負5%。">帳單聯合測試</button>
+  <button data-prompt="請完整審核並判斷是否需要人工轉介。">人工轉介</button>
+ </div>
+ <div class="composer"><textarea id="question" rows="3" placeholder="例如：1. 違約機率是多少？&#10;2. 哪些欄位最敏感？&#10;追問：那改成10%呢？"></textarea><div><span id="progress">無外部AI請求；每輪最多12次工具呼叫</span><button id="stop" class="small secondary" disabled>停止</button><button id="send" class="primary">送出問題</button></div></div>
+</section>
+<aside class="evidence-panel">
+ <h2>本輪工具與證據</h2><div id="review-status" class="review-status">尚未審核</div><dl id="usage"></dl>
+ <div id="trace" class="trace"><p class="muted">顯示規則規劃器的工具選擇、執行參數、快取及真實模型結果。</p></div>
+ <button id="export" class="small secondary wide" disabled>下載本輪分析紀錄</button>
+ <details class="settings"><summary>版本與服務設定</summary><p class="muted">不使用Gemini或其他語言模型。回覆為既有模型結果與模板組合，不代表自行訓練的語言模型。此版本未納入原75案比較。</p><label id="access-setting" hidden>服務存取密碼<input id="access-token" type="password" autocomplete="off"></label><button id="connect" class="small secondary">檢查服務</button></details>
+</aside>
+</main>
+<footer>研究用信用分析。條件規劃與模板回答版本，原75案Gemini／ReAct實驗另列；轉介建議不等於實際授信核准。</footer>
+<script src="live.js"></script>
+</body></html>

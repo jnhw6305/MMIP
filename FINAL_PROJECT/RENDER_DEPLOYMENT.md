@@ -1,5 +1,8 @@
 # Render 公開部署
 
+> 現行網頁為無API的條件規劃與模板回答版本，不需Gemini金鑰。請先閱讀 [LOCAL_RULES_README.md](LOCAL_RULES_README.md)。下方Gemini互動版的設定與驗證為歷史紀錄；原75案統計不套用現行版。
+
+
 此部署保留已確認的即時介面、23欄手動／JSON輸入、隨機合成範例、多輪問題及實際Python模型工具。訪客不需安裝程式、Gemini金鑰或服務密碼。Gemini金鑰只設定在Render的秘密環境變數，不放進GitHub。
 
 公開網址：https://creditguard-agent.onrender.com 。服務ID：`srv-dcifju4s728c73813aq0`。實際狀態與功能驗證見`outputs/public_deployment_20261218/`。模型已通過Linux容器512MB限制下的預測核對，15項Agent／HTTP測試通過。首輪真實雲端互動遇到連線逾時，原始失敗紀錄保留；公開模式的單次Gemini等待上限已由45秒調為90秒，沒有自動重試429或改用歷史答案。

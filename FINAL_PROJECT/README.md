@@ -1,6 +1,6 @@
 # CreditGuard-Agent 期末成果
 
-**公開互動網頁：** [開啟CreditGuard Agent](https://creditguard-agent.onrender.com)。訪客可直接輸入／上傳客戶資料、載入隨機合成範例、自由提問、多輪追問並查看真實工具證據，不需安裝Python或填入自己的Gemini金鑰。Render伺服器執行保存的Python模型並呼叫Gemini；Free主機閒置後可能需約一分鐘啟動。新互動版未納入原75案統計；實際部署與功能驗證收據見`outputs/public_deployment_20261218/`。
+**公開互動網頁（現行無API版）：** [開啟CreditGuard](https://creditguard-agent.onrender.com)。可輸入／上傳客戶資料、載入隨機範例、提出支援的信用分析問題、多題與追問。Render只執行HGB／RF、分析工具、條件規劃與多樣化回答模板，不呼叫Gemini或其他語言模型，也不需要AI金鑰。詳見[無API版說明](LOCAL_RULES_README.md)及`outputs/local_rules_20261218/`。Free主機仍可能休眠；本版不是原75案的LLM Agent，不沿用97.3%統計。早期Gemini公開版紀錄保留於`outputs/public_deployment_20261218/`。
 
 **自行重現／架設：** 在已安裝鎖定依賴的Python3.12環境執行 `python serve_agent.py`，開啟 http://127.0.0.1:8765/ 。見 [模型使用說明](MODEL_README.md)、[跨主機部署](DEPLOYMENT.md)、[Render設定](RENDER_DEPLOYMENT.md)及[本人操作與錄影](demo/LIVE_OPERATION.md)。`demo/replay.html`另為歷史重播頁。
 

@@ -32,3 +32,9 @@ jobs:
           result=app.box.execute('compare',{}, {'record':record});
           assert abs(result['hgb_probability']-0.09070975064809648)<1e-8;
           print(result)"
+      - name: Verify no-LLM application and actual model tools
+        run: >-
+          docker run --rm --memory=512m
+          -v "$PWD/FINAL_PROJECT:/app:ro"
+          creditguard:check
+          python -m unittest discover -s tests -p 'test_local_rules.py' -v
