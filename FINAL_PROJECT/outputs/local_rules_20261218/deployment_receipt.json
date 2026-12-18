@@ -1,0 +1,21 @@
+{
+  "url": "https://creditguard-agent.onrender.com",
+  "application_version": "local_rules_v1",
+  "planner": "observation_driven_rules",
+  "language_model_used": false,
+  "external_ai_requests": 0,
+  "key_required": false,
+  "gemini_key_cleared_in_render": true,
+  "live_deploy_id": "dep-dcig6j7lot8c73ambl3g",
+  "live_source_commit": "b10a63683fe0e72fd3fd84a622b874407799382c",
+  "render_status": "live",
+  "ci_run": 50270968518,
+  "ci_conclusion": "success",
+  "legacy_regression_tests": 15,
+  "new_actual_model_tests": 8,
+  "local_browser_turns": 8,
+  "public_browser_turns": 8,
+  "probability_template_variants_verified": 4,
+  "all_original_75_scores_unchanged": true,
+  "benchmark_scope": "Application functional checks only; original75 LLM results do not apply to this rule planner."
+}

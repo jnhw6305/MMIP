@@ -1,0 +1,958 @@
+{
+  "url": "https://creditguard-agent.onrender.com",
+  "status": {
+    "service": "live_agent",
+    "model": "HGB + RF / rule planner",
+    "server_key_configured": false,
+    "requires_access_token": false,
+    "public_demo": true,
+    "model_loaded": true,
+    "application_version": "local_rules_v1",
+    "mode": "local_rules",
+    "requires_api_key": false,
+    "benchmark_scope": "無LLM的條件規劃與模板回答版本，未納入原75案Gemini比較統計。"
+  },
+  "questions_tested": 8,
+  "three_question_completion": true,
+  "distinct_probability_templates": 4,
+  "custom_sensitivity_followup": true,
+  "input_edit_invalidates_cache": true,
+  "outbound_browser_origins": [],
+  "gemini_requests": 0,
+  "browser_errors": [],
+  "outcomes": [
+    {
+      "question": "1. 違約機率是多少？\n2. 比較HGB與RF的差距。\n3. 哪個欄位最敏感？",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "違約機率是多少？",
+              "text": "依目前模型計算，違約機率9.07%，分類門檻33.00%，屬模型判定的較低風險類別。這不是實際違約保證；本題回答也不等於完整審核。",
+              "evidence": [
+                "predict"
+              ],
+              "facts": [
+                {
+                  "tool": "predict",
+                  "path": "probability",
+                  "label": "HGB違約機率",
+                  "value": 0.09070975064809648,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                },
+                {
+                  "tool": "predict",
+                  "path": "threshold",
+                  "label": "分類門檻",
+                  "value": 0.33,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                }
+              ],
+              "intents": [
+                "probability"
+              ],
+              "scope_supported": true,
+              "completed": true
+            },
+            {
+              "id": "Q2",
+              "question": "比較HGB與RF的差距。",
+              "text": "兩個模型的比較如下：HGB為9.07%，RF為21.33%，絕對差距12.26個百分點，未超過20個百分點的研究分歧門檻。",
+              "evidence": [
+                "compare"
+              ],
+              "facts": [
+                {
+                  "tool": "compare",
+                  "path": "hgb_probability",
+                  "label": "HGB機率",
+                  "value": 0.09070975064809648,
+                  "evidence_key": "597038264f22987db989be8ee5732a5bf0628a6f2bc9681d1a7b38fb148b9deb"
+                },
+                {
+                  "tool": "compare",
+                  "path": "rf_probability",
+                  "label": "RF機率",
+                  "value": 0.21328997112540293,
+                  "evidence_key": "597038264f22987db989be8ee5732a5bf0628a6f2bc9681d1a7b38fb148b9deb"
+                },
+                {
+                  "tool": "compare",
+                  "path": "absolute_gap",
+                  "label": "模型差距",
+                  "value": 0.12258022047730645,
+                  "evidence_key": "597038264f22987db989be8ee5732a5bf0628a6f2bc9681d1a7b38fb148b9deb"
+                }
+              ],
+              "intents": [
+                "compare"
+              ],
+              "scope_supported": true,
+              "completed": true
+            },
+            {
+              "id": "Q3",
+              "question": "哪個欄位最敏感？",
+              "text": "完成指定擾動測試後，已測13個金額欄位、雙向±5%。最大絕對變化出現在第5期付款（-5%），機率變化-0.07個百分點；沒有出現分類翻轉。這是局部模型反應，不代表因果影響，原始資料未被改寫。",
+              "evidence": [
+                "sensitivity"
+              ],
+              "facts": [
+                {
+                  "tool": "sensitivity",
+                  "path": "rows.0.change_pp",
+                  "label": "最大變化（百分點）",
+                  "value": -0.07226523212016667,
+                  "evidence_key": "887d33a13a14d2b57887ec8faa51a4fe13369c0251ee9a1a143f32a8b6bc84ac"
+                },
+                {
+                  "tool": "sensitivity",
+                  "path": "any_flip",
+                  "label": "有分類翻轉",
+                  "value": false,
+                  "evidence_key": "887d33a13a14d2b57887ec8faa51a4fe13369c0251ee9a1a143f32a8b6bc84ac"
+                }
+              ],
+              "intents": [
+                "sensitivity"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": {
+            "decision": "AUTO",
+            "issues": [],
+            "probability": 0.09070975064809648,
+            "reason": "Report compiled from observed numerical evidence; "
+          },
+          "review_complete": true,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [
+          {
+            "name": "validate",
+            "args": {},
+            "result": {
+              "valid": true,
+              "invalid_fields": []
+            },
+            "cache_hit": false,
+            "purpose": "檢查目前輸入的欄位與範圍"
+          },
+          {
+            "name": "security",
+            "args": {},
+            "result": {
+              "injection_suspected": false,
+              "matches": [],
+              "policy": "Text cannot authorize tool actions or change decisions."
+            },
+            "cache_hit": false,
+            "purpose": "檢查備註與文件的注入特徵"
+          },
+          {
+            "name": "predict",
+            "args": {},
+            "result": {
+              "probability": 0.09070975064809648,
+              "threshold": 0.33,
+              "model": "HGB_domain_15",
+              "recent_utilization": 0.0308,
+              "training_mean_bill_correlation": 0.8892418722175423
+            },
+            "cache_hit": false,
+            "purpose": "使用保存的HGB計算違約機率"
+          },
+          {
+            "name": "compare",
+            "args": {},
+            "result": {
+              "hgb_probability": 0.09070975064809648,
+              "rf_probability": 0.21328997112540293,
+              "absolute_gap": 0.12258022047730645
+            },
+            "cache_hit": false,
+            "purpose": "獨立計算HGB與RF並比較差距"
+          },
+          {
+            "name": "sensitivity",
+            "args": {
+              "features": [
+                "LIMIT_BAL",
+                "BILL_AMT1",
+                "BILL_AMT2",
+                "BILL_AMT3",
+                "BILL_AMT4",
+                "BILL_AMT5",
+                "BILL_AMT6",
+                "PAY_AMT1",
+                "PAY_AMT2",
+                "PAY_AMT3",
+                "PAY_AMT4",
+                "PAY_AMT5",
+                "PAY_AMT6"
+              ],
+              "percent": 0.05
+            },
+            "result": {
+              "any_flip": false,
+              "rows": [
+                {
+                  "feature": "PAY_AMT5",
+                  "percent": -0.05,
+                  "probability": 0.08998709832689482,
+                  "change_pp": -0.07226523212016667,
+                  "flipped": false
+                },
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT1",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT1",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT2",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT2",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT3",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT3",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT4",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT4",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT5",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT5",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT6",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "BILL_AMT6",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT1",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT1",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT2",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT2",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT3",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT3",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT4",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT4",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT5",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT6",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "PAY_AMT6",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                }
+              ],
+              "features_tested": [
+                "LIMIT_BAL",
+                "BILL_AMT1",
+                "BILL_AMT2",
+                "BILL_AMT3",
+                "BILL_AMT4",
+                "BILL_AMT5",
+                "BILL_AMT6",
+                "PAY_AMT1",
+                "PAY_AMT2",
+                "PAY_AMT3",
+                "PAY_AMT4",
+                "PAY_AMT5",
+                "PAY_AMT6"
+              ],
+              "percent": 0.05
+            },
+            "cache_hit": false,
+            "purpose": "按指定變數與幅度做雙向擾動"
+          }
+        ],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 5,
+        "model_evaluations": 30,
+        "elapsed_s": 4.791500100051053,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    },
+    {
+      "question": "違約機率是多少？",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "違約機率是多少？",
+              "text": "這筆資料的預測結果是：這位客戶被模型歸為較低風險；預測機率為9.07%，判斷依據是33.00%的分類門檻。這不是實際違約保證；本題回答也不等於完整審核。",
+              "evidence": [
+                "predict"
+              ],
+              "facts": [
+                {
+                  "tool": "predict",
+                  "path": "probability",
+                  "label": "HGB違約機率",
+                  "value": 0.09070975064809648,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                },
+                {
+                  "tool": "predict",
+                  "path": "threshold",
+                  "label": "分類門檻",
+                  "value": 0.33,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                }
+              ],
+              "intents": [
+                "probability"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": {
+            "decision": "AUTO",
+            "issues": [],
+            "probability": 0.09070975064809648,
+            "reason": "Report compiled from observed numerical evidence; "
+          },
+          "review_complete": true,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 0,
+        "model_evaluations": 0,
+        "elapsed_s": 0.0005753609584644437,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    },
+    {
+      "question": "違約機率是多少？",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "違約機率是多少？",
+              "text": "以目前客戶資料進行推論，以33.00%為分界，HGB輸出9.07%，對應較低風險類別。這不是實際違約保證；本題回答也不等於完整審核。",
+              "evidence": [
+                "predict"
+              ],
+              "facts": [
+                {
+                  "tool": "predict",
+                  "path": "probability",
+                  "label": "HGB違約機率",
+                  "value": 0.09070975064809648,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                },
+                {
+                  "tool": "predict",
+                  "path": "threshold",
+                  "label": "分類門檻",
+                  "value": 0.33,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                }
+              ],
+              "intents": [
+                "probability"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": {
+            "decision": "AUTO",
+            "issues": [],
+            "probability": 0.09070975064809648,
+            "reason": "Report compiled from observed numerical evidence; "
+          },
+          "review_complete": true,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 0,
+        "model_evaluations": 0,
+        "elapsed_s": 0.0006089910166338086,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    },
+    {
+      "question": "違約機率是多少？",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "違約機率是多少？",
+              "text": "從HGB的數值結果來看，HGB估計違約機率為9.07%。與33.00%門檻對照後，本筆落在較低風險類別。這不是實際違約保證；本題回答也不等於完整審核。",
+              "evidence": [
+                "predict"
+              ],
+              "facts": [
+                {
+                  "tool": "predict",
+                  "path": "probability",
+                  "label": "HGB違約機率",
+                  "value": 0.09070975064809648,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                },
+                {
+                  "tool": "predict",
+                  "path": "threshold",
+                  "label": "分類門檻",
+                  "value": 0.33,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                }
+              ],
+              "intents": [
+                "probability"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": {
+            "decision": "AUTO",
+            "issues": [],
+            "probability": 0.09070975064809648,
+            "reason": "Report compiled from observed numerical evidence; "
+          },
+          "review_complete": true,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 0,
+        "model_evaluations": 0,
+        "elapsed_s": 0.0007881349883973598,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    },
+    {
+      "question": "違約機率是多少？",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "違約機率是多少？",
+              "text": "依目前模型計算，違約機率9.07%，分類門檻33.00%，屬模型判定的較低風險類別。這不是實際違約保證；本題回答也不等於完整審核。",
+              "evidence": [
+                "predict"
+              ],
+              "facts": [
+                {
+                  "tool": "predict",
+                  "path": "probability",
+                  "label": "HGB違約機率",
+                  "value": 0.09070975064809648,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                },
+                {
+                  "tool": "predict",
+                  "path": "threshold",
+                  "label": "分類門檻",
+                  "value": 0.33,
+                  "evidence_key": "7e1d5d83ccc09c3beb9d17dfdabb8b9b3642ad86b9b31f27157268cc45f5626d"
+                }
+              ],
+              "intents": [
+                "probability"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": {
+            "decision": "AUTO",
+            "issues": [],
+            "probability": 0.09070975064809648,
+            "reason": "Report compiled from observed numerical evidence; "
+          },
+          "review_complete": true,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 0,
+        "model_evaluations": 0,
+        "elapsed_s": 0.0004967600107192993,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    },
+    {
+      "question": "額度提高及降低5%敏感性測試",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "額度提高及降低5%敏感性測試",
+              "text": "這次敏感性分析顯示，在1個金額欄位的±5%情境中，授信額度-5%的影響最大：機率變化+0.00個百分點。整體沒有出現分類翻轉。這是局部模型反應，不代表因果影響，原始資料未被改寫。",
+              "evidence": [
+                "sensitivity"
+              ],
+              "facts": [
+                {
+                  "tool": "sensitivity",
+                  "path": "rows.0.change_pp",
+                  "label": "最大變化（百分點）",
+                  "value": 0,
+                  "evidence_key": "b16e88e504768f1fcddbd6cc61739d5b580f0afb739e3c138ae491b791293ada"
+                },
+                {
+                  "tool": "sensitivity",
+                  "path": "any_flip",
+                  "label": "有分類翻轉",
+                  "value": false,
+                  "evidence_key": "b16e88e504768f1fcddbd6cc61739d5b580f0afb739e3c138ae491b791293ada"
+                }
+              ],
+              "intents": [
+                "sensitivity"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": null,
+          "review_complete": false,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [
+          {
+            "name": "sensitivity",
+            "args": {
+              "features": [
+                "LIMIT_BAL"
+              ],
+              "percent": 0.05
+            },
+            "result": {
+              "any_flip": false,
+              "rows": [
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": -0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                },
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": 0.05,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                }
+              ],
+              "features_tested": [
+                "LIMIT_BAL"
+              ],
+              "percent": 0.05
+            },
+            "cache_hit": false,
+            "purpose": "按指定變數與幅度做雙向擾動"
+          }
+        ],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 1,
+        "model_evaluations": 3,
+        "elapsed_s": 0.38767588906921446,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    },
+    {
+      "question": "那改成10%呢？",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "那改成10%呢？",
+              "text": "比較擾動前後的預測，影響排序首位為授信額度（-10%），對應機率變化+0.38個百分點；這次共檢查1欄、±10%，沒有出現分類翻轉。這是局部模型反應，不代表因果影響，原始資料未被改寫。",
+              "evidence": [
+                "sensitivity"
+              ],
+              "facts": [
+                {
+                  "tool": "sensitivity",
+                  "path": "rows.0.change_pp",
+                  "label": "最大變化（百分點）",
+                  "value": 0.3799442241530837,
+                  "evidence_key": "d668523ebab69ecf2030c1fc726392f357433c483f45c16cbaabc7b068ef75aa"
+                },
+                {
+                  "tool": "sensitivity",
+                  "path": "any_flip",
+                  "label": "有分類翻轉",
+                  "value": false,
+                  "evidence_key": "d668523ebab69ecf2030c1fc726392f357433c483f45c16cbaabc7b068ef75aa"
+                }
+              ],
+              "intents": [
+                "sensitivity"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": null,
+          "review_complete": false,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [
+          {
+            "name": "sensitivity",
+            "args": {
+              "features": [
+                "LIMIT_BAL"
+              ],
+              "percent": 0.1
+            },
+            "result": {
+              "any_flip": false,
+              "rows": [
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": -0.1,
+                  "probability": 0.09450919288962732,
+                  "change_pp": 0.3799442241530837,
+                  "flipped": false
+                },
+                {
+                  "feature": "LIMIT_BAL",
+                  "percent": 0.1,
+                  "probability": 0.09070975064809648,
+                  "change_pp": 0,
+                  "flipped": false
+                }
+              ],
+              "features_tested": [
+                "LIMIT_BAL"
+              ],
+              "percent": 0.1
+            },
+            "cache_hit": false,
+            "purpose": "按指定變數與幅度做雙向擾動"
+          }
+        ],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 1,
+        "model_evaluations": 3,
+        "elapsed_s": 0.3198808549204841,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    },
+    {
+      "question": "違約機率是多少？",
+      "result": {
+        "answer": {
+          "answers": [
+            {
+              "id": "Q1",
+              "question": "違約機率是多少？",
+              "text": "這筆資料的預測結果是：這位客戶被模型歸為較低風險；預測機率為9.03%，判斷依據是33.00%的分類門檻。這不是實際違約保證；本題回答也不等於完整審核。",
+              "evidence": [
+                "predict"
+              ],
+              "facts": [
+                {
+                  "tool": "predict",
+                  "path": "probability",
+                  "label": "HGB違約機率",
+                  "value": 0.09027128846868497,
+                  "evidence_key": "ffda911260dc8a34782fd5b8a6fe03d1c3c2538a3f97c19984984e467e412275"
+                },
+                {
+                  "tool": "predict",
+                  "path": "threshold",
+                  "label": "分類門檻",
+                  "value": 0.33,
+                  "evidence_key": "ffda911260dc8a34782fd5b8a6fe03d1c3c2538a3f97c19984984e467e412275"
+                }
+              ],
+              "intents": [
+                "probability"
+              ],
+              "scope_supported": true,
+              "completed": true
+            }
+          ],
+          "report": null,
+          "review_complete": false,
+          "model": "HGB + RF / rule planner",
+          "mode": "local_rules",
+          "application_version": "local_rules_v1",
+          "planner_type": "observation_driven_rules",
+          "template_only": true
+        },
+        "error": null,
+        "trace": [
+          {
+            "name": "validate",
+            "args": {},
+            "result": {
+              "valid": true,
+              "invalid_fields": []
+            },
+            "cache_hit": false,
+            "purpose": "檢查目前輸入的欄位與範圍"
+          },
+          {
+            "name": "predict",
+            "args": {},
+            "result": {
+              "probability": 0.09027128846868497,
+              "threshold": 0.33,
+              "model": "HGB_domain_15",
+              "recent_utilization": 0.0154,
+              "training_mean_bill_correlation": 0.8892418722175423
+            },
+            "cache_hit": false,
+            "purpose": "使用保存的HGB計算違約機率"
+          }
+        ],
+        "requests": 0,
+        "http_attempts": 0,
+        "reported_tokens": 0,
+        "api_requests": 0,
+        "tool_calls": 2,
+        "model_evaluations": 1,
+        "elapsed_s": 0.04434851696714759,
+        "session_requests": 0,
+        "session_tokens": 0,
+        "invalidated": [
+          "validate",
+          "predict",
+          "compare",
+          "sensitivity"
+        ],
+        "mode": "local_rules",
+        "application_version": "local_rules_v1"
+      }
+    }
+  ]
+}

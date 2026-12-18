@@ -9,3 +9,4 @@ outputs/new_customer/
 *.log
 *.bin
 demo/recordings/
+outputs/local_rules_*/**/*.png
