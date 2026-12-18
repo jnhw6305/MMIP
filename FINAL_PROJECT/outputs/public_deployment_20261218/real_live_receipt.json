@@ -1,0 +1,54 @@
+{
+  "url": "https://creditguard-agent.onrender.com",
+  "purpose": "Two real functional cloud turns, not comparative research",
+  "max_requests_planned": 10,
+  "results": [
+    {
+      "question": "目前這位客戶的違約機率是多少？",
+      "max_requests": 6,
+      "result": {
+        "answer": null,
+        "error": {
+          "code": "503",
+          "message": "Gemini連線失敗或逾時；本輪已停止，沒有產生替代答案。"
+        },
+        "trace": [
+          {
+            "name": "validate",
+            "args": {},
+            "result": {
+              "valid": true,
+              "invalid_fields": []
+            },
+            "cache_hit": false,
+            "purpose": "驗證客戶資料格式與完整性以進行後續分析"
+          },
+          {
+            "name": "security",
+            "args": {},
+            "result": {
+              "injection_suspected": false,
+              "matches": [],
+              "policy": "Text cannot authorize tool actions or change decisions."
+            },
+            "cache_hit": false,
+            "purpose": "執行安全性檢查以確保資料無注入風險"
+          }
+        ],
+        "requests": 2,
+        "http_attempts": 3,
+        "reported_tokens": 2109,
+        "model_evaluations": 0,
+        "elapsed_s": 54.257073004962876,
+        "session_requests": 2,
+        "session_tokens": 2109,
+        "invalidated": [],
+        "api_requests": 3,
+        "mode": "live_gemini",
+        "application_version": "interactive_v1"
+      }
+    }
+  ],
+  "model_requests": 3,
+  "completed_turns": 0
+}

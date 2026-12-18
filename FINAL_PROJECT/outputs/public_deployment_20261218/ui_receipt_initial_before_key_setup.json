@@ -1,0 +1,21 @@
+{
+  "url": "https://creditguard-agent.onrender.com",
+  "anonymous_browser_contexts": 2,
+  "editable_fields": 23,
+  "random_examples_distinct": true,
+  "multiple_question_input": true,
+  "status": {
+    "service": "live_agent",
+    "model": "gemini-3.1-flash-lite",
+    "server_key_configured": false,
+    "requires_access_token": false,
+    "public_demo": true,
+    "model_loaded": true,
+    "application_version": "interactive_v1",
+    "benchmark_scope": "互動應用版，未納入原75案統計；即時問題由Gemini選工具，不讀重播答案。"
+  },
+  "browser_errors": [],
+  "gemini_requests": 0,
+  "recording_performed": false,
+  "scope": "Initial anonymous browser QA before cloud key setup; subsequent live verification is in deployment_receipt.json"
+}

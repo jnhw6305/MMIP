@@ -2,6 +2,10 @@
 
 此部署保留已確認的即時介面、23欄手動／JSON輸入、隨機合成範例、多輪問題及實際Python模型工具。訪客不需安裝程式、Gemini金鑰或服務密碼。Gemini金鑰只設定在Render的秘密環境變數，不放進GitHub。
 
+公開網址：https://creditguard-agent.onrender.com 。服務ID：`srv-dcifju4s728c73813aq0`。實際狀態與功能驗證見`outputs/public_deployment_20261218/`。模型已通過Linux容器512MB限制下的預測核對，15項Agent／HTTP測試通過。首輪真實雲端互動遇到連線逾時，原始失敗紀錄保留；公開模式的單次Gemini等待上限已由45秒調為90秒，沒有自動重試429或改用歷史答案。
+
+修正後真實驗證：機率問題4次請求、同對話模型差距追問2次，兩輪完成且引用工具數值；連同首輪3次請求共9次。此為功能驗證，不屬於75案比較研究。訪客共用伺服器Gemini專案額度，是否收費取決於該專案方案；不宣稱公開訪客的AI呼叫完全免費。
+
 ## 部署設定
 
 | 欄位 | 設定 |
@@ -17,7 +21,7 @@
 | Health check | /api/health |
 | 自動部署 | 關閉，完成檢查後手動部署 |
 
-Blueprint檔位於`FINAL_PROJECT/render.yaml`。設定`GEMINI_API_KEY`為秘密值、`GEMINI_MODEL=gemini-3.1-flash-lite`、`CREDITGUARD_PUBLIC_DEMO=1`、`CREDITGUARD_DAILY_REQUEST_LIMIT=250`、`PORT=8765`，並清空`CREDITGUARD_ACCESS_TOKEN`。Render分配的正式網址以服務建立後回傳為準，不能事先推測或宣稱已可使用。
+Blueprint檔位於`FINAL_PROJECT/render.yaml`。設定`GEMINI_API_KEY`為秘密值、`GEMINI_MODEL=gemini-3.1-flash-lite`、`CREDITGUARD_PUBLIC_DEMO=1`、`CREDITGUARD_DAILY_REQUEST_LIMIT=250`、`PORT=8765`，並清空`CREDITGUARD_ACCESS_TOKEN`。此處網址為Render建立服務後的實際回傳值。
 
 ## 服務行為
 

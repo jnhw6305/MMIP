@@ -4,12 +4,14 @@
 
 ## 期末專案：CreditGuard 自主信用分析 Agent
 
+**[直接開啟 CreditGuard 公開互動網頁](https://creditguard-agent.onrender.com)**：可輸入客戶、產生隨機範例、上傳JSON、自由提問與多輪追問。訪客不用安裝Python或提供Gemini金鑰；模型與Agent由Render執行。Free主機閒置後可能需約一分鐘啟動，訪客共用伺服器Gemini專案額度。
+
 - [專案總覽與實驗結果](FINAL_PROJECT/README.md)、[模型與執行說明](FINAL_PROJECT/MODEL_README.md)
 - [系統遞進與失敗紀錄](FINAL_PROJECT/EXPERIMENT_EVOLUTION.md)、[原75案原始實測](FINAL_PROJECT/outputs/react_expanded_20261215)
 - [期末簡報與6分鐘口述稿](FINAL_PROJECT/deliverables)、[含互動展示的報告](FINAL_PROJECT/outputs/live_preview_20261218)
 - [本人操作與錄影](FINAL_PROJECT/demo/LIVE_OPERATION.md)、[公開部署設定](FINAL_PROJECT/RENDER_DEPLOYMENT.md)
 
-原75名客戶、150次分析：CreditGuard分析完整正確73/75、ReAct54/75，配對exact McNemar p=0.00002098，平均token增加13.2%。ReAct為公開方法的信用任務移植；此結果限原凍結版本，新互動介面另行驗證。正式公開網址待Render部署確認後補入。
+原75名客戶、150次分析：CreditGuard分析完整正確73/75、ReAct54/75，配對exact McNemar p=0.00002098，平均token增加13.2%。ReAct為公開方法的信用任務移植；此結果限原凍結版本。公開互動版另通過15項Linux離線測試及兩輪真實雲端問答，不沿用97.3%作為介面正確率，見[部署驗證收據](FINAL_PROJECT/outputs/public_deployment_20261218)。
 
 在`FINAL_PROJECT`執行`python reproduce_saved_results.py`即可不呼叫API重算主結果；即時模式需Python3.12、鎖定套件與Gemini金鑰，執行`python serve_agent.py`。GitHub Pages期中網頁與即時Python Agent為不同服務。
 
