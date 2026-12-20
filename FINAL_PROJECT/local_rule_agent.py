@@ -78,7 +78,7 @@ class LocalRuleEngine:
         started=time.perf_counter();eval0=self.box.model_evaluations;session.turn+=1
         cache=session.cache;invalid=cache.update(case,session.turn);restored=cache.restore(case)['restored']
         emit({'type':'context','turn':session.turn,'invalidated':invalid,'restored':restored,'retained':list(cache.active)})
-        trace=[];answers=[];error=None;tool_calls=0
+        trace=[];answers=[];error=None;tool_calls=0;shown_reuse=set()
         def tool(name,args=None):
             nonlocal tool_calls
             if cancel and cancel.is_set():raise InterruptedError('已停止本輪分析。')
@@ -96,7 +96,11 @@ class LocalRuleEngine:
             return result
         def ensure(name,args=None):
             key=cache.key(name,args or {},case)
-            if cache.active_keys.get(name)==key:return cache.active[name]
+            if cache.active_keys.get(name)==key:
+                if key not in shown_reuse:
+                    emit({'type':'evidence_reused','tool':name,'args':copy.deepcopy(args or {}),'result':copy.deepcopy(cache.active[name]),'evidence_key':key})
+                    shown_reuse.add(key)
+                return cache.active[name]
             return tool(name,args)
         current=questions(message)
         for q in current:
