@@ -34,9 +34,10 @@ function setBusy(value){busy=value;['send','audit','upload','load-example','new-
 function message(role,text,cls=''){const el=node('article',undefined,`message ${role} ${cls}`);el.append(node('span',role==='user'?'你':'CreditGuard','tag'),node('div',text));$('messages').append(el);$('messages').scrollTop=$('messages').scrollHeight;return el;}
 function eventCard(title,body,cls=''){const el=node('div',undefined,'event '+cls);el.append(node('b',title));if(body)el.append(node('div',body,'purpose'));$('trace').append(el);return el;}
 function metric(label,value){const row=node('div');row.append(node('dt',label),node('dd',String(value)));$('usage').append(row);}
+function toolParameterText(args){return args&&typeof args==='object'&&!Array.isArray(args)&&Object.keys(args).length===0?'使用目前客戶資料，無額外設定':JSON.stringify(args,null,2);}
 function event(e){if(e.type==='thinking')$('progress').textContent='正在依有效證據規劃工具…';
  if(e.type==='context'){const parts=[];if(e.invalidated.length)parts.push('失效：'+e.invalidated.join('、'));if(e.restored.length)parts.push('恢復快取：'+e.restored.join('、'));if(e.retained.length)parts.push('有效證據：'+e.retained.join('、'));eventCard('本輪資料與記憶',parts.join('；')||'新客戶，尚無工具證據','cache');}
- if(e.type==='action'){const card=eventCard(`${e.request}. 規則規劃器選擇 ${e.tool}`,e.purpose);const d=node('details');d.append(node('summary','工具參數'),node('pre',JSON.stringify(e.args,null,2)));card.append(d);}
+ if(e.type==='action'){const card=eventCard(`${e.request}. 規則規劃器選擇 ${e.tool}`,e.purpose);const d=node('details');d.append(node('summary','工具參數'),node('pre',toolParameterText(e.args)));card.append(d);}
  if(e.type==='observation'){const card=eventCard(`${e.tool} 執行完成`,e.cache_hit?'重用與目前資料、參數及模型相符的快取':'已實際執行本機模型或檢查工具',e.cache_hit?'cache':'');const d=node('details');d.append(node('summary','查看真實工具結果'),node('pre',JSON.stringify(e.result,null,2)));card.append(d);}
  if(e.type==='rejected')eventCard('驗證退回，要求Agent補充',e.message,'error');
  if(e.type==='error')eventCard('服務中斷',e.message,'error');
