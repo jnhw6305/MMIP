@@ -41,6 +41,15 @@ class Application:
         if set(record)-set(self.box.features):raise ValueError('資料包含未知欄位，請使用表單或23欄客戶JSON。')
         for k,v in record.items():
             if v is not None and (isinstance(v,bool) or not isinstance(v,(int,float))):raise ValueError(f'{k}必須是數值或留空。')
+        if self.local_mode:
+            oversized=[k for k,v in record.items() if isinstance(v,(int,float)) and abs(v)>9007199254740991]
+            if oversized:raise ValueError('超過安全數值範圍：'+', '.join(oversized))
+            validation=self.box.execute('validate',{}, {'record':record})
+            invalid=list(validation['invalid_fields'])
+            for k in ['AGE','PAY_0','PAY_2','PAY_3','PAY_4','PAY_5','PAY_6']:
+                v=record.get(k)
+                if isinstance(v,(int,float)) and not float(v).is_integer():invalid.append(k)
+            if invalid:raise ValueError('客戶資料缺漏或超出允許範圍：'+', '.join(dict.fromkeys(invalid))+'；請依表單提示修正後再送出。')
         sid=body.get('session_id')
         with self.lock:
             # Release idle demo conversations; do not retain customer input indefinitely.

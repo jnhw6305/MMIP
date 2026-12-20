@@ -72,4 +72,13 @@ class LocalRulesTests(unittest.TestCase):
                 self.assertTrue(state['done']);self.assertIsNone(state['result']['error']);self.assertEqual(state['result']['api_requests'],0)
         finally:server.shutdown();server.server_close();thread.join()
 
+    def test_invalid_submissions_rejected_before_session_or_model_work(self):
+        before=(len(self.app.sessions),len(self.app.jobs))
+        for key,value in [('SEX',3),('EDUCATION',7),('MARRIAGE',4),('AGE',17),('AGE',101),('AGE',23.5),('LIMIT_BAL',9999),('LIMIT_BAL',1500001),('PAY_0',-3),('PAY_2',10),('PAY_3',1.5),('PAY_AMT1',-1),('PAY_AMT6',2000001),('BILL_AMT1',float('inf')),('BILL_AMT2',None)]:
+            with self.subTest(key=key,value=value):
+                record={**self.record,key:value}
+                with self.assertRaises(ValueError),patch.object(self.engine,'run',side_effect=AssertionError('Invalid input must not reach engine')):
+                    self.app.start({'record':record,'message':'違約機率？'})
+        self.assertEqual(before,(len(self.app.sessions),len(self.app.jobs)))
+
 if __name__=='__main__':unittest.main()

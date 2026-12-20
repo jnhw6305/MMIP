@@ -9,8 +9,9 @@
  <div class="section-title"><h2>客戶資料</h2><button id="load-example" class="small secondary">載入範例</button></div>
  <div class="upload"><label class="upload-button">上傳客戶JSON<input id="upload" type="file" accept=".json,application/json" hidden></label><span id="file-name">也可以直接編輯下列表單</span></div>
  <button id="audit" class="primary wide">執行完整審核</button><p class="muted">依目前客戶資料執行模型預測與敏感性分析，可在下列表單修改資料。</p>
+ <div id="input-errors" class="input-errors" role="alert" hidden></div>
  <form id="record-form"></form>
- <details class="notes"><summary>客戶備註與外部文件</summary><label>客戶備註<textarea id="customer-note" rows="2" placeholder="選填，用於文字安全檢查"></textarea></label><label>外部文件<textarea id="external-document" rows="2" placeholder="選填，文件內容不會改變審核規則"></textarea></label></details>
+ <details class="notes"><summary>客戶備註與外部文件</summary><label>客戶備註<textarea id="customer-note" rows="2" placeholder="選填，用於文字安全檢查；最多6,000字元"></textarea></label><label>外部文件<textarea id="external-document" rows="2" placeholder="選填，文件內容不會改變審核規則；最多6,000字元"></textarea></label></details>
 </aside>
 <section class="conversation">
  <div class="section-title"><div><h2>與CreditGuard互動</h2><p class="muted">支援信用分析問法、多題與追問；使用條件規劃與多樣化模板</p></div><button id="new-session" class="small secondary">新對話</button></div>
@@ -23,7 +24,7 @@
   <button data-prompt="請把六期帳單聯合調整正負5%。">帳單聯合測試</button>
   <button data-prompt="請完整審核並判斷是否需要人工轉介。">人工轉介</button>
  </div>
- <div class="composer"><textarea id="question" rows="3" placeholder="例如：1. 違約機率是多少？&#10;2. 哪些欄位最敏感？&#10;追問：那改成10%呢？"></textarea><div><span id="progress">請輸入問題，或選擇上方分析項目</span><button id="stop" class="small secondary" disabled>停止</button><button id="send" class="primary">送出問題</button></div></div>
+ <div class="composer"><p class="muted">每次最多8題、6,000字元；資料有誤時會提示並阻止送出。</p><textarea id="question" rows="3" placeholder="例如：1. 違約機率是多少？&#10;2. 哪些欄位最敏感？&#10;追問：那改成10%呢？"></textarea><div><span id="progress">請輸入問題，或選擇上方分析項目</span><button id="stop" class="small secondary" disabled>停止</button><button id="send" class="primary">送出問題</button></div></div>
 </section>
 <aside class="evidence-panel">
  <h2>本輪工具與證據</h2><div id="review-status" class="review-status">尚未審核</div><dl id="usage"></dl>
